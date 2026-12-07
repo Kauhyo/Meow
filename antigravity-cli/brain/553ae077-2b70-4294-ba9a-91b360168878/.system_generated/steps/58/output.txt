@@ -1,0 +1,73 @@
+Command exited with code 0.
+
+Command output:
+cettefoi.AD5624E4.tlog
+cettefoiscestlabonne.vst3
+cettefoiscestlabonne.dll
+cettefoiscestlabonne.dll.recipe
+cettefoiscestlabonne.exp
+cettefoiscestlabonne.ilk
+cettefoiscestlabonne.lib
+cettefoiscestlabonne.pdb
+cettefoiscestlabonne_VST3.vcxproj.FileListAbsolute.txt
+include_juce_audio_plugin_client_VST3.obj
+resources.res
+cettefoi.AD5624E4.tlog\cettefoiscestlabonne_VST3.lastbuildstate
+cettefoi.AD5624E4.tlog\CL.command.1.tlog
+cettefoi.AD5624E4.tlog\Cl.items.tlog
+cettefoi.AD5624E4.tlog\CL.read.1.tlog
+cettefoi.AD5624E4.tlog\CL.write.1.tlog
+cettefoi.AD5624E4.tlog\link.command.1.tlog
+cettefoi.AD5624E4.tlog\link.read.1.tlog
+cettefoi.AD5624E4.tlog\link.secondary.1.tlog
+cettefoi.AD5624E4.tlog\link.write.1.tlog
+cettefoi.AD5624E4.tlog\rc.command.1.tlog
+cettefoi.AD5624E4.tlog\rc.read.1.tlog
+cettefoi.AD5624E4.tlog\rc.write.1.tlog
+cettefoiscestlabonne.vst3\Contents
+cettefoiscestlabonne.vst3\Contents\Resources
+cettefoiscestlabonne.vst3\Contents\x86_64-win
+cettefoiscestlabonne.vst3\Contents\Resources\moduleinfo.json
+cettefoiscestlabonne.vst3\Contents\x86_64-win\cettefoiscestlabonne.vst3
+
+  cettefoiscestlabonne_VST3ManifestHelper.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\Win32\Release\VST3 Manifest 
+Helper\juce_vst3_helper.exe
+  cettefoiscestlabonne_SharedCode.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\Shared 
+Code\cettefoiscestlabonne.lib
+  cettefoiscestlabonne_StandalonePlugin.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\Standalone 
+Plugin\cettefoiscestlabonne.exe
+  cettefoiscestlabonne_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026
+\x64\Release\VST3\cettefoiscestlabonne.dll
+cettefoi.AD5624E4.tlog
+cettefoiscestlabonne.vst3
+cettefoiscestlabonne.dll
+cettefoiscestlabonne.dll.recipe
+cettefoiscestlabonne.exp
+cettefoiscestlabonne.iobj
+cettefoiscestlabonne.lib
+cettefoiscestlabonne.pdb
+cettefoiscestlabonne_VST3.vcxproj.FileListAbsolute.txt
+include_juce_audio_plugin_client_VST3.obj
+resources.res
+cettefoi.AD5624E4.tlog\cettefoiscestlabonne_VST3.lastbuildstate
+cettefoi.AD5624E4.tlog\CL.command.1.tlog
+cettefoi.AD5624E4.tlog\Cl.items.tlog
+cettefoi.AD5624E4.tlog\CL.read.1.tlog
+cettefoi.AD5624E4.tlog\CL.write.1.tlog
+cettefoi.AD5624E4.tlog\link.command.1.tlog
+cettefoi.AD5624E4.tlog\link.read.1.tlog
+cettefoi.AD5624E4.tlog\link.secondary.1.tlog
+cettefoi.AD5624E4.tlog\link.write.1.tlog
+cettefoi.AD5624E4.tlog\rc.command.1.tlog
+cettefoi.AD5624E4.tlog\rc.read.1.tlog
+cettefoi.AD5624E4.tlog\rc.write.1.tlog
+cettefoiscestlabonne.vst3\Contents
+cettefoiscestlabonne.vst3\Contents\Resources
+cettefoiscestlabonne.vst3\Contents\x86_64-win
+cettefoiscestlabonne.vst3\Contents\Resources\moduleinfo.json
+cettefoiscestlabonne.vst3\Contents\x86_64-win\cettefoiscestlabonne.vst3
+
+

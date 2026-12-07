@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+PluginEditor.cpp
+PluginEditor.h
+PluginProcessor.cpp
+PluginProcessor.h

@@ -1,0 +1,37 @@
+Command exited with code 0.
+
+Command output:
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:150:        Coefficients (const Coefficients&) = 
+default;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:152:        Coefficients& operator= (const 
+Coefficients&) = default;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:153:        Coefficients& operator= 
+(Coefficients&&) = default;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:161:        Coefficients& operator= (const 
+std::array<NumericType, Num>& values) { return assignImpl<Num> (values.data()); }
+Select-String : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\JUCE 
+2\JUCE\modules\juce_dsp\processors\juce_Gain.h», car il n'existe pas.
+Au caractère Ligne:1 : 306
++ ... ficients" ; Select-String -Path "$m\juce_dsp\processors\juce_Gain.h"  ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...ors\juce_Gain.h:String) [Select-String], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:44:class 
+AudioParameterFloatAttributes : public RangedAudioParameterAttributes<AudioParameterFloatAttributes, float> {};
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:66:                  
+                                       .withLabel ("%");
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:110:                 
+              AudioParameterFloatAttributes().withLabel (parameterLabel)
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\widgets\juce_Slider.cpp:1643:String Slider::getTextValueSuffix() const
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\widgets\juce_Slider.cpp:1661:    return getText (v) + 
+getTextValueSuffix();
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\widgets\juce_Slider.cpp:1668:    if (t.endsWith (getTextValueSuffix()))
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:346:    
+std::atomic<float>* getRawParameterValue (StringRef parameterID) const noexcept;
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:358:            
+Within this call, retrieving the value of the parameter that has changed via the getRawParameterValue()
+
+

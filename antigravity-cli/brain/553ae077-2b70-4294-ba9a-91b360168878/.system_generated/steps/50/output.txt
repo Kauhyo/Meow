@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+
+  cettefoiscestlabonne_VST3ManifestHelper.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\Win32\Debug\VST3 Manifest 
+Helper\juce_vst3_helper.exe
+  cettefoiscestlabonne_SharedCode.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Debug\Shared 
+Code\cettefoiscestlabonne.lib
+  cettefoiscestlabonne_StandalonePlugin.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Debug\Standalone 
+Plugin\cettefoiscestlabonne.exe
+  cettefoiscestlabonne_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026
+\x64\Debug\VST3\cettefoiscestlabonne.dll
+
+

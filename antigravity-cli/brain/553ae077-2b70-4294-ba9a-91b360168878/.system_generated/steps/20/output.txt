@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                            LastWriteTime      
+--------                                                                            -------------      
+C:\Users\brazi\Documents\plug maison meow\meow\Meow vst\Meow vst.jucer              07/12/2026 11:46:26
+C:\Users\brazi\Documents\plug maison meow\NewProject\NewProject.jucer               07/12/2026 11:34:51
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\cettefoiscestlabonne.jucer 07/12/2026 15:00:19
+
+

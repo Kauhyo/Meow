@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+
+Documents\vstmoijuce\cettefoiscestlabonne\cettefoiscestlabonne.jucer:30:    <MODULE id="juce_dsp" showAllCode="1" 
+useLocalCopy="0" useGlobalPath="1"/>
+Documents\vstmoijuce\cettefoiscestlabonne\cettefoiscestlabonne.jucer:53:        <MODULEPATH id="juce_dsp" 
+path="../../JUCE 2/JUCE/modules"/>
+
+Id              : 15380
+MainWindowTitle : 
+
+
+

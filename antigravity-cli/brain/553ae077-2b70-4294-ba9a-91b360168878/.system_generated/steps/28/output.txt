@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+Select-String : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\JUCE 
+2\JUCE\modules\juce_dsp\frequency\juce_FilterDesign.h», car il n'existe pas.
+Au caractère Ligne:1 : 173
++ ... E\modules"; Select-String -Path "$m\juce_dsp\frequency\juce_FilterDes ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\..._FilterDesign.h:String) [Select-String], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:323:        Filter();
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:361:        void process (const ProcessContext& 
+context) noexcept
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:380:        SampleType JUCE_VECTOR_CALLTYPE 
+processSample (SampleType sample) noexcept;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:390:        void check();
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:394:        void processInternal (const 
+ProcessContext& context) noexcept;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter_Impl.h:62:Filter<SampleType>::Filter()
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter_Impl.h:215:SampleType JUCE_VECTOR_CALLTYPE 
+Filter<SampleType>::processSample (SampleType sample) noexcept
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:130:    class 
+JUCE_API ParameterLayout final
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:140:        
+ParameterLayout (std::unique_ptr<Items>... items) { add (std::move (items)...); }
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:143:        
+ParameterLayout (It begin, It end) { add (begin, end); }
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:162:        
+ParameterLayout (const ParameterLayout& other) = delete;
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:163:        
+ParameterLayout (ParameterLayout&& other) noexcept { swap (other); }
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:165:        
+ParameterLayout& operator= (const ParameterLayout& other) = delete;
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:76:    
+AudioParameterFloat (const ParameterID& parameterID,
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:98:    
+AudioParameterFloat (const ParameterID& parameterID,
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterFloat.h:122:    
+AudioParameterFloat (const ParameterID& parameterID,
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterChoice.h:75:    
+AudioParameterChoice (const ParameterID& parameterID,
+Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_AudioParameterChoice.h:96:    
+AudioParameterChoice (const ParameterID& parameterID,
+containers
+filter_design
+frequency
+
+

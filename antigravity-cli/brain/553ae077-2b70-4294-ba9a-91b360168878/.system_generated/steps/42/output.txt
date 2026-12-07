@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:54:    void setGainDecibels (FloatType newGainDecibels) 
+noexcept   { setGainLinear (Decibels::decibelsToGain<FloatType> (newGainDecibels)); }
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:63:    void setRampDurationSeconds (double 
+newDurationSeconds) noexcept
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:85:        sampleRate = spec.sampleRate;
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:90:    void reset() noexcept
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:92:        if (sampleRate > 0)
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:93:            gain.reset (sampleRate, rampDurationSeconds);
+Documents\JUCE 2\JUCE\modules\juce_dsp\widgets\juce_Gain.h:154:    double sampleRate = 0, rampDurationSeconds = 0;
+
+

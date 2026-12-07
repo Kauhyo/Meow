@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\cettefoiscestlabonne.jucer
+Finished saving: Visual Studio 2026
+
+0
+
+Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\JuceHeader.h:25:#include <juce_dsp/juce_dsp.h>
+include_juce_dsp.cpp
+include_juce_dsp.mm
+include_juce_graphics_libwebp_dsp_dec.c
+include_juce_graphics_libwebp_dsp_dec_avx2.c
+include_juce_graphics_libwebp_dsp_dec_sse41.c
+include_juce_graphics_libwebp_dsp_enc.c
+include_juce_graphics_libwebp_dsp_enc_avx2.c
+include_juce_graphics_libwebp_dsp_enc_sse41.c
+
+

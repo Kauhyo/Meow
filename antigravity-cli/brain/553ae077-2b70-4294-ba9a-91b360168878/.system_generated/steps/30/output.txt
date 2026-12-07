@@ -1,0 +1,134 @@
+Command exited with code 0.
+
+Command output:
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:167:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRLowpassHighOrderButterworthMethod (FloatType frequency, double 
+sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:183:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRLowpassHighOrderButterworthMethod (FloatType frequency, double 
+sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:196:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRHighpassHighOrderButterworthMethod (FloatType frequency, double 
+sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:213:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRLowpassHighOrderChebyshev1Method (FloatType frequency, double 
+sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:232:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRLowpassHighOrderChebyshev2Method (FloatType frequency, double 
+sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\filter_design\juce_FilterDesign.h:251:    static 
+ReferenceCountedArray<IIRCoefficients> designIIRLowpassHighOrderEllipticMethod (FloatType frequency, double sampleRate,
+
+    return *this;
+}
+
+//==============================================================================
+template <typename SampleType>
+Filter<SampleType>::Filter()
+    : coefficients (new Coefficients<typename Filter<SampleType>::NumericType> (1, 0, 1, 0))
+{
+    reset();
+}
+
+template <typename SampleType>
+Filter<SampleType>::Filter (CoefficientsPtr c)  : coefficients (std::move (c))
+{
+    reset();
+}
+
+template <typename SampleType>
+void Filter<SampleType>::reset (SampleType resetToValue)
+{
+    auto newOrder = coefficients->getFilterOrder();
+
+    if (newOrder != order)
+    {
+        memory.malloc (jmax (order, newOrder, static_cast<size_t> (3)) + 1);
+        state = snapPointerToAlignment (memory.getData(), sizeof (SampleType));
+        order = newOrder;
+    }
+
+    for (size_t i = 0; i < order; ++i)
+        state[i] = resetToValue;
+}
+
+template <typename SampleType>
+void Filter<SampleType>::prepare (const ProcessSpec&) noexcept     { reset(); }
+
+template <typename SampleType>
+template <typename ProcessContext, bool bypassed>
+void Filter<SampleType>::processInternal (const ProcessContext& context) noexcept
+{
+    static_assert (std::is_same_v<typename ProcessContext::SampleType, SampleType>,
+                   "The sample-type of the IIR filter must match the sample-type supplied to this process callback");
+    check();
+
+    auto&& inputBlock  = context.getInputBlock();
+    auto&& outputBlock = context.getOutputBlock();
+
+    // This class can only process mono signals. Use the ProcessorDuplicator class
+    // to apply this filter on a multi-channel audio stream.
+    jassert (inputBlock.getNumChannels()  == 1);
+    jassert (outputBlock.getNumChannels() == 1);
+
+    auto numSamples = inputBlock.getNumSamples();
+    auto* src = inputBlock .getChannelPointer (0);
+    auto* dst = outputBlock.getChannelPointer (0);
+                state[order - 1] = (input * coeffs[order]) - (output* coeffs[order * 2]);
+            }
+
+            snapToZero();
+        }
+    }
+}
+
+template <typename SampleType>
+SampleType JUCE_VECTOR_CALLTYPE Filter<SampleType>::processSample (SampleType sample) noexcept
+{
+    check();
+    auto* c = coefficients->getRawCoefficients();
+
+    auto output = (c[0] * sample) + state[0];
+
+    for (size_t j = 0; j < order - 1; ++j)
+        state[j] = (c[j + 1] * sample) - (c[order + j + 1] * output) + state[j + 1];
+
+    state[order - 1] = (c[order] * sample) - (c[order * 2] * output);
+
+    return output;
+}
+
+template <typename SampleType>
+void Filter<SampleType>::snapToZero() noexcept
+{
+    for (size_t i = 0; i < order; ++i)
+        util::snapToZero (state[i]);
+}
+
+template <typename SampleType>
+void Filter<SampleType>::check()
+{
+    jassert (coefficients != nullptr);
+
+    if (order != coefficients->getFilterOrder())
+        reset();
+}
+
+} // namespace juce::dsp::IIR
+/** @endcond */
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:374:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:375:            Use this if you need processing 
+of a single value.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:376:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:377:            Moreover, you might need the 
+function snapToZero after a few calls to avoid
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:378:            potential denormalisation issues.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:379:        */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:380:        SampleType JUCE_VECTOR_CALLTYPE 
+processSample (SampleType sample) noexcept;
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:381:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:382:        /** Ensure that the state variables 
+are rounded to zero if the state
+
+

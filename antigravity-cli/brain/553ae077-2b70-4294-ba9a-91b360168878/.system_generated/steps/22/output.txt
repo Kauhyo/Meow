@@ -1,0 +1,112 @@
+Command exited with code 0.
+
+Command output:
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Source
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\cettefoiscestlabonne.jucer
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne.sln
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_SharedCode.vcxproj
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_SharedCode.vcxproj.filters
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_StandalonePlugin.vcxproj
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_StandalonePlugin.vcxproj.filters
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_StandalonePlugin.vcxproj.user
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_VST3.vcxproj
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_VST3.vcxproj.filters
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_VST3ManifestHelper.vcxproj
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoiscestlabonne_VST3ManifestHelper.vcxproj.filters
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\resources.rc
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_basics.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_basics.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_devices.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_devices.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_flac_1.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_flac_2.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_ogg.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_opus.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_opusfile.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_formats_vorbis.c
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AAX.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AAX.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AAX_utils.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_ARA.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AUv3.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AU_1.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_AU_2.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_LV2.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_LV2.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_Standalone.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_Unity.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_VST2.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_VST2.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_VST3.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_plugin_client_VST3.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors_headless.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors_headless.mm
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors_headless_ara.cpp
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\JuceLibraryCode\include_juce_audio_processors_headless_lv2_libs.cpp
+<?xml version="1.0" encoding="UTF-8"?>
+
+<JUCERPROJECT id="T0ugD6" name="cettefoiscestlabonne" projectType="audioplug"
+              useAppConfig="0" addUsingNamespaceToJuceHeader="0" jucerFormatVersion="1"
+              pluginFormats="buildStandalone,buildVST3" pluginManufacturer="MEOW"
+              pluginDesc="MEOW" pluginName="MEOW" pluginCode="1234">
+  <MAINGROUP id="CwX8hZ" name="cettefoiscestlabonne">
+    <GROUP id="{432DC3DC-BEE1-C02F-632E-CF2671B02EC8}" name="Source">
+      <FILE id="xDYJsY" name="PluginProcessor.cpp" compile="1" resource="0"
+            file="Source/PluginProcessor.cpp"/>
+      <FILE id="G9kTF5" name="PluginProcessor.h" compile="0" resource="0"
+            file="Source/PluginProcessor.h"/>
+      <FILE id="Uch5Lg" name="PluginEditor.cpp" compile="1" resource="0"
+            file="Source/PluginEditor.cpp"/>
+      <FILE id="i7Ztfd" name="PluginEditor.h" compile="0" resource="0" file="Source/PluginEditor.h"/>
+    </GROUP>
+  </MAINGROUP>
+  <MODULES>
+    <MODULE id="juce_audio_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_devices" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_formats" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_plugin_client" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_audio_processors_headless" showAllCode="1" useLocalCopy="0"
+            useGlobalPath="1"/>
+    <MODULE id="juce_audio_utils" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_core" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_data_structures" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_events" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_graphics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_basics" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+    <MODULE id="juce_gui_extra" showAllCode="1" useLocalCopy="0" useGlobalPath="1"/>
+  </MODULES>
+  <JUCEOPTIONS JUCE_STRICT_REFCOUNTEDPOINTER="1" JUCE_VST3_CAN_REPLACE_VST2="0"/>
+  <EXPORTFORMATS>
+    <VS2026 targetFolder="Builds/VisualStudio2026">
+      <CONFIGURATIONS>
+        <CONFIGURATION isDebug="1" name="Debug" targetName="cettefoiscestlabonne"/>
+        <CONFIGURATION isDebug="0" name="Release" targetName="cettefoiscestlabonne"/>
+      </CONFIGURATIONS>
+      <MODULEPATHS>
+        <MODULEPATH id="juce_audio_basics" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_devices" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_formats" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_plugin_client" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_processors_headless" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_audio_utils" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_core" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_data_structures" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_events" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_graphics" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_basics" path="../../JUCE 2/JUCE/modules"/>
+        <MODULEPATH id="juce_gui_extra" path="../../JUCE 2/JUCE/modules"/>
+      </MODULEPATHS>
+    </VS2026>
+  </EXPORTFORMATS>
+</JUCERPROJECT>

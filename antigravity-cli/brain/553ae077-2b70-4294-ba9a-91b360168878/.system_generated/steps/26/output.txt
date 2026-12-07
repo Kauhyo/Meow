@@ -1,0 +1,2 @@
+A1: Vrais filtres coupe (passe-haut / passe-bas) : fréquence + pente (12/24/36/48 dB/oct) → le « gain » est la force de la coupure
+A2: (Recommandé) J'écris le code directement dans ton projet avec plein de commentaires en français, puis je t'explique chaque partie ligne par ligne

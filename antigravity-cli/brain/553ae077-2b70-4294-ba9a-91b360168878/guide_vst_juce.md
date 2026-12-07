@@ -2,11 +2,11 @@
 
 ## Ton environnement (détecté automatiquement)
 
-| Élément | Emplacement | Statut |
-|---|---|---|
-| Visual Studio 2026 Community (v18) | `C:\Program Files\Microsoft Visual Studio\18\Community` | ✅ Charge de travail C++ desktop installée |
-| JUCE **9.0.7** (le plus récent) | `C:\Users\brazi\Documents\JUCE 2\JUCE` | ✅ À utiliser |
-| JUCE 9.0.6 (ancien) | `C:\Users\brazi\Documents\juce-9.0.6-windows\JUCE` | ⚠️ Doublon, à ignorer (ou supprimer plus tard) |
+| Élément                            | Emplacement                                             | Statut                                         |
+| ---------------------------------- | ------------------------------------------------------- | ---------------------------------------------- |
+| Visual Studio 2026 Community (v18) | `C:\Program Files\Microsoft Visual Studio\18\Community` | ✅ Charge de travail C++ desktop installée      |
+| JUCE **9.0.7** (le plus récent)    | `C:\Users\brazi\Documents\JUCE 2\JUCE`                  | ✅ À utiliser                                   |
+| JUCE 9.0.6 (ancien)                | `C:\Users\brazi\Documents\juce-9.0.6-windows\JUCE`      | ⚠️ Doublon, à ignorer (ou supprimer plus tard) |
 
 ---
 
@@ -69,9 +69,63 @@ Le fichier VST3 se trouve ensuite dans :
 
 ---
 
-## Étapes suivantes (après validation de l'étape 3)
+✅ **Étapes 1 à 3 validées** (2026-12-07). Le vrai projet s'appelle **`cettefoiscestlabonne`** (nom du plugin : **MEOW**) :
+`C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\`
 
-- **Étape 4** : visite guidée des 4 fichiers générés (`PluginProcessor.h/.cpp` = le son, `PluginEditor.h/.cpp` = l'interface) + les bases de C++ dont tu as besoin, ni plus ni moins.
-- **Étape 5** : ajouter un bouton rotatif de **volume (gain)** — ton premier vrai code audio.
-- **Étape 6** : rendre les paramètres automatisables dans le DAW (`AudioProcessorValueTreeState`).
-- **Étape 7** : construire **ton** plugin (effet ou synthé), le tester dans ton DAW, compiler en **Release**.
+---
+
+## Étape 4 — Le plugin MEOW : Gain + Coupe-bas + Coupe-haut
+
+### Ce que fait le plugin
+
+| Réglage | Type | Plage | Défaut |
+|---|---|---|---|
+| **Gain** | bouton rotatif | -24 à +24 dB | 0 dB |
+| **Coupe-bas** (passe-haut) – fréquence | bouton rotatif | 20 Hz – 20 kHz | 20 Hz |
+| **Coupe-bas** – pente | menu | 12 / 24 / 36 / 48 dB/oct | 12 |
+| **Coupe-haut** (passe-bas) – fréquence | bouton rotatif | 20 Hz – 20 kHz | 20 kHz |
+| **Coupe-haut** – pente | menu | 12 / 24 / 36 / 48 dB/oct | 12 |
+
+Tous les réglages sont **automatisables dans FL Studio** et **sauvegardés avec le projet `.flp`**.
+
+### Ce qui a été modifié
+1. Ajout du module **`juce_dsp`** (les outils de traitement du son : filtres, gain…) dans le `.jucer`, puis régénération du projet Visual Studio.
+2. Réécriture des 4 fichiers de `Source\` (tous commentés en français). Les fichiers d'origine sont sauvegardés dans `_sauvegarde_original\`.
+
+### Comment le plugin est organisé
+
+```mermaid
+flowchart LR
+    UI["PluginEditor : boutons et menus"] -- "Attachments" --> P["apvts : les 5 paramètres"]
+    FL["FL Studio : automation et sauvegarde"] <--> P
+    P --> PR["PluginProcessor.processBlock"]
+    IN["Son entrant"] --> PR
+    PR --> LC["Coupe-bas : 1 à 4 étages"] --> HC["Coupe-haut : 1 à 4 étages"] --> G["Gain lissé"] --> OUT["Son sortant"]
+```
+
+- **`PluginProcessor`** = le **cerveau audio**. `processBlock()` reçoit le son par petits paquets et fait passer chaque échantillon dans les filtres, puis applique le gain.
+- **`PluginEditor`** = la **façade**. Elle ne touche jamais au son ; elle bouge seulement les paramètres.
+- **`apvts`** (AudioProcessorValueTreeState) = le **tableau de bord partagé** entre les deux, et avec FL Studio.
+- **Une pente de 12 dB/oct = 1 « étage » de filtre.** Pour 48 dB/oct, on enchaîne 4 étages identiques.
+
+### À faire de ton côté
+1. Dans Visual Studio, accepte le message **« Recharger tout »** (le projet a été modifié de l'extérieur).
+2. Lance le **Standalone** avec **F5** et teste les boutons (le Standalone peut lire ton micro / entrée audio : réglages via le bouton *Options* en haut).
+
+## Étape 5 — Tester dans FL Studio
+
+1. ✅ La version **Release** est déjà compilée (plus rapide que Debug, idéale dans FL). Pour la recompiler plus tard : dans Visual Studio, choisis **Release** au lieu de Debug → **Générer → Générer la solution** (Ctrl+Maj+B).
+2. Dans FL Studio : **Options → Manage plugins** → **Plugin search paths** → ajoute le dossier :
+   `C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3`
+3. Clique **Find installed plugins** (scan), puis coche **MEOW** dans la liste (étoile ⭐ = favori).
+4. Sur une piste du **Mixer** → un slot vide → **MEOW**.
+
+> [!WARNING]
+> **Avant de recompiler, ferme FL Studio** (ou retire le plugin du projet) : Windows bloque le fichier `.vst3` tant qu'il est chargé, et la compilation échouerait avec une erreur du type *« impossible d'ouvrir le fichier… en écriture »* (LNK1104).
+
+---
+
+## Étapes suivantes possibles
+- **Étape 6** : interface plus jolie (LookAndFeel personnalisé, boutons dessinés à la main).
+- **Étape 7** : afficher la **courbe de réponse** du filtre dans l'interface.
+- **Étape 8** : ajouter des bandes d'EQ « en cloche » (peak) → un vrai égaliseur.
