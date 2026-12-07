@@ -1,0 +1,101 @@
+Command exited with code 1.
+
+Command output:
+# Meow â€” MÃ©moire & Configuration Antigravity Multi-PC
+
+Ce dÃ©pÃ´t synchronise la mÃ©moire globale (`config/`) et l'historique des conversations (`antigravity-cli/brain/`) d'Antigravity entre plusieurs PC.
+
+## Structure synchronisÃ©e
+
+- `config/GEMINI.md` : MÃ©moire globale et instructions permanentes chargÃ©es automatiquement.
+- `config/rules/` : RÃ¨gles globales additionnelles (`.md`).
+- `config/skills/` : CompÃ©tences personnalisÃ©es (`<skill>/SKILL.md`).
+- `config/mcp_config.json` : Configuration des serveurs MCP.
+- `antigravity-cli/brain/` : ArtÃ©facts, plans et transcriptions des conversations.
+
+## Installation sur un nouveau PC
+
+Dans PowerShell :
+
+```powershell
+cd $HOME\.gemini
+git init
+git remote add origin https://github.com/Kauhyo/Meow.git
+git fetch origin
+git checkout -f -B main origin/main
+```
+
+## Synchronisation rapide
+
+Utiliser le script `sync.ps1` ou les commandes Git habituelles dans `~/.gemini` :
+
+```powershell
+cd $HOME\.gemini
+.\sync.ps1
+```
+---
+# MÃ©moire Globale & Instructions Antigravity
+
+## PrÃ©fÃ©rences GÃ©nÃ©rales
+- **Langue par dÃ©faut** : FranÃ§ais.
+- **Synchronisation multi-PC** : Ce dossier (`~/.gemini`) est synchronisÃ© via le dÃ©pÃ´t Git `https://github.com/Kauhyo/Meow.git`.
+- **Historique des conversations** : Les transcriptions et artÃ©facts des sessions passÃ©es sont conservÃ©s dans `~/.gemini/antigravity-cli/brain/`. Si l'utilisateur fait rÃ©fÃ©rence Ã  un travail effectuÃ© sur son autre PC, consulter les dossiers prÃ©sents dans `brain/`.
+
+## Organisation de la MÃ©moire
+- **MÃ©moire permanente globale** : Ajouter les informations importantes Ã  retenir d'une session Ã  l'autre directement dans ce fichier (`~/.gemini/config/GEMINI.md`).
+- **RÃ¨gles spÃ©cifiques** : Placer les rÃ¨gles thÃ©matiques dans `~/.gemini/config/rules/`.
+- **CompÃ©tences (Skills)** : Placer les procÃ©dures rÃ©utilisables dans `~/.gemini/config/skills/<nom-du-skill>/SKILL.md`.
+---
+# 1. Tout ignorer par dÃ©faut (protÃ¨ge les binaires, le cache, les logs et les paramÃ¨tres systÃ¨me locaux)
+*
+
+# 2. Autoriser les fichiers de base du dÃ©pÃ´t
+!.gitignore
+!README.md
+!sync.ps1
+
+# 3. Autoriser toute la configuration et mÃ©moire globale (Rules, Skills, MCP)
+!config/
+!config/**
+config/.migrated
+config/projects/
+
+# 4. Autoriser la mÃ©moire des conversations et artÃ©facts (Brain)
+!antigravity-cli/
+!antigravity-cli/brain/
+!antigravity-cli/brain/**
+
+# 5. Exclure les fichiers temporaires Ã©ventuels
+*.tmp
+*.log
+---
+# Script de synchronisation rapide de la mÃ©moire Antigravity (Commit + Pull + Push)
+if (Test-Path "C:\Program Files\Git\cmd\git.exe") {
+    $env:Path += ";C:\Program Files\Git\cmd"
+}
+Set-Location $PSScriptRoot
+
+Write-Host "1. Enregistrement des nouveaux souvenirs, rÃ¨gles et conversations locales..." -ForegroundColor Cyan
+git add .
+$status = git status --porcelain
+if ($status) {
+    $date = Get-Date -Format "yyyy-MM-dd HH:mm"
+    git commit -m "Sync mÃ©moire Antigravity ($date)"
+}
+
+Write-Host "2. RÃ©cupÃ©ration des changements distants (git pull)..." -ForegroundColor Cyan
+git pull --rebase --autostash origin main
+
+Write-Host "3. Envoi vers GitHub (git push)..." -ForegroundColor Cyan
+git push -u origin main
+Write-Host "Synchronisation terminÃ©e avec succÃ¨s !" -ForegroundColor Green
+---
+C:\Program Files\Microsoft Visual Studio\18\Community
+---JUCE2 version
+
+Documents\JUCE 2\JUCE\CMakeLists.txt:33:cmake_minimum_required(VERSION 3.22)
+Documents\JUCE 2\JUCE\CMakeLists.txt:37:project(JUCE VERSION 9.0.7 LANGUAGES C CXX)
+Documents\JUCE 2\JUCE\CMakeLists.txt:149:write_basic_package_version_file("${JUCE_BINARY_DIR}/JUCEConfigVersion.cmake"
+Documents\JUCE 2\JUCE\CMakeLists.txt:150:    VERSION ${JUCE_VERSION}
+
+

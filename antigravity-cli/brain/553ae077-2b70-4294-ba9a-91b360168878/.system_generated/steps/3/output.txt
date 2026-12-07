@@ -1,0 +1,15 @@
+Command exited with code 0.
+
+Command output:
+
+Visual Studio Locator version 3.1.7+f39851e70f [query version 4.12.26.35335]
+Copyright (C) Microsoft Corporation. All rights reserved.
+
+FullName                                        
+--------                                        
+C:\Users\brazi\Documents\JUCE 2                 
+C:\Users\brazi\Documents\juce-9.0.6-windows     
+C:\Users\brazi\Documents\JUCE 2\JUCE            
+C:\Users\brazi\Documents\juce-9.0.6-windows\JUCE
+
+
