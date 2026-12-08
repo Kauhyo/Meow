@@ -1,0 +1,86 @@
+Command exited with code 0.
+
+Command output:
+[07/12/2026 17:43:46]             Finished (LoadExistingPresetsToList) - count=146
+[07/12/2026 17:43:46]         Finished (LoadExistingPresets) - count=146
+[07/12/2026 17:43:46]     Loaded existing presets - count=146
+[07/12/2026 17:43:46]     Ensure plugins still exist
+[07/12/2026 17:43:46]     Deleted missing presets - count=146
+[07/12/2026 17:43:46]     Find files
+[07/12/2026 17:43:46]     Find plugins
+[07/12/2026 17:43:46]         Scanning FL
+[07/12/2026 17:43:46]             Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+[07/12/2026 17:43:46]             search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+[07/12/2026 17:43:46]             Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+[07/12/2026 17:43:46]             search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+[07/12/2026 17:43:47]             Found 139 plugins
+[07/12/2026 17:43:47]             Finished (FL)
+[07/12/2026 17:43:47]         Scanning VST3
+[07/12/2026 17:43:47]             Scanning... [VST3] C:\Program Files\Common Files\VST3\
+[07/12/2026 17:43:47]             search path: C:\Program Files\Common Files\VST3\
+[07/12/2026 17:43:47]             Found 3 plugins
+[07/12/2026 17:43:47]             Finished (VST3)
+[07/12/2026 17:43:47]         Scanning VST
+[07/12/2026 17:43:47]             Scanning... [VST] C:\Program Files\Common Files\VST2\
+[07/12/2026 17:43:47]             search path: C:\Program Files\Common Files\VST2\
+[07/12/2026 17:43:47]             Scanning... [VST] c:\program files\image-line\fl studio 2026\Plugins\VST\
+[07/12/2026 17:43:47]             search path: c:\program files\image-line\fl studio 2026\Plugins\VST\
+[07/12/2026 17:43:47]             Scanning... [VST] C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\
+[07/12/2026 17:43:47]             search path: C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\
+[07/12/2026 17:43:47]             Found 3 plugins
+[07/12/2026 17:43:47]             Finished (VST)
+[07/12/2026 17:43:47]         Scanning CLAP
+[07/12/2026 17:43:47]             Found 0 plugins
+[07/12/2026 17:43:47]             Finished (CLAP)
+[07/12/2026 17:43:47]         Finished (find plugins)
+[07/12/2026 17:43:47]     Verify plugins
+[07/12/2026 17:43:47]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Control Surface\Control Surface_x64.dll
+[07/12/2026 17:43:47]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Distructor\Distructor_x64.dll
+[07/12/2026 17:43:47]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Edison\Edison_x64.dll
+---
+[07/12/2026 17:45:38]     Find files
+[07/12/2026 17:45:38]     Find plugins
+[07/12/2026 17:45:38]         Scanning FL
+[07/12/2026 17:45:38]             Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+[07/12/2026 17:45:38]             search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+[07/12/2026 17:45:38]             Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+[07/12/2026 17:45:38]             search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+[07/12/2026 17:45:38]             Found 139 plugins
+[07/12/2026 17:45:38]             Finished (FL)
+[07/12/2026 17:45:38]         Scanning VST3
+[07/12/2026 17:45:38]             Scanning... [VST3] C:\Program Files\Common Files\VST3\
+[07/12/2026 17:45:38]             search path: C:\Program Files\Common Files\VST3\
+[07/12/2026 17:45:38]             Found 3 plugins
+[07/12/2026 17:45:38]             Finished (VST3)
+[07/12/2026 17:45:38]         Scanning VST
+[07/12/2026 17:45:38]             Scanning... [VST] C:\Program Files\Common Files\VST2\
+[07/12/2026 17:45:38]             search path: C:\Program Files\Common Files\VST2\
+[07/12/2026 17:45:38]             Scanning... [VST] c:\program files\image-line\fl studio 2026\Plugins\VST\
+[07/12/2026 17:45:38]             search path: c:\program files\image-line\fl studio 2026\Plugins\VST\
+[07/12/2026 17:45:38]             Scanning... [VST] C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabonne.vst3\Contents\x86_64-win\
+[07/12/2026 17:45:38]             search path: C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabonne.vst3\Contents\x86_64-win\
+[07/12/2026 17:45:38]             Found 2 plugins
+[07/12/2026 17:45:38]             Finished (VST)
+[07/12/2026 17:45:38]         Scanning CLAP
+[07/12/2026 17:45:38]             Found 0 plugins
+[07/12/2026 17:45:38]             Finished (CLAP)
+[07/12/2026 17:45:38]         Finished (find plugins)
+[07/12/2026 17:45:38]     Verify plugins
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Control Surface\Control Surface_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Distructor\Distructor_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Edison\Edison_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Effector\Effector_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Emphasis\Emphasis_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Emphasizer\Emphasizer_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\EQUO\EQUO_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\FL Studio Mobile Rack FX\FL Studio Mobile Rack FX_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Frequency Shifter\Frequency Shifter_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Frequency Splitter\Frequency Splitter_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity 7 Band EQ\Fruity 7 Band EQ_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Balance\Fruity Balance_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Bass Boost\Fruity Bass Boost_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Big Clock\Fruity Big Clock_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Blood Overdrive\Fruity Blood Overdrive_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Center\Fruity Center_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Chorus\Fruity Chorus_x64.dll
+[07/12/2026 17:45:38]     Skipped - C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\Fruity Compressor\Fruity Compressor_x64.dll

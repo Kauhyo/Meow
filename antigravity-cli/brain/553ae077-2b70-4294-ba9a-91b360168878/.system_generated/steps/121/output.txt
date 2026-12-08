@@ -1,0 +1,3 @@
+A1: 5 bandes (Low, Low-Mid, Mid, High-Mid, High) : Fréquence + Gain (-12/+12 dB) par bande
+A2: (Recommandé) Palette de ta capture (Violet, Bleu acier, Magenta/Rose, Indigo + Gris métal pour les filtres)
+A3: je veux tout : le vu mètre, le bouton eq in, courbe de ré^ponse

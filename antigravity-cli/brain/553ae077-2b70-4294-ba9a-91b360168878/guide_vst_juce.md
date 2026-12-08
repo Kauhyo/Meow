@@ -114,18 +114,53 @@ flowchart LR
 
 ## Étape 5 — Tester dans FL Studio
 
+> [!IMPORTANT]
+> **Spécificité FL Studio** : les chemins personnalisés (*Plugin search paths*) ne scannent que les anciens **VST2 (`.dll`)**. Pour les **VST3**, FL Studio regarde uniquement dans le dossier officiel de Windows : **`C:\Program Files\Common Files\VST3\`**.
+
 1. ✅ La version **Release** est déjà compilée (plus rapide que Debug, idéale dans FL). Pour la recompiler plus tard : dans Visual Studio, choisis **Release** au lieu de Debug → **Générer → Générer la solution** (Ctrl+Maj+B).
-2. Dans FL Studio : **Options → Manage plugins** → **Plugin search paths** → ajoute le dossier :
-   `C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3`
-3. Clique **Find installed plugins** (scan), puis coche **MEOW** dans la liste (étoile ⭐ = favori).
+2. Copie le dossier **`cettefoiscestlabonne.vst3`** depuis :
+   `C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\`
+   et colle-le dans :
+   **`C:\Program Files\Common Files\VST3\`** *(clique sur « Continuer » si Windows demande les droits administrateur)*.
+3. Dans FL Studio : **Options → Manage plugins** → clique **Find installed plugins** (avec *Verify plugins* coché), puis coche l'étoile ⭐ à côté de **MEOW**.
 4. Sur une piste du **Mixer** → un slot vide → **MEOW**.
+
+### Astuce : ne plus jamais copier-coller le `.vst3` (lien de dossier)
+Ferme FL Studio, ouvre **PowerShell en tant qu'administrateur** et exécute ces 2 lignes une seule fois :
+```powershell
+Remove-Item "C:\Program Files\Common Files\VST3\cettefoiscestlabonne.vst3" -Recurse -Force
+New-Item -ItemType Junction -Path "C:\Program Files\Common Files\VST3\cettefoiscestlabonne.vst3" -Target "C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabonne.vst3"
+```
+Dès que tu recompiles en **Release**, FL Studio a automatiquement la nouvelle version.
+
+### Où voir ton code dans Visual Studio
+Dans l'**Explorateur de solutions** (à droite, ou menu *Affichage → Explorateur de solutions* / `Ctrl+Alt+L`) :
+`cettefoiscestlabonne_SharedCode` → `cettefoiscestlabonne` → `Source` → double-clique sur l'un des 4 fichiers (`PluginProcessor.h/.cpp` et `PluginEditor.h/.cpp`).
 
 > [!WARNING]
 > **Avant de recompiler, ferme FL Studio** (ou retire le plugin du projet) : Windows bloque le fichier `.vst3` tant qu'il est chargé, et la compilation échouerait avec une erreur du type *« impossible d'ouvrir le fichier… en écriture »* (LNK1104).
 
 ---
 
-## Étapes suivantes possibles
-- **Étape 6** : interface plus jolie (LookAndFeel personnalisé, boutons dessinés à la main).
-- **Étape 7** : afficher la **courbe de réponse** du filtre dans l'interface.
-- **Étape 8** : ajouter des bandes d'EQ « en cloche » (peak) → un vrai égaliseur.
+## Étape 6 — MEOW CHANNEL (v2 façon console SSL) ✅
+
+### Ce qui a été ajouté (2026-12-08)
+- **Design hardware SSL** (`Source/SslUi.h`) : façade en métal brossé anthracite, bandeaux blancs SSL, potards colorés SSL avec jupe métallique et graduations (Indigo, Bleu SSL 12, Violet, Prune, Rose SSL + Gris métal pour les filtres), vis de rack.
+- **5 bandes d'EQ** (chacune avec **Fréquence** + **Gain de -12 à +12 dB**) :
+  - **LOW** *(Low Shelf)* : `30 – 350 Hz` (Indigo)
+  - **LO-MID** *(Bell)* : `120 – 1200 Hz` (Bleu acier)
+  - **MID** *(Bell)* : `300 – 3000 Hz` (Violet)
+  - **HI-MID** *(Bell)* : `1k – 8k Hz` (Prune)
+  - **HIGH** *(High Shelf)* : `3k – 18k Hz` (Rose SSL)
+- **Filtres conservés** : Coupe-bas (HPF) et Coupe-haut (LPF) avec pente `12 / 24 / 36 / 48 dB/oct`.
+- **Fader Master vertical SSL** : `-60 dB (-∞)` à `+12 dB` avec `0 dB` placé aux 3/4 comme sur une vraie console, accompagné d'un **VU-mètre LED stéréo** (vert / jaune / rouge + pic maintenu).
+- **Bouton lumineux `EQ IN`** : bypass doux (fondu 15 ms sans clic) façon Violet EQ.
+- **Écran de courbe de réponse EQ** en haut du plugin : affiche en temps réel la courbe exacte combinant les coupes et les 5 bandes, avec les 5 pastilles colorées.
+
+> [!TIP]
+> **Double-clique** sur n'importe quel potard (ou sur le fader Master) pour le remettre instantanément à sa valeur par défaut (`0.0 dB` pour les gains et le Master).
+
+### Prochaines pistes possibles
+- Rendre les pastilles de la courbe **déplaçables à la souris** (drag & drop sur l'écran EQ).
+- Ajouter un **analyseur de spectre (FFT)** en arrière-plan de la courbe EQ.
+- Ajouter un **compresseur de tranche SSL** ou un réglage de **Q (largeur)** sur les bandes médiums.

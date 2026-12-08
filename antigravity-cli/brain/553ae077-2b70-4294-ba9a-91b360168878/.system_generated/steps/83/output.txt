@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+  - ✅ Étape 4 (2026-12-07) : plugin Gain (-24/+24 dB) + Coupe-bas + Coupe-haut (Butterworth, fréquence + pente 12/24/36/48 dB/oct, choix de l'utilisateur), module `juce_dsp` ajouté, code commenté en français, compile en Debug et Release (sauvegarde des fichiers d'origine dans `_sauvegarde_original\`).
+Current branch main is up to date.
+3. Envoi vers GitHub (git push)...
+To https://github.com/Kauhyo/Meow.git
+   e2340ec..80beca2  main -> main
+branch 'main' set up to track 'origin/main'.
+Synchronisation terminÃ©e avec succÃ¨s !

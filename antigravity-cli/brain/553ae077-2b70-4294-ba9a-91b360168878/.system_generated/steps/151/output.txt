@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+
+Name           CPU WorkingSet64
+----           --- ------------
+link    852,140625   1381089280
+MSBuild   1,015625     67391488
+MSBuild     3,0625    101818368
+MSBuild     2,0625     88449024
+
+

@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:62:    /** An 
+optional lambda function that converts a non-normalised value to a string with a maximum length. This may be used by 
+hosts to display the parameter's value. */
+> Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:63:    
+[[nodiscard]] auto withStringFromValueFunction (StringFromValue x)                       const { return withMember 
+(asDerived(), &Derived::stringFromValue, std::move (x)); }
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:64:
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:65:    /** An 
+optional lambda function that parses a string and converts it into a non-normalised value. Some hosts use this to 
+allow users to type in parameter values. */
+> Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:66:    
+[[nodiscard]] auto withValueFromStringFunction (ValueFromString x)                       const { return withMember 
+(asDerived(), &Derived::valueFromString, std::move (x)); }
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:67:
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:68:    /** See 
+AudioProcessorParameterWithIDAttributes::withLabel() */
+  Documents\JUCE 2\JUCE\modules\juce_audio_processors_headless\utilities\juce_RangedAudioParameter.h:69:    
+[[nodiscard]] auto withLabel (String x)                                                  const { return withMember 
+(asDerived(), &Derived::attributes, attributes.withLabel (std::move (x))); }
+
+

@@ -1,0 +1,34 @@
+Command exited with code 1.
+
+Command output:
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:92:        static std::array<NumericType, 6> 
+makeLowShelf (double sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:103:        static std::array<NumericType, 6> 
+makeHighShelf (double sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:115:        static std::array<NumericType, 6> 
+makePeakFilter (double sampleRate,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:220:        static Ptr makeLowShelf (double 
+sampleRate, NumericType cutOffFrequency,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:229:        static Ptr makeHighShelf (double 
+sampleRate, NumericType cutOffFrequency,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:239:        static Ptr makePeakFilter (double 
+sampleRate, NumericType centreFrequency,
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:249:        double getMagnitudeForFrequency (double 
+frequency, double sampleRate) const noexcept;
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:254:        void getMagnitudeForFrequencyArray 
+(const double* frequencies, double* magnitudes,
+--- VST3 junction check ---
+
+
+
+
+FullName   : C:\Program Files\Common Files\VST3\cettefoiscestlabonne.vst3
+Attributes : Directory, ReparsePoint
+LinkType   : Junction
+Target     : {C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefo
+             iscestlabonne.vst3}
+
+
+
+--- Check if FL Studio is running ---

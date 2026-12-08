@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+
+IdentityReference                                                                       FileSystemRights AccessControlT
+                                                                                                                    ype
+-----------------                                                                       ---------------- --------------
+NT SERVICE\TrustedInstaller                                                                  FullControl          Allow
+NT SERVICE\TrustedInstaller                                                                    268435456          Allow
+AUTORITE NT\Système                                                                          FullControl          Allow
+AUTORITE NT\Système                                                                            268435456          Allow
+BUILTIN\Administrateurs                                                                      FullControl          Allow
+BUILTIN\Administrateurs                                                                        268435456          Allow
+BUILTIN\Utilisateurs                                                         ReadAndExecute, Synchronize          Allow
+BUILTIN\Utilisateurs                                                                         -1610612736          Allow
+CREATEUR PROPRIETAIRE                                                                          268435456          Allow
+AUTORITÉ DE PACKAGE D’APPLICATION\TOUS LES PACKAGES D’APPLICATION            ReadAndExecute, Synchronize          Allow
+AUTORITÉ DE PACKAGE D’APPLICATION\TOUS LES PACKAGES D’APPLICATION                            -1610612736          Allow
+AUTORITÉ DE PACKAGE D’APPLICATION\TOUS LES PACKAGES D’APPLICATION RESTREINTS ReadAndExecute, Synchronize          Allow
+AUTORITÉ DE PACKAGE D’APPLICATION\TOUS LES PACKAGES D’APPLICATION RESTREINTS                 -1610612736          Allow
+
+
+
+BUILTIN\Administrateurs                                      Alias             S-1-5-32-544 Groupe utilisé pour les 
+refus uniquement            
+
+

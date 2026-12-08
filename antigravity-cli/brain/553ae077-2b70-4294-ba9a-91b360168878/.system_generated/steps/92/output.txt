@@ -1,0 +1,45 @@
+Command exited with code 0.
+
+Command output:
+--- Common Files VST3 ---
+
+Name                          Mode  
+----                          ----  
+Celemony                      d-----
+Roland                        d-r---
+Youlean Loudness Meter 2.vst3 -a----
+
+
+--- User Local VST3 ---
+--- FL Studio Plugin Manager config ---
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database                                                  
+C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin presets                                                   
+C:\Users\brazi\Documents\Image-Line\FL Studio\Support\New plugin archive                                               
+C:\Users\brazi\Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log                               
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge                                                                         
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView                                                               
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\AutoLaunchProtocolsComponent                                  
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\CertificateRevocation                                         
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\component_crx_cache                                           
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\Crashpad                                                      
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\Default                                                       
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\extensions_crx_cache                                          
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\GPUPersistentCache                                            
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\GrShaderCache                                                 
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\hyphen-data                                                   
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\MEIPreload                                                    
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\OriginTrials                                                  
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\PKIMetadata                                                   
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\ShaderCache                                                   
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\SmartScreen                                                   
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\Speech Recognition                                            
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\Subresource Filter                                            
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\Trust Protection Lists                                        
+C:\Users\brazi\AppData\Roaming\Image-Line\Edge\EBWebView\TrustTokenKeyCommitments                                      
+--- VST3 binary size ---
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabon...
+
+

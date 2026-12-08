@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+        */
+        static Ptr makeLowShelf (double sampleRate, NumericType cutOffFrequency,
+                                 NumericType Q, NumericType gainFactor);
+
+        /** Returns the coefficients for a high-pass shelf filter with variable Q and gain.
+
+            The gain is a scale factor that the high frequencies are multiplied by, so values
+            greater than 1.0 will boost the high frequencies, values less than 1.0 will
+            attenuate them.
+        */
+        static Ptr makeHighShelf (double sampleRate, NumericType cutOffFrequency,
+                                  NumericType Q, NumericType gainFactor);
+
+        /** Returns the coefficients for a peak filter centred around a
+            given frequency, with a variable Q and gain.
+
+            The gain is a scale factor that the centre frequencies are multiplied by, so
+            values greater than 1.0 will boost the centre frequencies, values less than
+            1.0 will attenuate them.
+        */
+        static Ptr makePeakFilter (double sampleRate, NumericType centreFrequency,
+                                   NumericType Q, NumericType gainFactor);
+
+        //==============================================================================
+        /** Returns the filter order associated with the coefficients */
+        size_t getFilterOrder() const noexcept;
+
+        /** Returns the magnitude frequency response of the filter for a given frequency
+            and sample rate
+        */
+        double getMagnitudeForFrequency (double frequency, double sampleRate) const noexcept;
+
+        /** Returns the magnitude frequency response of the filter for a given frequency array
+            and sample rate.
+        */
+        void getMagnitudeForFrequencyArray (const double* frequencies, double* magnitudes,
+                                            size_t numSamples, double sampleRate) const noexcept;
+
+        /** Returns the phase frequency response of the filter for a given frequency and
+            sample rate
+        */
+--- LookAndFeel_V4 signatures ---
+
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\lookandfeel\juce_LookAndFeel_V4.h:128:    void drawToggleButton 
+(Graphics&, ToggleButton&,
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\lookandfeel\juce_LookAndFeel_V4.h:197:    void drawComboBox (Graphics&, 
+int width, int height, bool isButtonDown,
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\lookandfeel\juce_LookAndFeel_V4.h:206:    void drawLinearSlider 
+(Graphics&, int x, int y, int width, int height,
+Documents\JUCE 2\JUCE\modules\juce_gui_basics\lookandfeel\juce_LookAndFeel_V4.h:210:    void drawRotarySlider 
+(Graphics&, int x, int y, int width, int height,
+--- ButtonAttachment ---
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:591:        During 
+the lifetime of this ButtonAttachment object, it keeps the two things in
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:596:    class 
+JUCE_API  ButtonAttachment
+Documents\JUCE 2\JUCE\modules\juce_audio_processors\utilities\juce_AudioProcessorValueTreeState.h:599:        
+ButtonAttachment (AudioProcessorValueTreeState& stateToUse,
+
+

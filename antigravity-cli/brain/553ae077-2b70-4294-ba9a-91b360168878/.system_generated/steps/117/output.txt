@@ -1,0 +1,25 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                     LastWriteTime         Length
+--------                                                                     -------------         ------
+C:\Users\brazi\Desktop\Capture d'écran 2026-12-08 100505.png                 08/12/2026 10:05:05   211991
+C:\Users\brazi\Desktop\Petit Planet.lnk                                      07/12/2026 14:37:05     1971
+C:\Users\brazi\Desktop\mapping à la merde.wav                                03/12/2026 14:51:38 10240184
+C:\Users\brazi\Desktop\Roblox Player.lnk                                     02/12/2026 14:04:49     1463
+C:\Users\brazi\Desktop\Beamer.lnk                                            01/12/2026 11:55:06     1201
+C:\Users\brazi\Desktop\Visual Studio Code.lnk                                01/12/2026 10:52:32     1456
+C:\Users\brazi\Desktop\SolidStateLogic_UsbAudio_v5.72.3_2025-03-20_setup.exe 26/11/2026 10:34:04  6849560
+C:\Users\brazi\Desktop\WordCraft.lnk                                         26/11/2026 08:13:27     2605
+C:\Users\brazi\Desktop\Araneo.lnk                                            24/11/2026 22:14:09     1104
+C:\Users\brazi\Desktop\NEXO NeMo.lnk                                         24/11/2026 15:17:30      975
+C:\Users\brazi\Desktop\The.Binding.of.Isaac-Repentance-SteamRIP.com          19/11/2026 08:50:06         
+C:\Users\brazi\Desktop\Todoist.lnk                                           19/11/2026 08:38:33     2774
+C:\Users\brazi\Desktop\IPedit V4.2.0.lnk                                     17/11/2026 15:53:32     1882
+C:\Users\brazi\Desktop\AZedit V6.2.0.lnk                                     17/11/2026 15:53:29     1733
+C:\Users\brazi\Desktop\Scritchy-Scratchy-SteamRIP.com                        17/11/2026 10:17:09         
+--- VST3 link check ---
+                                                                                                         
+
+

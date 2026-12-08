@@ -1,0 +1,247 @@
+Command exited with code 0.
+
+Command output:
+
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:530:[07/12/2026 17:43:47]             
+Scanning... [VST] C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:531:[07/12/2026 17:43:47]             
+search path: C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:532:[07/12/2026 17:43:47]             
+Found 3 plugins
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:533:[07/12/2026 17:43:47]             
+Finished (VST)
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:534:[07/12/2026 17:43:47]         Scanning 
+CLAP
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:535:[07/12/2026 17:43:47]             
+Found 0 plugins
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:536:[07/12/2026 17:43:47]             
+Finished (CLAP)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:537:[07/12/2026 17:43:47]         Finished 
+(find plugins)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:676:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\Transistor Bass\Transistor Bass_x64.dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:677:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\Wave Traveller\Wave Traveller_x64.dll
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:678:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Common Files\VST3\Celemony\Melodyne\Melodyne.vst3
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:679:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Common Files\VST3\Roland\ZENOLOGY\ZENOLOGY.vst3
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:680:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Common Files\VST3\Youlean Loudness Meter 2.vst3
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:681:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Common Files\VST2\FL Studio VSTi (Multi).dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:682:[07/12/2026 17:43:47]     Skipped - 
+C:\Program Files\Common Files\VST2\FL Studio VSTi.dll
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:683:[07/12/2026 17:43:47]     Skipped - C:\
+Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabonne.dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:684:[07/12/2026 17:43:47]     Add plugins 
+to list
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:685:[07/12/2026 17:43:47]     Clean up 
+plugin names
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:686:[07/12/2026 17:43:47]     Added new 
+files as presets and combined - count=146
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:687:[07/12/2026 17:43:47]     Store presets
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:688:[07/12/2026 17:43:47]     Store all 
+presets - count=146 dbpath="C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:689:[07/12/2026 17:43:47]         Store 
+preset "Control Surface" - effect=1
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:690:[07/12/2026 17:43:47]         Save 
+"Control Surface": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\Fruity\Control Surface.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:691:[07/12/2026 17:43:47]         Store 
+preset "Distructor" - effect=1
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:966:[07/12/2026 17:43:47]         Save 
+"Wave Traveller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\Fruity\Wave Traveller.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:967:[07/12/2026 17:43:47]         Store 
+preset "Melodyne" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:968:[07/12/2026 17:43:47]         Save 
+"Melodyne": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\VST3\Melodyne.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:969:[07/12/2026 17:43:47]         Store 
+preset "ZENOLOGY" - effect=0
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:970:[07/12/2026 17:43:47]         Save 
+"ZENOLOGY": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST3\ZENOLOGY.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:971:[07/12/2026 17:43:47]         Store 
+preset "Youlean Loudness Meter 2" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:972:[07/12/2026 17:43:47]         Save 
+"Youlean Loudness Meter 2": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\VST3\Youlean Loudness Meter 2.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:973:[07/12/2026 17:43:47]         Store 
+preset "FL Studio VSTi (multi)" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:974:[07/12/2026 17:43:47]         Save "FL 
+Studio VSTi (multi)": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST\FL Studio VSTi (multi).fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:975:[07/12/2026 17:43:47]         Store 
+preset "FL Studio VSTi" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:976:[07/12/2026 17:43:47]         Save "FL 
+Studio VSTi": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST\FL Studio VSTi.fst"
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:977:[07/12/2026 17:43:47]         Store 
+preset "cettefoiscestlabonne" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:978:[07/12/2026 17:43:47]         Store 
+preset "cettefoiscestlabonne" - effect=0
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:979:[07/12/2026 17:43:47]         Store 
+preset "cettefoiscestlabonne_2" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:980:[07/12/2026 17:43:47]         Store 
+preset "cettefoiscestlabonne_2" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:981:[07/12/2026 17:43:47]         Finished 
+(store all presets)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:982:[07/12/2026 17:43:47]     Store plugin 
+IDs
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:983:[07/12/2026 17:43:47]     Finished 
+(Scan - internal) 0s
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:984:[07/12/2026 17:43:47] Thread terminated
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:985:[07/12/2026 17:45:38] Scan
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:986:[07/12/2026 17:45:38]   [FL] 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:987:[07/12/2026 17:45:38]   [FL] 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:988:[07/12/2026 17:45:38]   [VST3] 
+C:\Program Files\Common Files\VST3\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:989:[07/12/2026 17:45:38]   [VST] 
+C:\Program Files\Common Files\VST2\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:990:[07/12/2026 17:45:38]   [VST] 
+c:\program files\image-line\fl studio 2026\Plugins\VST\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:991:[07/12/2026 17:45:38]   [VST] C:\Users\
+brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoiscestlabonne.vst3\Cont
+ents\x86_64-win\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:992:[07/12/2026 17:45:38]   Options: 
+noscannerexe verify store bridge threaded
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:993:[07/12/2026 17:45:38] Scan - internal
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:994:[07/12/2026 17:45:38]     
+LoadExistingPresets
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:995:[07/12/2026 17:45:38]         
+LoadExistingPresetsToList
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:996:[07/12/2026 17:45:38]             
+Finished (LoadExistingPresetsToList) - count=146
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1001:[07/12/2026 17:45:38]     Find files
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1002:[07/12/2026 17:45:38]     Find plugins
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1003:[07/12/2026 17:45:38]         
+Scanning FL
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1004:[07/12/2026 17:45:38]             
+Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1005:[07/12/2026 17:45:38]             
+search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Effects\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1006:[07/12/2026 17:45:38]             
+Scanning... [FL] C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1007:[07/12/2026 17:45:38]             
+search path: C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1008:[07/12/2026 17:45:38]             
+Found 139 plugins
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1009:[07/12/2026 17:45:38]             
+Finished (FL)
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1010:[07/12/2026 17:45:38]         
+Scanning VST3
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1011:[07/12/2026 17:45:38]             
+Scanning... [VST3] C:\Program Files\Common Files\VST3\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1012:[07/12/2026 17:45:38]             
+search path: C:\Program Files\Common Files\VST3\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1013:[07/12/2026 17:45:38]             
+Found 3 plugins
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1014:[07/12/2026 17:45:38]             
+Finished (VST3)
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1015:[07/12/2026 17:45:38]         
+Scanning VST
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1016:[07/12/2026 17:45:38]             
+Scanning... [VST] C:\Program Files\Common Files\VST2\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1017:[07/12/2026 17:45:38]             
+search path: C:\Program Files\Common Files\VST2\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1018:[07/12/2026 17:45:38]             
+Scanning... [VST] c:\program files\image-line\fl studio 2026\Plugins\VST\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1019:[07/12/2026 17:45:38]             
+search path: c:\program files\image-line\fl studio 2026\Plugins\VST\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1020:[07/12/2026 17:45:38]             
+Scanning... [VST] C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cet
+tefoiscestlabonne.vst3\Contents\x86_64-win\
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1021:[07/12/2026 17:45:38]             
+search path: C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\VST3\cettefoi
+scestlabonne.vst3\Contents\x86_64-win\
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1022:[07/12/2026 17:45:38]             
+Found 2 plugins
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1023:[07/12/2026 17:45:38]             
+Finished (VST)
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1024:[07/12/2026 17:45:38]         
+Scanning CLAP
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1025:[07/12/2026 17:45:38]             
+Found 0 plugins
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1026:[07/12/2026 17:45:38]             
+Finished (CLAP)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1027:[07/12/2026 17:45:38]         
+Finished (find plugins)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1166:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\Transistor Bass\Transistor Bass_x64.dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1167:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Image-Line\FL Studio 2026\Plugins\Fruity\Generators\Wave Traveller\Wave Traveller_x64.dll
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1168:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Common Files\VST3\Celemony\Melodyne\Melodyne.vst3
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1169:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Common Files\VST3\Roland\ZENOLOGY\ZENOLOGY.vst3
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1170:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Common Files\VST3\Youlean Loudness Meter 2.vst3
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1171:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Common Files\VST2\FL Studio VSTi (Multi).dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1172:[07/12/2026 17:45:38]     Skipped - 
+C:\Program Files\Common Files\VST2\FL Studio VSTi.dll
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1173:[07/12/2026 17:45:38]     Add plugins 
+to list
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1175:[07/12/2026 17:45:38]     Added new 
+files as presets and combined - count=146
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1176:[07/12/2026 17:45:38]     Store 
+presets
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1177:[07/12/2026 17:45:38]     Store all 
+presets - count=146 dbpath="C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1178:[07/12/2026 17:45:38]         Store 
+preset "Control Surface" - effect=1
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1179:[07/12/2026 17:45:38]         Save 
+"Control Surface": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\Fruity\Control Surface.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1180:[07/12/2026 17:45:38]         Store 
+preset "Distructor" - effect=1
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1455:[07/12/2026 17:45:38]         Save 
+"Wave Traveller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\Fruity\Wave Traveller.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1456:[07/12/2026 17:45:38]         Store 
+preset "Melodyne" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1457:[07/12/2026 17:45:38]         Save 
+"Melodyne": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\VST3\Melodyne.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1458:[07/12/2026 17:45:38]         Store 
+preset "ZENOLOGY" - effect=0
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1459:[07/12/2026 17:45:38]         Save 
+"ZENOLOGY": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST3\ZENOLOGY.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1460:[07/12/2026 17:45:38]         Store 
+preset "Youlean Loudness Meter 2" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1461:[07/12/2026 17:45:38]         Save 
+"Youlean Loudness Meter 2": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Effects\VST3\Youlean Loudness Meter 2.fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1462:[07/12/2026 17:45:38]         Store 
+preset "FL Studio VSTi (multi)" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1463:[07/12/2026 17:45:38]         Save 
+"FL Studio VSTi (multi)": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST\FL Studio VSTi (multi).fst"
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1464:[07/12/2026 17:45:38]         Store 
+preset "FL Studio VSTi" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1465:[07/12/2026 17:45:38]         Save 
+"FL Studio VSTi": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin 
+database\Installed\Generators\VST\FL Studio VSTi.fst"
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1466:[07/12/2026 17:45:38]         Store 
+preset "cettefoiscestlabonne" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1467:[07/12/2026 17:45:38]         Store 
+preset "cettefoiscestlabonne" - effect=0
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1468:[07/12/2026 17:45:38]         Store 
+preset "cettefoiscestlabonne_2" - effect=1
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1469:[07/12/2026 17:45:38]         Store 
+preset "cettefoiscestlabonne_2" - effect=0
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1470:[07/12/2026 17:45:38]         
+Finished (store all presets)
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1471:[07/12/2026 17:45:38]     Store 
+plugin IDs
+> Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1472:[07/12/2026 17:45:38]     Finished 
+(Scan - internal) 0s
+  Documents\Image-Line\FL Studio\Support\Logs\PluginManager v1.8.1.5654.log:1473:[07/12/2026 17:45:38] Thread 
+terminated
+
+

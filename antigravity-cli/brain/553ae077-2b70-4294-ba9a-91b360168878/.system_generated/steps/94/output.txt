@@ -1,0 +1,83 @@
+Command exited with code 0.
+
+Command output:
+[07/12/2026 17:45:38]         Store preset "Fruity DX10" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity DX10": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity DX10.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Envelope Controller" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Envelope Controller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Envelope Controller.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Granulizer" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Granulizer": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Granulizer.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Keyboard Controller" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Keyboard Controller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Keyboard Controller.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Slicer" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Slicer": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Slicer.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Slicer 2" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Slicer 2": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Slicer 2.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Video Player" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Video Player": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Video Player.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Voltage Controller" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Voltage Controller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Voltage Controller.fst"
+[07/12/2026 17:45:38]         Store preset "Fruity Wrapper" - effect=0
+[07/12/2026 17:45:38]         Save "Fruity Wrapper": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Fruity Wrapper.fst"
+[07/12/2026 17:45:38]         Store preset "GMS" - effect=0
+[07/12/2026 17:45:38]         Save "GMS": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\GMS.fst"
+[07/12/2026 17:45:38]         Store preset "Harmless" - effect=0
+[07/12/2026 17:45:38]         Save "Harmless": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Harmless.fst"
+[07/12/2026 17:45:38]         Store preset "Harmor" - effect=0
+[07/12/2026 17:45:38]         Save "Harmor": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Harmor.fst"
+[07/12/2026 17:45:38]         Store preset "Kepler" - effect=0
+[07/12/2026 17:45:38]         Save "Kepler": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Kepler.fst"
+[07/12/2026 17:45:38]         Store preset "Kepler Exo" - effect=0
+[07/12/2026 17:45:38]         Save "Kepler Exo": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Kepler Exo.fst"
+[07/12/2026 17:45:38]         Store preset "MIDI Out" - effect=0
+[07/12/2026 17:45:38]         Save "MIDI Out": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\MIDI Out.fst"
+[07/12/2026 17:45:38]         Store preset "Minisynth" - effect=0
+[07/12/2026 17:45:38]         Save "Minisynth": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Minisynth.fst"
+[07/12/2026 17:45:38]         Store preset "Morphine" - effect=0
+[07/12/2026 17:45:38]         Save "Morphine": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Morphine.fst"
+[07/12/2026 17:45:38]         Store preset "Ogun" - effect=0
+[07/12/2026 17:45:38]         Save "Ogun": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Ogun.fst"
+[07/12/2026 17:45:38]         Store preset "Patcher" - effect=0
+[07/12/2026 17:45:38]         Save "Patcher": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Patcher.fst"
+[07/12/2026 17:45:38]         Store preset "Plucked!" - effect=0
+[07/12/2026 17:45:38]         Save "Plucked!": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Plucked!.fst"
+[07/12/2026 17:45:38]         Store preset "PoiZone" - effect=0
+[07/12/2026 17:45:38]         Save "PoiZone": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\PoiZone.fst"
+[07/12/2026 17:45:38]         Store preset "ReWired" - effect=0
+[07/12/2026 17:45:38]         Save "ReWired": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\ReWired.fst"
+[07/12/2026 17:45:38]         Store preset "Sakura" - effect=0
+[07/12/2026 17:45:38]         Save "Sakura": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Sakura.fst"
+[07/12/2026 17:45:38]         Store preset "Sawer" - effect=0
+[07/12/2026 17:45:38]         Save "Sawer": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Sawer.fst"
+[07/12/2026 17:45:38]         Store preset "SimSynth" - effect=0
+[07/12/2026 17:45:38]         Save "SimSynth": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\SimSynth.fst"
+[07/12/2026 17:45:38]         Store preset "Slicex" - effect=0
+[07/12/2026 17:45:38]         Save "Slicex": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Slicex.fst"
+[07/12/2026 17:45:38]         Store preset "Soundfont Player" - effect=0
+[07/12/2026 17:45:38]         Save "Soundfont Player": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Soundfont Player.fst"
+[07/12/2026 17:45:38]         Store preset "Sytrus" - effect=0
+[07/12/2026 17:45:38]         Save "Sytrus": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Sytrus.fst"
+[07/12/2026 17:45:38]         Store preset "Toxic Biohazard" - effect=0
+[07/12/2026 17:45:38]         Save "Toxic Biohazard": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Toxic Biohazard.fst"
+[07/12/2026 17:45:38]         Store preset "Transistor Bass" - effect=0
+[07/12/2026 17:45:38]         Save "Transistor Bass": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Transistor Bass.fst"
+[07/12/2026 17:45:38]         Store preset "Wave Traveller" - effect=0
+[07/12/2026 17:45:38]         Save "Wave Traveller": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\Fruity\Wave Traveller.fst"
+[07/12/2026 17:45:38]         Store preset "Melodyne" - effect=1
+[07/12/2026 17:45:38]         Save "Melodyne": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Effects\VST3\Melodyne.fst"
+[07/12/2026 17:45:38]         Store preset "ZENOLOGY" - effect=0
+[07/12/2026 17:45:38]         Save "ZENOLOGY": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\VST3\ZENOLOGY.fst"
+[07/12/2026 17:45:38]         Store preset "Youlean Loudness Meter 2" - effect=1
+[07/12/2026 17:45:38]         Save "Youlean Loudness Meter 2": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Effects\VST3\Youlean Loudness Meter 2.fst"
+[07/12/2026 17:45:38]         Store preset "FL Studio VSTi (multi)" - effect=0
+[07/12/2026 17:45:38]         Save "FL Studio VSTi (multi)": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\VST\FL Studio VSTi (multi).fst"
+[07/12/2026 17:45:38]         Store preset "FL Studio VSTi" - effect=0
+[07/12/2026 17:45:38]         Save "FL Studio VSTi": created preset file "C:\Users\brazi\Documents\Image-Line\FL Studio\Presets\Plugin database\Installed\Generators\VST\FL Studio VSTi.fst"
+[07/12/2026 17:45:38]         Store preset "cettefoiscestlabonne" - effect=1
+[07/12/2026 17:45:38]         Store preset "cettefoiscestlabonne" - effect=0
+[07/12/2026 17:45:38]         Store preset "cettefoiscestlabonne_2" - effect=1
+[07/12/2026 17:45:38]         Store preset "cettefoiscestlabonne_2" - effect=0
+[07/12/2026 17:45:38]         Finished (store all presets)
+[07/12/2026 17:45:38]     Store plugin IDs
+[07/12/2026 17:45:38]     Finished (Scan - internal) 0s
+[07/12/2026 17:45:38] Thread terminated

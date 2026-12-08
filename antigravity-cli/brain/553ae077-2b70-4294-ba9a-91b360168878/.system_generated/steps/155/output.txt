@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                    Length Last
+                                                                                                                   Writ
+                                                                                                                   eTim
+                                                                                                                   e   
+--------                                                                                                    ------ ----
+C:\Program Files\Common Files\VST3\cettefoiscestlabonne.vst3\Contents\x86_64-win\cettefoiscestlabonne.vst3 9220608 0...
+
+
