@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+--- juce_IIRFilter.h filter factories ---
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:57:        static std::array<NumericType, 6> 
+makeLowPass (double sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:60:        static std::array<NumericType, 6> 
+makeLowPass (double sampleRate, NumericType frequency, NumericType Q);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:63:        static std::array<NumericType, 6> 
+makeHighPass (double sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:66:        static std::array<NumericType, 6> 
+makeHighPass (double sampleRate, NumericType frequency, NumericType Q);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:75:        static std::array<NumericType, 6> 
+makeNotch (double sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:78:        static std::array<NumericType, 6> 
+makeNotch (double sampleRate, NumericType frequency, NumericType Q);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:180:        static Ptr makeLowPass (double 
+sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:183:        static Ptr makeLowPass (double 
+sampleRate, NumericType frequency, NumericType Q);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:187:        static Ptr makeHighPass (double 
+sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:190:        static Ptr makeHighPass (double 
+sampleRate, NumericType frequency, NumericType Q);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:201:        static Ptr makeNotch (double 
+sampleRate, NumericType frequency);
+Documents\JUCE 2\JUCE\modules\juce_dsp\processors\juce_IIRFilter.h:204:        static Ptr makeNotch (double 
+sampleRate, NumericType frequency, NumericType Q);
+
+

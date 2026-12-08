@@ -192,3 +192,15 @@ Dans l'**Explorateur de solutions** (à droite, ou menu *Affichage → Explorate
   - Animation à ressort mécanique + micro-enfoncement au clic pour un vrai feeling de switch matériel.
 - **Courbe de phase temps réel** superposée en pointillés sur l'écran OLED (activable/masquable via le bouton `PHASE` dans l'écran) : elle s'aplatit instantanément à 0° quand tu bascules en `LIN PHASE`.
 - **Refonte complète du design (`1180×660`)** : potards SSL 6 couches avec anneau lumineux, hiérarchie visuelle (`GAIN` grand bipolaire, `FREQ` moyen, `Q` en trim-pot titane compact), valeurs numériques épurées sans cadres, fader Master 3D et verre OLED avec reflet discret.
+
+---
+
+## Étape 9 — MEOW CHANNEL v5 (EQ Interactif, Formes par point, Compresseur Multi-Styles) ✅
+
+1. **Fader Master fluide et calibré au pixel près** : plus aucun décalage entre le curseur et la souris (`getSliderThumbRadius` = 22 + `minSliderPos`/`maxSliderPos` + glissement relatif sans saut au clic).
+2. **Points d'EQ interactifs directement sur l'écran OLED** :
+   - **Glisser** = Fréquence + Gain · **Molette** = Q · **Double-clic** = retour à 0 dB · **Clic droit** = changer la forme du filtre.
+3. **6 formes de filtre sur chaque bande** : `Bell`, `Low Shelf`, `High Shelf`, `Low Cut`, `High Cut`, `Notch` (compatibles Zero Latency et Linear Phase).
+4. **Fréquences 100 % libres** (`20 Hz – 20 kHz`) sur les 5 points `BAND 1` à `BAND 5`.
+5. **Boutons poussoirs mécaniques `HardwarePushButton`** pour `EQ IN` et `COMP IN` : enfoncement physique, rebond à ressort et flash lumineux au clic.
+6. **6 caractères Compresseur façon FabFilter Pro-C** (`STYLE`) : `Clean`, `Classic`, `Opto`, `Punch`, `Mastering`, `Pumping`.

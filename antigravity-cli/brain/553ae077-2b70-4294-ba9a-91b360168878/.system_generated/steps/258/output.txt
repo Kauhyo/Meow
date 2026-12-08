@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Source\SslUi.h(350,20): warning C4458: la déclaration de 
+'isOn' masque le membre de classe [C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cet
+tefoiscestlabonne_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Source\SslUi.h(350,20): warning C4458: la déclaration de 
+'isOn' masque le membre de classe [C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cet
+tefoiscestlabonne_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Source\SslUi.h(1084,46): error C2110: «+»: impossible 
+d’ajouter deux pointeurs [C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoisces
+tlabonne_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Source\SslUi.h(1084,46): error C2110: «+»: impossible 
+d’ajouter deux pointeurs [C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\cettefoisces
+tlabonne_SharedCode.vcxproj]
+FINAL_EXIT=1
+
+

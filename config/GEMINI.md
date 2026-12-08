@@ -45,5 +45,12 @@
     - **Moteur FIR Phase Linéaire 4096 taps** (IFFT symétrique + fenêtre de Hann + `juce::dsp::Convolution` + ligne à retard 2048 éch. pour bypass `EQ IN` aligné + `setLatencySamples` automatique pour PDC FL Studio).
     - **Courbe de phase en direct** superposée en pointillés sur l'écran OLED (avec bouton `PHASE` cliquable dans le coin) qui se remet à plat à 0° dès qu'on passe en `LIN PHASE`.
     - **Refonte esthétique** (`1180x660`) : potards SSL 6 couches (anneau lumineux bipolaire/unipolaire, double ombre, jupe usinée 24 crans, chanfrein alu, capuchon bombé, encoche blanche gravée), hiérarchie visuelle (Gain grand, Freq moyen, Q en mini trim-pot titane), valeurs sans cadres rectangulaires, fader Master 3D plus sculpté. Compilé en Release x64 VST3.
-  - ⏭️ Ensuite : test dans FL Studio, prochaines évolutions possibles (points cliquables sur la courbe, saturation analogique, etc.).
+  - ✅ Étape 8 (2026-12-08) : **MEOW CHANNEL v5 (Grosse MAJ interactive + Pro-C Styles)** :
+    1. **Fader Master corrigé et ultra-fluide** : `getSliderThumbRadius` = 22 px + `minSliderPos`/`maxSliderPos` synchronisés au pixel près avec l'échelle dB + `setSliderSnapsToMousePosition(false)` (aucun saut en cliquant).
+    2. **Points d'EQ déplaçables sur l'écran OLED** (`EqCurveDisplay`, `1180x690`) : glisser = Fréquence + Gain, molette = Q, double-clic = reset 0 dB, clic droit = menu de forme + infobulle flottante.
+    3. **6 formes de filtre par bande** (`Bell`, `Low Shelf`, `High Shelf`, `Low Cut`, `High Cut`, `Notch`), choisies dans chaque colonne ou par clic droit sur le point (Gain automatiquement grisé pour Cut/Notch, compatible Zero Latency et Linear Phase).
+    4. **Fréquences 100 % libres (20 Hz – 20 kHz)** sur les 5 bandes (`BAND 1` .. `BAND 5`).
+    5. **Nouveau `HardwarePushButton`** pour `EQ IN` et `COMP IN` : enfoncement physique au clic + rebond à ressort + flash LED + barre LED gravée.
+    6. **6 caractères Compresseur façon FabFilter Pro-C** (`Clean`, `Classic`, `Opto`, `Punch`, `Mastering`, `Pumping`) modifiant coude, détecteur Peak/RMS, double release dépendant du programme, HPF sidechain interne et chaleur analogique. Compilé en Release x64 VST3.
+  - ⏭️ Ensuite : test de MEOW CHANNEL v5 dans FL Studio.
 - **Préférence de travail** : l'agent écrit le code directement dans le projet (très commenté en français) puis l'explique ligne par ligne.
