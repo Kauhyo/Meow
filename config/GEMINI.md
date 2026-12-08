@@ -31,6 +31,14 @@
     - **Coupe-bas / Coupe-haut** conservés (fréquence + pente 12/24/36/48 dB/oct).
     - **Fader Master vertical SSL** (-60 dB / -∞ à +12 dB) + **VU-mètre LED stéréo** (vert/jaune/rouge + pic maintenu).
     - **Bouton lumineux `EQ IN`** (bypass doux 15 ms sans clic) + **écran de courbe de réponse EQ temps réel** (calcul mathématique exact).
-    - Nouveau fichier dédié au style/widgets : `Source/SslUi.h` (enregistré dans `.jucer`). Compilé en Release x64 (automatiquement à jour dans FL Studio via la jonction).
-  - ⏭️ Ensuite : test de MEOW CHANNEL dans FL Studio, ajustements visuels/audio selon ressenti, ou nouvelles fonctionnalités (Q réglable, compresseur SSL, analyseur de spectre, etc.).
+    - Nouveau fichier dédié au style/widgets : `Source/SslUi.h` (enregistré dans `.jucer`).
+  - ✅ Étape 6 (2026-12-08) : **MEOW CHANNEL v3 + nouveau plugin MEOW SPECTRUM** :
+    - **MEOW CHANNEL v3** (`1120x650`, compilé en Release x64, automatiquement à jour dans FL via la jonction) :
+      - Ajout du réglage **Q** (`0.30 – 10.0`) sur les 5 bandes EQ (mis à jour en direct sur la courbe EQ).
+      - Ajout d'un **Compresseur VCA stéréo-lié post-EQ** : `THRESHOLD` (-60 à 0 dB), `RATIO` (1:1 jusqu'à `∞:1` limiteur), `ATTACK` (0.1–100 ms), `RELEASE` (10–1200 ms), `MAKEUP` (0 à +24 dB), bouton lumineux vert `COMP IN` (bypass doux 15 ms) et **VU-mètre LED Gain Reduction (GR)** (0 à -20 dB + valeur numérique).
+    - **MEOW SPECTRUM** (nouveau projet indépendant : `C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\`, pluginName `MEOW SPECTRUM`, pluginCode `Mspc`, compilé en Release x64 VST3) :
+      - Analyseur de spectre FFT 4096 points (fenêtre de Hann, FIFO sans verrou `AbstractFifo`, passage audio 100 % transparent).
+      - Modes `Stereo (L+R)`, `Left / Right`, `Mid / Side` ; pente `0 / +3 / +4.5 dB/oct` ; vitesse `Fast / Medium / Slow` ; `PEAK` (hold), `FREEZE`, `CLEAR` ; curseur interactif affichant Fréquence + Note musicale + dB ; fenêtre redimensionnable.
+      - Script 1-clic `installer_lien_vst3.bat` créé dans le dossier `MeowSpectrum\` pour la jonction VST3.
+  - ⏭️ Ensuite : test du duo **MEOW CHANNEL v3 → MEOW SPECTRUM** dans FL Studio, ajustements selon ressenti.
 - **Préférence de travail** : l'agent écrit le code directement dans le projet (très commenté en français) puis l'explique ligne par ligne.

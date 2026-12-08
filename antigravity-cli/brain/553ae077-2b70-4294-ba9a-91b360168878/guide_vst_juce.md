@@ -162,5 +162,22 @@ Dans l'**Explorateur de solutions** (à droite, ou menu *Affichage → Explorate
 
 ### Prochaines pistes possibles
 - Rendre les pastilles de la courbe **déplaçables à la souris** (drag & drop sur l'écran EQ).
-- Ajouter un **analyseur de spectre (FFT)** en arrière-plan de la courbe EQ.
-- Ajouter un **compresseur de tranche SSL** ou un réglage de **Q (largeur)** sur les bandes médiums.
+- Ajouter une **saturation analogique / drive** façon préampli SSL.
+
+---
+
+## Étape 7 — MEOW CHANNEL v3 (Q + Compresseur) & Nouveau plugin MEOW SPECTRUM ✅
+
+### 1. Nouveautés dans MEOW CHANNEL v3
+- **Réglage `Q`** (`0.30` à `10.0`) ajouté sur les **5 points d'EQ** (reflet immédiat sur la courbe en haut).
+- **Compresseur VCA stéréo-lié post-EQ** (avant le fader Master) :
+  - `THRESHOLD` (-60 à 0 dB), `RATIO` (`1:1` jusqu'à `∞:1` limiteur), `ATTACK` (0,1 à 100 ms), `RELEASE` (10 à 1200 ms), `MAKEUP` (0 à +24 dB).
+  - **VU-mètre Gain Reduction (GR)** à 14 LEDs + affichage numérique `-X.X dB`.
+  - Bouton lumineux **`COMP IN`** en haut à droite (bypass doux 15 ms sans clic).
+- Déjà compilé en Release et mis à jour automatiquement dans FL Studio via la jonction.
+
+### 2. Nouveau plugin : **MEOW SPECTRUM** (`C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\`)
+- Analyseur de spectre **FFT 4096 points** 100 % transparent (à placer juste après MEOW CHANNEL sur le Mixer).
+- Modes `Stereo (L+R)`, `Left / Right`, `Mid / Side` · Pente `0 / +3 / +4.5 dB/oct` · Vitesse `Fast / Medium / Slow` · `PEAK` (hold), `FREEZE`, `CLEAR`.
+- Survol à la souris : affiche la **fréquence exacte**, la **note musicale** (ex. `A4`) et le **niveau en dB**. Fenêtre redimensionnable.
+- **Installation dans FL Studio** : clic droit sur `MeowSpectrum\installer_lien_vst3.bat` → *Exécuter en tant qu'administrateur*, puis dans FL Studio **Options → Manage plugins → Find installed plugins**.

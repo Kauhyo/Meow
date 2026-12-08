@@ -1,0 +1,16 @@
+Command exited with code 1.
+
+Command output:
+
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_VST3ManifestHelper.vcxproj : 
+error MSB4057: La cible "MeowSpectrum_VST3" n'existe pas dans le projet.
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_VST3ManifestHelper.vcxproj : 
+error MSB4057: La cible "MeowSpectrum_VST3" n'existe pas dans le projet.
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_SharedCode.vcxproj : error 
+MSB4057: La cible "MeowSpectrum_VST3" n'existe pas dans le projet.
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_SharedCode.vcxproj : error 
+MSB4057: La cible "MeowSpectrum_VST3" n'existe pas dans le projet.
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_SharedCode.vcxproj : error 
+MSB4057: La cible "MeowSpectrum_VST3" n'existe pas dans le projet.
+
+

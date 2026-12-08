@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+
+  MeowSpectrum_SharedCode.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\Shared Code\MeowSpectrum.lib
+  MeowSpectrum_VST3ManifestHelper.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\Win32\Release\VST3 Manifest 
+Helper\juce_vst3_helper.exe
+  MeowSpectrum_VST3.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.dll
+FINAL_EXIT=0
+
+

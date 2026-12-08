@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\MeowSpectrum.jucer
+Finished saving: Visual Studio 2026
+
+0

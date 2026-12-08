@@ -1,0 +1,8 @@
+Command exited with code 1.
+
+Command output:
+
+LINK : fatal error LNK1181: impossible d'ouvrir le fichier en entrée 'MeowSpectrum.lib' 
+[C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\MeowSpectrum_VST3.vcxproj]
+
+

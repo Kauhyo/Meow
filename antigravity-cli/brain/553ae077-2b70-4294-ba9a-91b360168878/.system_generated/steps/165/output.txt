@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:58:    FFT (int order);
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:71:        The arrays must contain at least getSize() 
+elements.
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:86:        The size of the array passed in must be 2 * 
+getSize(), and the first half
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:100:        complex numbers, the size of the array passed 
+in must still be 2 * getSize(), as some
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:108:        The size of the array passed in must be 2 * 
+getSize().
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:114:    void performFrequencyOnlyForwardTransform (float* 
+inputOutputData,
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_FFT.h:118:    int getSize() const noexcept            { return 
+size; }
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Windowing.h:58:        hann,
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Windowing.h:73:    WindowingFunction (size_t size, 
+WindowingMethod,
+Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Windowing.h:104:    void multiplyWithWindowingTable (FloatType* 
+samples, size_t size) const noexcept;
+
+
