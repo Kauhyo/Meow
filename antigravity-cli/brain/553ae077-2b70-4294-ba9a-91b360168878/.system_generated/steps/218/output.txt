@@ -1,0 +1,97 @@
+Command exited with code 0.
+
+Command output:
+--- juce_Convolution.h ---
+
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:103:    means making the load() call from the 
+audio thread. The
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:104:    loadImpulseResponse() functions *are* 
+wait-free and are therefore
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:105:    suitable for use in a realtime context.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:106:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:122:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:123:    explicit Convolution 
+(ConvolutionMessageQueue& queue);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:124:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:125:    /** Contains configuration information 
+for a convolution with a fixed latency. */
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:137:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:138:    explicit Convolution (const Latency& 
+requiredLatency);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:139:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:140:    /** Contains configuration information 
+for a non-uniform convolution. */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:141:    struct NonUniform { int 
+headSizeInSamples; };
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:142:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:143:    /** Initialises an object for performing 
+convolution in the frequency domain
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:152:     */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:153:    explicit Convolution (const NonUniform& 
+requiredHeadSize);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:154:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:155:    /** Behaves the same as the constructor 
+taking a single Latency argument,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:160:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:161:    Convolution (const Latency&, 
+ConvolutionMessageQueue&);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:162:
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:163:    /** Behaves the same as the constructor 
+taking a single NonUniform argument,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:164:        but with a shared background message 
+queue.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:165:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:168:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:169:    Convolution (const NonUniform&, 
+ConvolutionMessageQueue&);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:170:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:171:    ~Convolution() noexcept;
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:175:
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:176:        In general, calls to 
+loadImpulseResponse() load the impulse response (IR)
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:177:        asynchronously. The IR will become 
+active once it has been completely loaded
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:178:        and processed, which may take some 
+time.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:180:        Calling prepare() will ensure that 
+the IR supplied to the most recent call to
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:181:        loadImpulseResponse() is fully 
+initialised. This IR will then be active during
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:182:        the next call to process(). It is 
+recommended to call loadImpulseResponse() *before*
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:183:        prepare() if a specific IR must be 
+active during the first process() call.
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:184:    */
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:224:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:225:    void loadImpulseResponse (const void* 
+sourceData, size_t sourceDataSize,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:226:                              Stereo 
+isStereo, Trim requiresTrimming, size_t size,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:227:                              Normalise 
+requiresNormalisation = Normalise::yes);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:239:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:240:    void loadImpulseResponse (const File& 
+fileImpulseResponse,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:241:                              Stereo 
+isStereo, Trim requiresTrimming, size_t size,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:242:                              Normalise 
+requiresNormalisation = Normalise::yes);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:260:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:261:    void loadImpulseResponse 
+(AudioBuffer<float>&& buffer, double bufferSampleRate,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:262:                              Stereo 
+isStereo, Trim requiresTrimming, Normalise requiresNormalisation);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:263:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:272:    */
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:273:    int getLatency() const;
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:274:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:275:private:
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:276:    
+//==============================================================================
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:277:    Convolution (const Latency&,
+> Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:278:                 const NonUniform&,
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:279:                 
+OptionalScopedPointer<ConvolutionMessageQueue>&&);
+  Documents\JUCE 2\JUCE\modules\juce_dsp\frequency\juce_Convolution.h:280:
+
+

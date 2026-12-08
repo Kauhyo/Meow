@@ -40,5 +40,10 @@
       - Analyseur de spectre FFT 4096 points (fenêtre de Hann, FIFO sans verrou `AbstractFifo`, passage audio 100 % transparent).
       - Modes `Stereo (L+R)`, `Left / Right`, `Mid / Side` ; pente `0 / +3 / +4.5 dB/oct` ; vitesse `Fast / Medium / Slow` ; `PEAK` (hold), `FREEZE`, `CLEAR` ; curseur interactif affichant Fréquence + Note musicale + dB ; fenêtre redimensionnable.
       - Script 1-clic `installer_lien_vst3.bat` créé dans le dossier `MeowSpectrum\` pour la jonction VST3.
-  - ⏭️ Ensuite : test du duo **MEOW CHANNEL v3 → MEOW SPECTRUM** dans FL Studio, ajustements selon ressenti.
+  - ✅ Étape 7 (2026-12-08) : **MEOW CHANNEL v4 (Switch Linear Phase + Refonte UI haut de gamme)** :
+    - **Switch matériel tactile `ZERO LAT ↔ LIN PHASE`** (`PhaseModeSwitch`) avec animation à ressort mécanique, micro-enfoncement au clic et 2 LEDs (Cyan / Violet).
+    - **Moteur FIR Phase Linéaire 4096 taps** (IFFT symétrique + fenêtre de Hann + `juce::dsp::Convolution` + ligne à retard 2048 éch. pour bypass `EQ IN` aligné + `setLatencySamples` automatique pour PDC FL Studio).
+    - **Courbe de phase en direct** superposée en pointillés sur l'écran OLED (avec bouton `PHASE` cliquable dans le coin) qui se remet à plat à 0° dès qu'on passe en `LIN PHASE`.
+    - **Refonte esthétique** (`1180x660`) : potards SSL 6 couches (anneau lumineux bipolaire/unipolaire, double ombre, jupe usinée 24 crans, chanfrein alu, capuchon bombé, encoche blanche gravée), hiérarchie visuelle (Gain grand, Freq moyen, Q en mini trim-pot titane), valeurs sans cadres rectangulaires, fader Master 3D plus sculpté. Compilé en Release x64 VST3.
+  - ⏭️ Ensuite : test dans FL Studio, prochaines évolutions possibles (points cliquables sur la courbe, saturation analogique, etc.).
 - **Préférence de travail** : l'agent écrit le code directement dans le projet (très commenté en français) puis l'explique ligne par ligne.

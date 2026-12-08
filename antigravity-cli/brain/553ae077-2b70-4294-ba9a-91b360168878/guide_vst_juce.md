@@ -181,3 +181,14 @@ Dans l'**Explorateur de solutions** (à droite, ou menu *Affichage → Explorate
 - Modes `Stereo (L+R)`, `Left / Right`, `Mid / Side` · Pente `0 / +3 / +4.5 dB/oct` · Vitesse `Fast / Medium / Slow` · `PEAK` (hold), `FREEZE`, `CLEAR`.
 - Survol à la souris : affiche la **fréquence exacte**, la **note musicale** (ex. `A4`) et le **niveau en dB**. Fenêtre redimensionnable.
 - **Installation dans FL Studio** : clic droit sur `MeowSpectrum\installer_lien_vst3.bat` → *Exécuter en tant qu'administrateur*, puis dans FL Studio **Options → Manage plugins → Find installed plugins**.
+
+---
+
+## Étape 8 — MEOW CHANNEL v4 (Switch Linear Phase & Refonte UI) ✅
+
+- **Switch mécanique `ZERO LAT ↔ LIN PHASE`** (en haut à droite) :
+  - **`ZERO LAT`** *(LED Cyan)* : filtres IIR à phase minimale (0 ms de latence, zéro pré-écho).
+  - **`LIN PHASE`** *(LED Violette)* : filtre FIR symétrique 4096 taps par convolution FFT (**0° de déphasage partout** ! Latence exacte de 2048 échantillons compensée automatiquement par FL Studio).
+  - Animation à ressort mécanique + micro-enfoncement au clic pour un vrai feeling de switch matériel.
+- **Courbe de phase temps réel** superposée en pointillés sur l'écran OLED (activable/masquable via le bouton `PHASE` dans l'écran) : elle s'aplatit instantanément à 0° quand tu bascules en `LIN PHASE`.
+- **Refonte complète du design (`1180×660`)** : potards SSL 6 couches avec anneau lumineux, hiérarchie visuelle (`GAIN` grand bipolaire, `FREQ` moyen, `Q` en trim-pot titane compact), valeurs numériques épurées sans cadres, fader Master 3D et verre OLED avec reflet discret.

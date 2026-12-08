@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+
+  cettefoiscestlabonne_SharedCode.vcxproj -> 
+C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x64\Release\Shared 
+Code\cettefoiscestlabonne.lib
+  cettefoiscestlabonne_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026
+\x64\Release\VST3\cettefoiscestlabonne.dll
+FINAL_EXIT=0
+
+
