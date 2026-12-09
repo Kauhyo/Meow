@@ -47,7 +47,7 @@ $proc = Start-Process -FilePath $ExePath -PassThru
 try {
     $hwnd = [IntPtr]::Zero
     $rect = New-Object MeowWinCapture+RECT
-    $deadline = (Get-Date).AddSeconds(12)
+    $deadline = (Get-Date).AddSeconds(25)
 
     while ((Get-Date) -lt $deadline) {
         if ($proc.HasExited) {

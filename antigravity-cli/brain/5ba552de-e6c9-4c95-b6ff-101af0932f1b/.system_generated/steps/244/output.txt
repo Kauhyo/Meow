@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1 : Fichier .jucer introuvable : 
+C:\Users\brazi\Documents\vstmoijuce\MeowEq,MeowComp,MeowSpectrum\MeowEq,MeowComp,MeowSpectrum.jucer
+Au caractère C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1:19 : 9
++         Write-Error "Fichier .jucer introuvable : $jucerFile"
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,build-meow.ps1
+ 

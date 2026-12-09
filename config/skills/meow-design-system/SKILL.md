@@ -43,7 +43,8 @@ Toute la suite de plugins **MEOW** partage un langage visuel matériel studio co
   - Style `0` : potard Elektron 3D sculpté (jupe conique en perspective, ombre 5 couches, biseau spéculaire, face concave, micro-graduations gravées, marqueur blanc).
   - Style `1` (`HeroWheel`) : roue métallique principale moletée 36 crans (pour `OUTPUT`, `THRESHOLD`, `MIX` principal…).
   - Style `2` : trim-pot compact 3D (pour `Q`, `SC HPF`, paramètres secondaires).
-  - **Valeurs numériques sans cadre** : toujours rendre transparentes `Label::outlineColourId` et `Label::backgroundColourId` dans `createSliderTextBox` (sinon `LookAndFeel_V4` affiche un cadre blanc autour des valeurs).
+  - **Valeurs numériques sans cadre** : surcharger `drawLabel(Graphics&, Label&)` dans `MeowLookAndFeel` pour ne dessiner aucun rectangle autour des valeurs sous les potards.
+  - **Encodage MSVC** : utiliser des séparateurs purement ASCII (`|`, `-`) dans les chaînes C++ au lieu de `·` (évite tout artefact `Â·` sous MSVC sans `/utf-8`).
 - **Boutons 3D (`MeowPushButton`)** :
   - Toujours avec tranche physique visible (~3,5 px) qui s'enfonce au clic + lentille LED 3D (`MeowDraw::drawLed3D`).
   - Utiliser `Style::PowerPill3D` pour chaque bouton ON/OFF individuel (bandes EQ, filtres Low/High Cut, modules activables).

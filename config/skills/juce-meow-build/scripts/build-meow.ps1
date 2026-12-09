@@ -10,7 +10,15 @@ $root     = "C:\Users\brazi\Documents\vstmoijuce"
 $projucer = "C:\Users\brazi\Documents\JUCE 2\JUCE\Projucer.exe"
 $msbuild  = "C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\MSBuild.exe"
 
-foreach ($name in $Plugins) {
+$resolvedPlugins = @()
+foreach ($p in $Plugins) {
+    foreach ($part in ($p -split ",")) {
+        $trimmed = $part.Trim()
+        if ($trimmed) { $resolvedPlugins += $trimmed }
+    }
+}
+
+foreach ($name in $resolvedPlugins) {
     $pluginDir = Join-Path $root $name
     $jucerFile = Join-Path $pluginDir "$name.jucer"
     $vsDir     = Join-Path $pluginDir "Builds\VisualStudio2026"

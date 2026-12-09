@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1 starting at line 50 (+1/-1 lines).

@@ -1,0 +1,20 @@
+Duration: 36s
+Command exited with code 1.
+
+Command output:
+C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1 : Fenetre principale introuvable dans le delai 
+imparti.
+Au caractère C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1:69 : 9
++         Write-Error "Fenetre principale introuvable dans le delai imp ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,capture-plugin.ps1
+ 
+C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1 : Fenetre principale introuvable dans le delai 
+imparti.
+Au caractère C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1:69 : 9
++         Write-Error "Fenetre principale introuvable dans le delai imp ...
++         ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Write-Error], WriteErrorException
+    + FullyQualifiedErrorId : Microsoft.PowerShell.Commands.WriteErrorException,capture-plugin.ps1
+ 

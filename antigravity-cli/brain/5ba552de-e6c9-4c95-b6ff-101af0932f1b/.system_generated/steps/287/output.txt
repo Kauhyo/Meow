@@ -1,0 +1,7 @@
+Duration: 14s
+Command exited with code 0.
+
+Command output:
+[OK] Capture enregistree : C:\Users\brazi\.gemini\antigravity-cli\brain\5ba552de-e6c9-4c95-b6ff-101af0932f1b\scratch\meow_eq_final.png (1352x899)
+[OK] Capture enregistree : C:\Users\brazi\.gemini\antigravity-cli\brain\5ba552de-e6c9-4c95-b6ff-101af0932f1b\scratch\meow_comp_final.png (1229x872)
+[OK] Capture enregistree : C:\Users\brazi\.gemini\antigravity-cli\brain\5ba552de-e6c9-4c95-b6ff-101af0932f1b\scratch\meow_spectrum_final.png (1202x772)
