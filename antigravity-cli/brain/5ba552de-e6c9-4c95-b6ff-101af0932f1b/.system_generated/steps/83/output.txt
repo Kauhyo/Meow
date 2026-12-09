@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+& : Le terme «C:\Users\brazi\Documents\JUCE 2\JUCE\Projucer.exe» n'est pas reconnu comme nom d'applet de commande, 
+fonction, fichier de script ou programme exécutable. Vérifiez l'orthographe du nom, ou si un chemin d'accès existe, 
+vérifiez que le chemin d'accès est correct et réessayez.
+Au caractère Ligne:1 : 210
++ ... catch {}; & "C:\Users\brazi\Documents\JUCE 2\JUCE\Projucer.exe" --res ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...CE\Projucer.exe:String) [], CommandNotFoundException
+    + FullyQualifiedErrorId : CommandNotFoundException
+ 

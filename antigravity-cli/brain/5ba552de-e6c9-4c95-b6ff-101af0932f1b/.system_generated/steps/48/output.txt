@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem "C:\Users\brazi\Documents\JUCE 2\JUCE" -Fil ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

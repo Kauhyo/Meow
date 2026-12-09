@@ -1,0 +1,17 @@
+Task: 5ba552de-e6c9-4c95-b6ff-101af0932f1b/task-111
+Status: DONE
+Log: file:///C:/Users/brazi/.gemini/antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/tasks/task-111.log
+Log output:
+<truncated 39 lines>
+ include_juce_audio_plugin_client_Standalone.cpp
+  Génération de code en cours
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+  MeowEq_StandalonePlugin.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Standalone Plugin\MeowEq.exe
+
+Last progress: 1s ago

@@ -1,0 +1,5 @@
+Command exited with code 1.
+
+Command output:
+error: cannot pull with rebase: You have unstaged changes.
+error: Please commit or stash them.

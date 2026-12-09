@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                             
+--------                                                                             
+C:\Users\brazi\Documents\JUCE 2\JUCE\Projucer.exe                                    
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\MSBuild.exe
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Current\Bin\amd64\MS...
+
+

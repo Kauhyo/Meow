@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026», car il n'existe pas.
+Au caractère Ligne:1 : 122
++ ... } catch {}; Get-ChildItem "C:\Users\brazi\Documents\vstmoijuce\MeowEq ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...isualStudio2026:String) [Get-ChildItem], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

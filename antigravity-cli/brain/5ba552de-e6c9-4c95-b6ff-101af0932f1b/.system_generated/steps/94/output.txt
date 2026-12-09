@@ -1,0 +1,50 @@
+Command exited with code 0.
+
+Command output:
+
+
+    Répertoire : C:\Users\brazi\Documents\vstmoijuce\MeowEq
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d-----        09/12/2026     14:18                Source                                                               
+-a----        09/12/2026     14:22           4131 MeowEq.jucer                                                         
+
+Name : Win32
+
+
+Name : x64
+
+
+Name : MeowSpectrum.sln
+
+
+Name : MeowSpectrum_SharedCode.vcxproj
+
+
+Name : MeowSpectrum_SharedCode.vcxproj.filters
+
+
+Name : MeowSpectrum_StandalonePlugin.vcxproj
+
+
+Name : MeowSpectrum_StandalonePlugin.vcxproj.filters
+
+
+Name : MeowSpectrum_VST3.vcxproj
+
+
+Name : MeowSpectrum_VST3.vcxproj.filters
+
+
+Name : MeowSpectrum_VST3ManifestHelper.vcxproj
+
+
+Name : MeowSpectrum_VST3ManifestHelper.vcxproj.filters
+
+
+Name : resources.rc
+
+
+

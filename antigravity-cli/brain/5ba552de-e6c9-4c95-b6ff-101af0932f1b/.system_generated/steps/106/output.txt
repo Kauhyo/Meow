@@ -1,0 +1,36 @@
+Duration: 55s
+Command exited with code 1.
+
+Command output:
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  juce_VST3ManifestHelper.cpp
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  Génération de code en cours
+  Fin de la génération du code
+  include_juce_gui_basics_2.cpp
+  MeowComp_VST3ManifestHelper.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_audio_devices.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+  include_juce_gui_basics_5.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.cpp(567,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+  include_juce_gui_extra.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_audio_utils.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginProcessor.cpp(406,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_events.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_gui_basics_2.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_gui_basics_4.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\JuceLibraryCode\include_juce_gui_basics_3.cpp(9,1): error C1090: Échec de l'appel de l'API PDB, code d'erreur '23' : (0x00000006) [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_SharedCode.vcxproj]

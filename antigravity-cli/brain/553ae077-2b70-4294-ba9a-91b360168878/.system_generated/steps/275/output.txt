@@ -1,0 +1,38 @@
+Command exited with code 0.
+
+Command output:
+1. Enregistrement des nouveaux souvenirs, rÃ¨gles et conversations locales...
+powershell : warning: in the working copy of 
+'antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/logs/chunks/transcript/00000004.jsonl', 
+LF will be replaced by CRLF the next time Git touches it
+Au caractère Ligne:1 : 122
++ ... } catch {}; powershell -ExecutionPolicy Bypass -File "C:\Users\brazi\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: in the working copy of 'antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/logs/chun
+ks/transcript_full/00000008.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/logs/transcript.jsonl', LF will be 
+replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/logs/transcript_full.jsonl', LF will be 
+replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/steps/271/output.txt', LF will be 
+replaced by CRLF the next time Git touches it
+[main 70d03af] Sync mÃ©moire Antigravity (2026-12-09 00:05)
+ 5 files changed, 27 insertions(+)
+ create mode 100644 antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/.system_generated/steps/271/output.txt
+2. RÃ©cupÃ©ration des changements distants (git pull)...
+From https://github.com/Kauhyo/Meow
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+3. Envoi vers GitHub (git push)...
+To https://github.com/Kauhyo/Meow.git
+   31b046a..70d03af  main -> main
+branch 'main' set up to track 'origin/main'.
+Synchronisation terminÃ©e avec succÃ¨s !
+--- git log -1 ---
+70d03af Sync mÃ©moire Antigravity (2026-12-09 00:05)

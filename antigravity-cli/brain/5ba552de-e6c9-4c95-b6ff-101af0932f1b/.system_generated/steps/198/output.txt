@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+
+Name                          LinkType Target                                                                                 
+----                          -------- ------                                                                                 
+Celemony                               {}                                                                                     
+cettefoiscestlabonne.vst3     Junction {C:\Users\brazi\Documents\vstmoijuce\cettefoiscestlabonne\Builds\VisualStudio2026\x6...
+MeowEq.vst3                   Junction {C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3...
+MeowSpectrum.vst3             Junction {C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Releas...
+Roland                                 {}                                                                                     
+Youlean Loudness Meter 2.vst3          {}                                                                                     
+--- MeowComp.vst3 contents ---
+--- MeowEq.vst3 contents ---
+                                                                                                                              
+                                                                                                                              
+                                                                                                                              
+                                                                                                                              
+                                                                                                                              
+
+

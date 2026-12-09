@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+
+Name                          CreationTime        LastWriteTime       LinkType
+----                          ------------        -------------       --------
+Celemony                      25/11/2026 09:30:09 25/11/2026 09:30:09         
+cettefoiscestlabonne.vst3     08/12/2026 10:06:21 08/12/2026 10:06:21 Junction
+MeowEq.vst3                   09/12/2026 15:28:08 09/12/2026 15:28:08 Junction
+MeowSpectrum.vst3             08/12/2026 10:51:25 08/12/2026 10:51:25 Junction
+Roland                        01/12/2026 17:17:17 01/12/2026 17:17:44         
+Youlean Loudness Meter 2.vst3 09/11/2026 17:13:14 25/09/2026 14:17:28         
+--- Source folders ---
+                                                  09/12/2026 14:40:16         
+                                                  09/12/2026 14:45:03         
+                                                  09/12/2026 15:16:55         
+                                                  09/12/2026 14:45:03         
+                                                  09/12/2026 15:16:55         
+                                                  09/12/2026 15:16:55         
+
+

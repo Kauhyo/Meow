@@ -1,0 +1,1 @@
+Made 3 replacements in C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\MeowSpectrum.jucer starting at line 8 (+3/-3 lines).

@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Fixed bat: CR=47 LF=47

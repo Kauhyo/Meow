@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+fatal: not a git repository (or any of the parent directories): .git
+
+Name                                 LastWriteTime      
+----                                 -------------      
+5ba552de-e6c9-4c95-b6ff-101af0932f1b 09/12/2026 14:06:48
+553ae077-2b70-4294-ba9a-91b360168878 07/12/2026 14:51:55
+71a6727f-24ec-41d6-9612-1cde0b8f78ae 10/11/2026 10:42:01
+c62a0e94-96d9-4e2a-add3-ce6fabe6bf0a 10/11/2026 09:12:44
+7c40d475-4f8e-4ff9-9d8a-99008f2e1cda 05/11/2026 14:40:55
+31ab8d25-f412-49bc-87a8-b1fade38fa26 28/10/2026 19:33:37
+42b872cc-b6b8-453c-aa30-9958ae92db96 25/10/2026 23:29:36
+2c820d8a-863a-4990-9fd5-f0386ee738be 23/10/2026 16:55:54
+
+

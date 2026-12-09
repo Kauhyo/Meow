@@ -1,0 +1,11 @@
+Duration: 14s
+Command exited with code 1.
+
+Command output:
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3\Contents\x86_64-win
+  include_juce_audio_plugin_client_VST3.cpp
+LINK : fatal error LNK1181: impossible d'ouvrir le fichier en entrée 'MeowComp.lib' [C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\MeowComp_VST3.vcxproj]

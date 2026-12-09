@@ -1,0 +1,19 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem C:\Users\brazi\Documents\vstmoijuce | Selec ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [Get-ChildItem], Unauthor 
+   izedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Impossible de trouver le chemin d'accès « C:\Users\brazi\Documents\vstmoijuce », car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem C:\Users\brazi\Documents\vstmoijuce | Selec ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\Documents\vstmoijuce:String) [Get-ChildItem], ItemNotFou 
+   ndException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

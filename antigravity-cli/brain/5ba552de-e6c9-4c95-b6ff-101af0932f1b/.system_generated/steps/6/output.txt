@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+
+
+    Répertoire : C:\Users\brazi\.gemini
+
+
+Mode                 LastWriteTime         Length Name                                                                 
+----                 -------------         ------ ----                                                                 
+d--h--        09/12/2026     00:05                .git                                                                 
+d-----        09/12/2026     14:06                antigravity-cli                                                      
+d-----        23/10/2026     17:12                config                                                               
+d-----        09/12/2026     14:07                sandbox                                                              
+-a----        23/10/2026     17:12            524 .gitignore                                                           
+-a----        23/10/2026     17:12            976 README.md                                                            
+-a----        23/10/2026     18:06            794 sync.ps1                                                             
+
+

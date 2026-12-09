@@ -1,0 +1,40 @@
+Duration: 49s
+Command exited with code 1.
+
+Command output:
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  juce_VST3ManifestHelper.cpp
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_VST3ManifestHelper.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(846,97): error C2039: 'getCentreY' n'est pas membre de 'juce::ComboBox' [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+      C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_gui_basics\widgets\juce_ComboBox.h(54,17):
+      voir la déclaration de 'juce::ComboBox'
+  
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(846,19): error C2664: 'void MeowDraw::drawRoundLed(juce::Graphics &,float,float,float,bool,juce::Colour)' : impossible de convertir l'argument 5 de 'juce::Colour' en 'bool' [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+      C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(847,59):
+      Aucun opérateur de conversion définie par l'utilisateur disponible qui puisse effectuer cette conversion, ou l'opérateur ne peut pas être appelé
+      C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h(318,17):
+      voir la déclaration de 'MeowDraw::drawRoundLed'
+      C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(846,19):
+      lors de la tentative de mise en correspondance de la liste des arguments '(juce::Graphics, float, float, const bool, juce::Colour)'
+  
+  include_juce_gui_extra.cpp
