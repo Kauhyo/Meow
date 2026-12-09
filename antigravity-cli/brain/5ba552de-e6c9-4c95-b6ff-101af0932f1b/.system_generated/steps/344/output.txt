@@ -1,0 +1,20 @@
+Task: 5ba552de-e6c9-4c95-b6ff-101af0932f1b/task-340
+Status: RUNNING
+Log: file:///C:/Users/brazi/.gemini/antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/tasks/task-340.log
+Log output:
+<truncated 10 lines>
+sualStudio2026\x64\Release\VST3\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowEq.vst3 (8.93 MB, 12/09/2026 16:32:53)
+=== BUILD SHARED CODE : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+
+Last progress: 2s ago

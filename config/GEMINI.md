@@ -2,7 +2,9 @@
 
 ## Préférences Générales
 - **Langue par défaut** : Français.
-- **Synchronisation multi-PC** : Ce dossier (`~/.gemini`) est synchronisé via le dépôt Git `https://github.com/Kauhyo/Meow.git`.
+- **Synchronisation multi-PC** : Ce dossier (`~/.gemini`) est synchronisé via le dépôt Git `https://github.com/Kauhyo/Meow.git`. **Ne synchroniser/push sur GitHub QUE lorsque l'utilisateur le demande explicitement** (jamais automatiquement à la fin d'une réponse).
+- **Cible de build MEOW** : pour l'instant, se concentrer **uniquement sur les VST3** (ne pas compiler Standalone ni AU sauf demande explicite).
+- **Redimensionnement** : toutes les fenêtres des plugins MEOW doivent être redimensionnables par les coins (`setResizable(true, true)`).
 - **Historique des conversations** : Les transcriptions et artéfacts des sessions passées sont conservés dans `~/.gemini/antigravity-cli/brain/`. Si l'utilisateur fait référence à un travail effectué sur son autre PC, consulter les dossiers présents dans `brain/`.
 
 ## Organisation de la Mémoire

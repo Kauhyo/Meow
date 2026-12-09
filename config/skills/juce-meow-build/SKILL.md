@@ -42,8 +42,8 @@ Toujours utiliser `pluginManufacturer="MEOW"` et `pluginManufacturerCode="Meow"`
    - Toujours supporter Mono et Stéréo dans `isBusesLayoutSupported` (`mono` + `stereo`, entrée == sortie).
    - Dès que le Avid AAX SDK sera installé, ajouter `buildAAX` à `pluginFormats` dans le `.jucer`.
 
-## 4. Procédure de compilation (TOUJOURS séquentielle)
-Utiliser le script dédié [build-meow.ps1](./scripts/build-meow.ps1) :
+## 4. Procédure de compilation (TOUJOURS séquentielle, VST3 uniquement par défaut)
+Par défaut, on se concentre **uniquement sur les VST3** (ne pas passer `-IncludeStandalone` ni compiler d'AU sauf demande explicite). Utiliser le script dédié [build-meow.ps1](./scripts/build-meow.ps1) :
 
 ```powershell
 # Compiler un seul plugin (VST3 Release x64)
