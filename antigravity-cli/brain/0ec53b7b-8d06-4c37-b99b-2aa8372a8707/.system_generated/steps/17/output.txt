@@ -1,0 +1,20 @@
+Command exited with code 1.
+
+Command output:
+Get-Content : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-Content C:\Users\brazi\.gemini\antigravity-cli\brain\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Get-Content], Unauthorized 
+   AccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+Get-Content : Impossible de trouver le chemin d'accès «C:\Users\brazi\.gemini\antigravity-cli\brain\5ba552de-e6c9-4c95-
+b6ff-101af0932f1b\.system_generated\logs\transcript.jsonl», car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-Content C:\Users\brazi\.gemini\antigravity-cli\brain\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...ranscript.jsonl:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 

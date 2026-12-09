@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+FL_OPEN=True
+MeowEq | DLL=12/09/2026 21:30:20 | VST3=12/09/2026 21:09:33
+MeowComp | DLL=12/09/2026 21:32:58 | VST3=12/09/2026 21:11:59
+MeowSpectrum | DLL=12/09/2026 21:35:29 | VST3=12/09/2026 21:14:21

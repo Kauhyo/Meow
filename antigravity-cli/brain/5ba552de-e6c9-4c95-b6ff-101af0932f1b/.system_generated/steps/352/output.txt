@@ -1,0 +1,82 @@
+Command exited with code 0.
+
+Command output:
+1. Enregistrement des nouveaux souvenirs, rÃ¨gles et conversations locales...
+powershell : warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript/00000004.jsonl', LF will 
+be replaced by CRLF the next time Git touches it
+Au caractère Ligne:1 : 122
++ ... } catch {}; powershell -ExecutionPolicy Bypass -File "C:\Users\brazi\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (warning: in the... Git touches it:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript_full/00000008.jsonl', LF 
+will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/transcript.jsonl', LF will be replaced by 
+CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/transcript_full.jsonl', LF will be 
+replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config/GEMINI.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config/skills/juce-meow-build/SKILL.md', LF will be replaced by CRLF the next time Git 
+touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript/00000005.jsonl', LF will 
+be replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript_full/00000009.jsonl', LF 
+will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript_full/00000010.jsonl', LF 
+will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/295/output.txt', LF will be replaced by 
+CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/340/output.txt', LF will be replaced by 
+CRLF the next time Git touches it
+warning: in the working copy of 
+'antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/344/output.txt', LF will be replaced by 
+CRLF the next time Git touches it
+[main a1a443d] Sync mÃ©moire Antigravity (2026-12-09 16:55)
+ 33 files changed, 345 insertions(+), 4 deletions(-)
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript/00000005.jsonl
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/logs/chunks/transcript_full/00000010.jsonl
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/messages/4249d7da-d4be-46e2-989d-84ef73e10133.json
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/messages/808467e3-ca95-456e-912b-6a8973f0b1ad.json
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/messages/85c5b28f-7009-49f0-be3d-861c35ac3d88.json
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/messages/e5ad4bf2-fe0c-448d-91a5-0848e78ae746.json
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/295/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/296/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/312/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/315/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/317/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/318/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/319/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/323/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/326/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/327/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/330/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/334/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/335/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/336/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/338/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/339/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/340/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/344/output.txt
+ create mode 100644 antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/.system_generated/steps/348/output.txt
+2. RÃ©cupÃ©ration des changements distants (git pull)...
+From https://github.com/Kauhyo/Meow
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+3. Envoi vers GitHub (git push)...
+To https://github.com/Kauhyo/Meow.git
+   9cf716d..a1a443d  main -> main
+branch 'main' set up to track 'origin/main'.
+Synchronisation terminÃ©e avec succÃ¨s !
+--- git log -1 ---
+a1a443d Sync mÃ©moire Antigravity (2026-12-09 16:55)
