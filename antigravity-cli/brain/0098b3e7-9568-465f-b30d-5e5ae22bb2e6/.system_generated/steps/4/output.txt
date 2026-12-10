@@ -1,0 +1,11 @@
+Duration: 12m43s
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem -Path "C:\Users\brazi\.gemini\antigravity-c ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

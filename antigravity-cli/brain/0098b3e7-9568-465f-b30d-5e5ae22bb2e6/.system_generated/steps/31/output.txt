@@ -1,0 +1,30 @@
+Command exited with code 0.
+
+Command output:
+
+LastWriteTime       FullName                                                                      
+-------------       --------                                                                      
+09/12/2026 23:10:11 C:\Users\brazi\.gemini\config\GEMINI.md                                       
+09/12/2026 15:50:24 C:\Users\brazi\.gemini\config\skills\juce-meow-build\SKILL.md                 
+09/12/2026 15:13:55 C:\Users\brazi\.gemini\config\skills\meow-design-system\SKILL.md              
+09/12/2026 15:08:05 C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts\capture-plugin.ps1
+09/12/2026 14:57:20 C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1   
+09/12/2026 14:47:43 C:\Users\brazi\.gemini\config\skills\meow-visual-qa\SKILL.md                  
+23/10/2026 16:12:59 C:\Users\brazi\.gemini\config\skills\sync-memory\SKILL.md                     
+23/10/2026 16:12:39 C:\Users\brazi\.gemini\config\skills\.gitkeep                                 
+23/10/2026 16:12:37 C:\Users\brazi\.gemini\config\rules\.gitkeep                                  
+23/10/2026 15:53:05 C:\Users\brazi\.gemini\config\projects\default-cli-project.json               
+23/10/2026 15:53:05 C:\Users\brazi\.gemini\config\.migrated                                       
+23/10/2026 15:53:05 C:\Users\brazi\.gemini\config\mcp_config.json                                 
+
+
+---USER_MESSAGES_TODAY---
+0 [2026-12-10T09:15:00Z]: <USER_REQUEST> on va reprendre sur la session d'hier </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T10:15:00+01:00. </ADDITIONAL_METADATA> <USER_SETTINGS_CHANGE> The user changed setting `Model Selection` from None to Gemini 4 Neon (High). No need to comment on this change if the user doesn't ask about it. If reporting what model you are, please use a human readable name instead of the exact string. </USER_SETTINGS_CHANGE>
+10 [2026-12-10T09:24:56Z]: <USER_REQUEST> alors, plusieur choses :   - parle moi de tes algorythme de compression   - fait en sorte que le smooth du spectrum puisse etre plus smooth : il faut que le 25pourcent actuel corressponde plus Ã  50pourcent et ducoup que tu boost le smooth  - et niveau tuto c'est toujours pas Ã§a : je voyais vraiment plus quelque chose comme les tutos de la suite fabfilter, avec juste une toute petite prÃ©sentation (sans les trois points atuels). </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T10:24:56+01:00. </ADDITIONAL_METADATA>
+60 [2026-12-10T09:52:58Z]: <USER_REQUEST> quelques petitites choses :   - fait un systÃ¨me de changmement d'echel sur l'affichage du comp, je veux que de base il soit de 3 en 3 db  - le tuto est vraiment mieux, mais il faut que le premier message de bienvenue qui dit qu'on peu desactiver l'aide avec le chat reste plus longtemps Ã  l'Ã©cran : fait en sorte que le message soit au millieu, et qu'il faille cliquer sur un bouton meow pour commencer Ã  utiliser le plug  - Les petites Ã©critures en bas Ã  gauche des plug ne se mettent pas Ã  jours quand on change l'option, seulemement quand on ferme et rÃ©ouvre le plug, arrange Ã§a  - je veux aussi quand on passe sur les presset avec la souris quand l'aide est activÃ©, il faut qu'il y ai un message qui dit quelque choses comme 'voici des preset, mais utilisez deja vos oreilles avant'  - les petits chiffres dans les points de l'eq ne sont pas bien fait, ils ne sont pas centrÃ© / trop gros pour le rond qui les contiennent </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T10:52:58+01:00. </ADDITIONAL_METADATA>
+88 [2026-12-10T10:13:01Z]: <USER_REQUEST> - je n'aime pas le petit mouvemement au dÃ©but du ratio, de l'attaque et du release du comp  - quand on appui sur l'echelle du comp, la page se met au millieu Ã  gauche et non a cotÃ© du bouton, je veux aussi que tu arrrange ce problÃ¨me sur le clique droit des point de l'eq et sur tout les autre endroit ou cette page se trouve, je veux aussi que tu change l'apparence de ce pop up car il ne correspond pas Ã  la da du plug   - derniÃ¨re chose, je veux que sur fl, quand je soit dans le plug in entrain de modifier des choses, je puisse etre capable de mettre pause et play avec la barre espace sans sortir du plug </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:13:01+01:00. </ADDITIONAL_METADATA>
+124 [2026-12-10T10:26:50Z]: <USER_REQUEST> ok on commence Ã  etre vraiment pas mal, est ce que tu pense que c'est une bonne idÃ©e maintenant de te demander d'optimiser le code des plug in et apres on en commence d'autre de la suite ? </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:26:50+01:00. </ADDITIONAL_METADATA>
+126 [2026-12-10T10:30:10Z]: <USER_REQUEST> nickel on peut partir sur cette optimisation ! Est ce que tu pense que c'est une bonne idÃ©e d'ajouter un bouton comme dans la suite fabfilter oversampling x2 x4 ect ? Aussi, rajoute juste un bouton de lookahead sur le compresseur. Merci ! et aprÃ¨s je pense qu'on va faire un limiter true peak </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:30:10+01:00. </ADDITIONAL_METADATA>
+170 [2026-12-10T10:46:19Z]: <USER_REQUEST> ah il y a un problÃ¨me sur l'eq, l'analyzer bouge beaucoup tro pvite ! </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:46:19+01:00. </ADDITIONAL_METADATA>
+181 [2026-12-10T10:52:07Z]: <USER_REQUEST> maintenant on dirait qu'il est en 15 fps, fait les meme paramÃ¨tres que le pro q-4 </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:52:07+01:00. </ADDITIONAL_METADATA>
+191 [2026-12-10T10:57:22Z]: <USER_REQUEST> la courbe est beaucoup trop lisse pour bien utiliser l'eq </USER_REQUEST> <ADDITIONAL_METADATA> The current local time is: 2026-12-10T11:57:22+01:00. </ADDITIONAL_METADATA>

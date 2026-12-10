@@ -1,0 +1,22 @@
+Duration: 3m12s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowDeEsser ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowDeEsser_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\Shared Code\MeowDeEsser.lib
+=== BUILD VST3 : MeowDeEsser ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowDeEsser_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\\MeowDeEsser.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowDeEsser.vst3 (8.95 MB, 12/10/2026 17:43:06)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

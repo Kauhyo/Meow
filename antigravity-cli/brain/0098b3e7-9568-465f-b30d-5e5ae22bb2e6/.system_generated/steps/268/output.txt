@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\brazi\Documents\vstmoijuce\MeowGate\Source\PluginEditor.h starting at line 82 (+7/-4 lines).

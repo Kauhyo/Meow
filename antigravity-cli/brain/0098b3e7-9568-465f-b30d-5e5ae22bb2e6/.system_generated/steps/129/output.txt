@@ -1,0 +1,1 @@
+Applied 3 edits (3 replacements) in C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Source\PluginEditor.cpp (+11/-1 lines).

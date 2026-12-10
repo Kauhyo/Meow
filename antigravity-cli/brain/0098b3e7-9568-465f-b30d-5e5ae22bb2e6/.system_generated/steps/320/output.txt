@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Unstaged changes after reset:
+M	antigravity-cli/brain/0ec53b7b-8d06-4c37-b99b-2aa8372a8707/.system_generated/logs/chunks/transcript/00000002.jsonl
+M	antigravity-cli/brain/0ec53b7b-8d06-4c37-b99b-2aa8372a8707/.system_generated/logs/chunks/transcript_full/00000008.jsonl
+M	antigravity-cli/brain/0ec53b7b-8d06-4c37-b99b-2aa8372a8707/.system_generated/logs/transcript.jsonl
+M	antigravity-cli/brain/0ec53b7b-8d06-4c37-b99b-2aa8372a8707/.system_generated/logs/transcript_full.jsonl
+M	config/GEMINI.md
+M	config/skills/juce-meow-build/SKILL.md
+M	config/skills/juce-meow-build/scripts/build-meow.ps1

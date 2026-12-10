@@ -1,0 +1,56 @@
+Duration: 6m5s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowEq_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Shared Code\MeowEq.lib
+=== BUILD VST3 : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowEq.vst3 (9.05 MB, 12/10/2026 11:37:35)
+=== BUILD SHARED CODE : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowComp_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\Shared Code\MeowComp.lib
+=== BUILD VST3 : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowComp_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\\MeowComp.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowComp.vst3 (8.99 MB, 12/10/2026 11:39:37)
+=== BUILD SHARED CODE : MeowSpectrum ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowSpectrum_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\Shared Code\MeowSpectrum.lib
+=== BUILD VST3 : MeowSpectrum ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowSpectrum_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\\MeowSpectrum.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowSpectrum.vst3 (8.82 MB, 12/10/2026 11:41:39)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

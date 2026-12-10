@@ -1,5 +1,5 @@
 param(
-    [string[]]$Plugins = @("MeowEq", "MeowComp", "MeowSpectrum"),
+    [string[]]$Plugins = @("MeowEq", "MeowComp", "MeowSpectrum", "MeowLimiter", "MeowClipper", "MeowDeEsser", "MeowGate"),
     [switch]$Resave,
     [switch]$IncludeStandalone
 )
@@ -40,6 +40,14 @@ foreach ($name in $resolvedPlugins) {
     Write-Host "=== BUILD SHARED CODE : $name ===" -ForegroundColor Cyan
     & $msbuild "$vsDir\${name}_SharedCode.vcxproj" /p:Configuration=Release /p:Platform=x64 /m:4 /v:minimal
     if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+    $helperProj = "$vsDir\${name}_VST3ManifestHelper.vcxproj"
+    $helperExe  = "$vsDir\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe"
+    if ((Test-Path $helperProj) -and -not (Test-Path $helperExe)) {
+        Write-Host "=== BUILD VST3 MANIFEST HELPER : $name ===" -ForegroundColor Cyan
+        & $msbuild $helperProj /p:Configuration=Release /p:Platform=Win32 /m:4 /v:minimal
+        if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+    }
 
     Write-Host "=== BUILD VST3 : $name ===" -ForegroundColor Cyan
     & $msbuild "$vsDir\${name}_VST3.vcxproj" /p:Configuration=Release /p:Platform=x64 /m:4 /v:minimal

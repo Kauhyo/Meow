@@ -1,0 +1,47 @@
+Command exited with code 0.
+
+Command output:
+
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:714:    struct ThemeMenuItem  : public 
+juce::PopupMenu::CustomComponent
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:771:        juce::PopupMenu menu;
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:784:        menu.showMenuAsync 
+(juce::PopupMenu::Options().withTargetComponent (this),
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:879:        setColour (juce::ComboBox::backgroundColourId,     
+ juce::Colour (0xff0d0e11));
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:880:        setColour (juce::ComboBox::outlineColourId,        
+ MeowTheme::hairline);
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:881:        setColour (juce::ComboBox::textColourId,           
+ MeowTheme::silkBright);
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:882:        setColour (juce::ComboBox::arrowColourId,          
+ MeowTheme::silkText);
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:884:        setColour (juce::PopupMenu::backgroundColourId,    
+        juce::Colour (0xff101116));
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:885:        setColour (juce::PopupMenu::textColourId,          
+        MeowTheme::silkBright);
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:886:        setColour 
+(juce::PopupMenu::highlightedBackgroundColourId, MeowTheme::primary().withAlpha (0.35f));
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:887:        setColour 
+(juce::PopupMenu::highlightedTextColourId,       juce::Colours::white);
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:1171:    // COMBOBOX HARDWARE GUNPOWDER 3D
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:1172:    void drawComboBox (juce::Graphics& g, int width, int 
+height, bool,
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:1173:                       int, int, int, int, 
+juce::ComboBox& box) override
+C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h:1196:    juce::Font getComboBoxFont (juce::ComboBox&) override
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp:105:    juce::PopupMenu menu;
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp:112:    menu.showMenuAsync 
+(juce::PopupMenu::Options().withTargetComponent (this),
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp:193:    if (e.mods.isRightButtonDown() || 
+e.mods.isPopupMenu())
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.h:148:    juce::ComboBox lowCutSlopeBox, 
+highCutSlopeBox;
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.h:152:    std::array<juce::ComboBox, 
+EqParamIDs::numEqBands> bandTypeBoxes;
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.h:168:    using ComboAtt  = 
+juce::AudioProcessorValueTreeState::ComboBoxAttachment;
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.cpp:91:    juce::PopupMenu menu;
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.cpp:98:    menu.showMenuAsync 
+(juce::PopupMenu::Options().withTargetComponent (this),
+
+

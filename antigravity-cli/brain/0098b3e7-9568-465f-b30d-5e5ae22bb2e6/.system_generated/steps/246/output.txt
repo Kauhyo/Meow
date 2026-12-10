@@ -1,0 +1,22 @@
+Duration: 2m12s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowGate ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowGate_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\Shared Code\MeowGate.lib
+=== BUILD VST3 : MeowGate ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowGate_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\\MeowGate.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowGate.vst3 (7.19 MB, 12/10/2026 16:42:53)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

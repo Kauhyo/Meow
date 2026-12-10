@@ -1,0 +1,22 @@
+Duration: 2m44s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowLimiter ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowLimiter_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\Shared Code\MeowLimiter.lib
+=== BUILD VST3 : MeowLimiter ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowLimiter_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowLimiter.vst3 (8.99 MB, 12/10/2026 14:58:03)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

@@ -1,0 +1,44 @@
+Command exited with code 0.
+
+Command output:
+
+LastWriteTime       Length FullName                                                                   
+-------------       ------ --------                                                                   
+10/12/2026 11:57:43  64182 C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp         
+10/12/2026 11:52:44   8744 C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.h           
+10/12/2026 11:35:13  33029 C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginEditor.cpp   
+10/12/2026 11:34:52   5013 C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginEditor.h     
+10/12/2026 11:34:52  26504 C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginProcessor.cpp      
+10/12/2026 11:34:52  12148 C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginProcessor.h        
+10/12/2026 11:33:07  51038 C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.cpp       
+10/12/2026 11:33:07   6802 C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.h         
+10/12/2026 11:33:07  29290 C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginProcessor.cpp    
+10/12/2026 11:33:07   7418 C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginProcessor.h      
+10/12/2026 11:31:11 102632 C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h                    
+10/12/2026 10:54:32  17290 C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowTutorial.h              
+09/12/2026 20:58:41  27466 C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowPresetManager.h         
+09/12/2026 13:21:56   5502 C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginProcessor.cpp
+09/12/2026 13:21:56   2204 C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginProcessor.h  
+
+
+---DOCS---
+
+Name               LastWriteTime      
+----               -------------      
+Image-Line         10/12/2026 12:00:03
+MEOW Audio         10/12/2026 11:24:59
+vstmoijuce         09/12/2026 13:26:56
+Bts                08/12/2026 23:05:38
+JUCE 2             07/12/2026 13:41:29
+juce-9.0.6-windows 07/12/2026 13:37:52
+plug maison meow   07/12/2026 10:45:47
+Visual Studio 18   07/12/2026 10:34:31
+vscode             01/12/2026 10:21:54
+Pro Tools          25/11/2026 10:13:13
+Shure              24/11/2026 09:56:40
+Smaart Suite       24/11/2026 09:55:11
+My Games           19/11/2026 07:51:31
+REAPER Media       09/11/2026 16:57:43
+Chataigne          21/10/2026 02:21:05
+
+

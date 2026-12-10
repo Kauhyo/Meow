@@ -1,0 +1,99 @@
+Duration: 5m5s
+Command exited with code 1.
+
+Command output:
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  MeowEq_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Shared Code\MeowEq.lib
+=== BUILD VST3 : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowEq.vst3 (9.07 MB, 12/10/2026 14:41:45)
+=== PROJUCER RESAVE : MeowLimiter ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\MeowLimiter.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowLimiter ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowLimiter_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\Shared Code\MeowLimiter.lib
+=== BUILD VST3 : MeowLimiter ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.vst3
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.vst3\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.vst3\Contents\x86_64-win
+  include_juce_audio_plugin_client_VST3.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowLimiter_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.dll
+          1 fichier(s) copié(s).
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json""
+  Le chemin d'accès spécifié est introuvable.
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: La commande "copy /Y "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.dll" "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\x86_64-win\MeowLimiter.vst3" [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: if exist "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json" ( [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073:     del /s /q "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json" [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: ) [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: if not exist "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\" ( [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073:     mkdir "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\" [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: ) [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: echo "running "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json"" [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\\MeowLimiter.vst3\Contents\Resources\moduleinfo.json" [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073:  [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]
+C:\Program Files\Microsoft Visual Studio\18\Community\MSBuild\Microsoft\VC\v180\Microsoft.CppCommon.targets(166,5): error MSB3073: :VCEnd" s'est arrêtée avec le code 3. [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_VST3.vcxproj]

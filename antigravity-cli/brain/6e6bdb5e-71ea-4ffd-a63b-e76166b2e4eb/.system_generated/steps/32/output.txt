@@ -1,0 +1,28 @@
+Command exited with code 0.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem -Recurse "C:\Users\brazi\Documents\vstmoiju ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-Content : Accès refusé
+Au caractère Ligne:1 : 327
++ ... [xml]$doc = Get-Content -Raw "C:\Users\brazi\Documents\vstmoijuce\Meo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...owClipper.jucer:String) [Get-Content], Unauthorized 
+   AccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+Get-Content : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowClipper\MeowClipper.jucer», car il n'existe pas.
+Au caractère Ligne:1 : 327
++ ... [xml]$doc = Get-Content -Raw "C:\Users\brazi\Documents\vstmoijuce\Meo ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...owClipper.jucer:String) [Get-Content], ItemNotFoundEx 
+   ception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetContentCommand
+ 
+JUCER_OK:  / 

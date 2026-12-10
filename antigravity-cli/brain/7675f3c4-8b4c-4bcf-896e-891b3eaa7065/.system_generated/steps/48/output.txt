@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginEditor.h starting at line 46 (+2/-1 lines).

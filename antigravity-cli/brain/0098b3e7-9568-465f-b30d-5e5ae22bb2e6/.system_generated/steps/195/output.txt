@@ -1,0 +1,230 @@
+Duration: 9m1s
+Command exited with code 0.
+
+Command output:
+=== PROJUCER RESAVE : MeowClipper ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowClipper\MeowClipper.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowClipper ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowClipper_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\Shared Code\MeowClipper.lib
+=== BUILD VST3 MANIFEST HELPER : MeowClipper ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  juce_VST3ManifestHelper.cpp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowClipper_VST3ManifestHelper.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe
+=== BUILD VST3 : MeowClipper ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.vst3
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.vst3\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.vst3\Contents\x86_64-win
+  include_juce_audio_plugin_client_VST3.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowClipper_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.dll
+          1 fichier(s) copié(s).
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\\MeowClipper.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowClipper.vst3 (8.99 MB, 12/10/2026 15:45:07)
+=== PROJUCER RESAVE : MeowDeEsser ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\MeowDeEsser.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowDeEsser ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowDeEsser_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\Shared Code\MeowDeEsser.lib
+=== BUILD VST3 MANIFEST HELPER : MeowDeEsser ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  juce_VST3ManifestHelper.cpp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowDeEsser_VST3ManifestHelper.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe
+=== BUILD VST3 : MeowDeEsser ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.vst3
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.vst3\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.vst3\Contents\x86_64-win
+  include_juce_audio_plugin_client_VST3.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowDeEsser_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.dll
+          1 fichier(s) copié(s).
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\\MeowDeEsser.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowDeEsser.vst3 (8.97 MB, 12/10/2026 15:48:14)
+=== PROJUCER RESAVE : MeowGate ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowGate\MeowGate.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowGate ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowGate_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\Shared Code\MeowGate.lib
+=== BUILD VST3 MANIFEST HELPER : MeowGate ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  juce_VST3ManifestHelper.cpp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowGate_VST3ManifestHelper.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe
+=== BUILD VST3 : MeowGate ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.vst3
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.vst3\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.vst3\Contents\x86_64-win
+  include_juce_audio_plugin_client_VST3.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowGate_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.dll
+          1 fichier(s) copié(s).
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\\MeowGate.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowGate.vst3 (8.97 MB, 12/10/2026 15:51:14)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

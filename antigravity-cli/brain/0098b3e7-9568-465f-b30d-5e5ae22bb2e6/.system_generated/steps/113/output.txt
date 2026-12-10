@@ -1,0 +1,26 @@
+Command exited with code 1.
+
+Command output:
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(772,37): error C3493: impossible de capturer implicitement 'numPts' car aucun mode de capture par défaut n'a été spécifié [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(795,50): error C2109: un indice requiert un type tableau ou pointeur [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(795,31): error C2530: 'e' : les références doivent être initialisées [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(796,33): error C3536: 'e' : ne peut pas être utilisé avant d'avoir été initialisé [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(796,25): error C2737: 'binF' : l’objet const doit être initialisé [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(797,39): error C2672: 'juce::jlimit' : fonction correspondante surchargée introuvable [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+      C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_core\maths\juce_MathsFunctions.h(551,6):
+      est peut-être 'Type juce::jlimit(Type,Type,Type) noexcept'
+          C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(797,39):
+          'Type juce::jlimit(Type,Type,Type) noexcept' : attend des arguments 3 - 2 fournis.
+  
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(797,25): error C2737: 'binLo' : l’objet const doit être initialisé [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(798,39): error C2672: 'juce::jlimit' : fonction correspondante surchargée introuvable [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]
+      C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_core\maths\juce_MathsFunctions.h(551,6):
+      est peut-être 'Type juce::jlimit(Type,Type,Type) noexcept'
+          C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(798,39):
+          'Type juce::jlimit(Type,Type,Type) noexcept' : attend des arguments 3 - 2 fournis.
+  
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp(798,25): error C2737: 'binHi' : l’objet const doit être initialisé [C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\MeowEq_SharedCode.vcxproj]

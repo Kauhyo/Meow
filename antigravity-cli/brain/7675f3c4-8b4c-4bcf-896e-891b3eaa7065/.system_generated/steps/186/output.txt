@@ -1,0 +1,1 @@
+Applied 3 edits (3 replacements) in C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp (+77/-49 lines).

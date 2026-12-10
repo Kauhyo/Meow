@@ -26,7 +26,11 @@ Toujours utiliser `pluginManufacturer="MEOW"` et `pluginManufacturerCode="Meow"`
 | `MeowEq` | `MEOW EQ` | `Meq1` | Actif |
 | `MeowComp` | `MEOW COMP` | `Mcp1` | Actif |
 | `MeowSpectrum` | `MEOW SPECTRUM` | `Mspc` | Actif |
-| *(Futurs plugins)* | `MEOW REVERB`, `MEOW DELAY`, `MEOW DRIVE`, `MEOW LIMIT`… | `Mrv1`, `Mdl1`, `Mdr1`, `Mlm1`… | Réservés |
+| `MeowLimiter` | `MEOW LIMITER` | `Mlm1` | Actif |
+| `MeowClipper` | `MEOW CLIPPER` | `Mcl1` | Actif |
+| `MeowDeEsser` | `MEOW DE-ESSER` | `Mds1` | Actif |
+| `MeowGate` | `MEOW GATE` | `Mgt1` | Actif |
+| *(Futurs plugins)* | `MEOW REVERB`, `MEOW DELAY`, `MEOW DRIVE`, `MEOW TRANSIENT`, `MEOW WIDTH`… | `Mrv1`, `Mdl1`, `Mdr1`, `Mtr1`, `Mwd1`… | Réservés |
 
 *(Ne jamais réutiliser un `pluginCode` existant, sinon FL Studio / Pro Tools écrasera l'autre plugin dans son registre.)*
 

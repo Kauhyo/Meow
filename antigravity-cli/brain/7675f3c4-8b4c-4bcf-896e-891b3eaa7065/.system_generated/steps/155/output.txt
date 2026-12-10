@@ -1,0 +1,1 @@
+Applied 2 edits (2 replacements) in C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source\PluginEditor.cpp (+35/-16 lines).
