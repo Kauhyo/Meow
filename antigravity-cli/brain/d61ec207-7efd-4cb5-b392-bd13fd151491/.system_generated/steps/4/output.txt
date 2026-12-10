@@ -1,0 +1,103 @@
+Command exited with code 0.
+
+Command output:
+d61ec207-7efd-4cb5-b392-bd13fd151491 | 12/10/2026 18:42:43 | 12/10/2026 18:43:04 | 3326 bytes
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+06078f46-ba38-45df-a07a-dfcdd4cfe4f6 | 12/10/2026 15:31:41 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+e1dc7944-c5e0-4aca-a9e8-477144b6dbd2 | 12/10/2026 15:31:41 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+6e6bdb5e-71ea-4ffd-a63b-e76166b2e4eb | 12/10/2026 15:31:41 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+90dae30e-607f-44bf-9f8f-2a2bf6f79c00 | 12/10/2026 15:29:24 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+14d0be16-41c9-44ca-aa5f-ca8c4edf27d4 | 12/10/2026 15:29:24 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+97ae016b-daf5-45fd-a65f-9de8fc8f8f62 | 12/10/2026 15:29:23 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+0098b3e7-9568-465f-b30d-5e5ae22bb2e6 | 12/10/2026 12:03:53 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+7675f3c4-8b4c-4bcf-896e-891b3eaa7065 | 12/10/2026 10:15:00 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+0ec53b7b-8d06-4c37-b99b-2aa8372a8707 | 12/09/2026 20:32:32 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+5ba552de-e6c9-4c95-b6ff-101af0932f1b | 12/09/2026 13:06:48 | no transcript
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 447
++ ... em_generated\logs\transcript.jsonl"; $info = if (Test-Path $t) { $f = ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+553ae077-2b70-4294-ba9a-91b360168878 | 12/07/2026 13:51:55 | no transcript

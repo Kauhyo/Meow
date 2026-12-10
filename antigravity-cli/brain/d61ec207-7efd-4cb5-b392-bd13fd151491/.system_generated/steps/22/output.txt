@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+C:\Users\brazi\Desktop
+---
+MeowClipper.vst3 | 8.96 MB | 12/10/2026 15:42:58
+MeowComp.vst3 | 8.99 MB | 12/09/2026 13:40:16
+MeowDeEsser.vst3 | 8.95 MB | 12/10/2026 15:45:57
+MeowEq.vst3 | 9.07 MB | 12/09/2026 13:27:32
+MeowGate.vst3 | 7.19 MB | 12/10/2026 15:49:00
+MeowLimiter.vst3 | 8.99 MB | 12/10/2026 14:42:31
+MeowSpectrum.vst3 | 8.83 MB | 12/08/2026 09:44:08

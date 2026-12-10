@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+origin	https://github.com/Kauhyo/Meow.git (fetch)
+origin	https://github.com/Kauhyo/Meow.git (push)
+---ROOTS---
+
+Name           
+----           
+.git           
+antigravity-cli
+config         
+sandbox        
+.gitignore     
+README.md      
+sync.ps1       
+---VSTMOIJUCE GIT---
+False
+
+

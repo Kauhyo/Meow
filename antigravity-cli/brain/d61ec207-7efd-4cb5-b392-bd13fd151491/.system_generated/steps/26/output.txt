@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+---DUMPBIN---
+
+    KERNEL32.dll
+    USER32.dll
+    GDI32.dll
+    COMDLG32.dll
+    ADVAPI32.dll
+    SHELL32.dll
+    ole32.dll
+    OLEAUT32.dll
+    MSVCP140.dll
+    WININET.dll
+    WS2_32.dll
+    SHLWAPI.dll
+    WINMM.dll
+    DWrite.dll
+    d2d1.dll
+    dxgi.dll
+    d3d11.dll
+    dcomp.dll
+    api-ms-win-shcore-scaling-l1-1-1.dll
+    IMM32.dll
+    COMCTL32.dll
+    dwmapi.dll
+    VCRUNTIME140_1.dll
+    VCRUNTIME140.dll
+    api-ms-win-crt-stdio-l1-1-0.dll
+    api-ms-win-crt-heap-l1-1-0.dll
+    api-ms-win-crt-string-l1-1-0.dll
+    api-ms-win-crt-convert-l1-1-0.dll
+    api-ms-win-crt-runtime-l1-1-0.dll
+    api-ms-win-crt-math-l1-1-0.dll
+    api-ms-win-crt-time-l1-1-0.dll
+    api-ms-win-crt-locale-l1-1-0.dll
+    api-ms-win-crt-filesystem-l1-1-0.dll
+    api-ms-win-crt-utility-l1-1-0.dll
+    api-ms-win-crt-environment-l1-1-0.dll
+---REDIST---
+
+FullName : C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\14.52.37025\vc_redist.x64.exe
+Length   : 18863624
+
+
+FullName : C:\Program Files\Microsoft Visual Studio\18\Community\VC\Redist\MSVC\v145\vc_redist.x64.exe
+Length   : 18863624
+
+
+

@@ -17,6 +17,10 @@ config/projects/
 !antigravity-cli/brain/
 !antigravity-cli/brain/**
 
-# 5. Exclure les fichiers temporaires éventuels
+# 5. Autoriser le pack d'essai portable VST3 (Suite MEOW)
+!MEOW_Suite_VST3/
+!MEOW_Suite_VST3/**
+
+# 6. Exclure les fichiers temporaires éventuels
 *.tmp
 *.log

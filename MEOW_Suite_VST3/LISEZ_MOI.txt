@@ -1,0 +1,35 @@
+﻿============================================================
+  SUITE MEOW - Pack d'essai VST3 (Windows 64-bit)
+============================================================
+
+Contenu du pack (7 plugins VST3) :
+  1. MEOW EQ        (Equaliseur 5 bandes + Coupe-bas/haut + Linear Phase)
+  2. MEOW COMP      (Compresseur 6 caracteres + Lookahead + Oversampling)
+  3. MEOW SPECTRUM  (Analyseur de spectre FFT 4096 pts)
+  4. MEOW LIMITER   (Limiteur Mastering True Peak + LUFS)
+  5. MEOW CLIPPER   (Classic Clipper+ Hard/Soft continu + Oversampling)
+  6. MEOW DE-ESSER  (De-Esser Split/Wide + barre Threshold verticale)
+  7. MEOW GATE      (Noise Gate + barre verticale + Tolerance + Ext SC)
+
+------------------------------------------------------------
+COMMENT INSTALLER SUR L'AUTRE PC :
+------------------------------------------------------------
+1. Copie TOUT ce dossier "MEOW_Suite_VST3" sur l'autre PC
+   (cle USB, disque externe, partage reseau ou archive .zip decompressee).
+2. Ferme FL Studio / ton DAW s'il est ouvert.
+3. Double-clique sur "INSTALLER_MEOW_SUITE.bat" et accepte la demande
+   Administrateur (ou clic droit -> Executer en tant qu'administrateur).
+   Le script :
+     - installe automatiquement le runtime Microsoft Visual C++ x64
+       (dossier Prerequis) pour que les plugins se lancent sans erreur ;
+     - copie les 7 plugins dans C:\Program Files\Common Files\VST3\ ;
+     - verifie que les 7 fichiers sont bien presents [OK].
+4. Ouvre FL Studio -> Options -> Manage Plugins -> Find installed plugins.
+   Les 7 plugins apparaissent sous le fabricant "MEOW".
+
+------------------------------------------------------------
+COMMENT DESINSTALLER :
+------------------------------------------------------------
+Double-clique sur "DESINSTALLER_MEOW_SUITE.bat" (en Administrateur).
+Tes presets perso et reglages de theme sont stockes dans :
+  Documents\MEOW Audio\

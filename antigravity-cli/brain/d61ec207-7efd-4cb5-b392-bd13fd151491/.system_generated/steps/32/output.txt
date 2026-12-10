@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+=== CONTENU DU DOSSIER BUREAU ===
+[DIR]  Prerequis
+[DIR]  VST3
+[FILE] DESINSTALLER_MEOW_SUITE.bat (0 MB / 3169 o)
+[FILE] INSTALLER_MEOW_SUITE.bat (0.01 MB / 7002 o)
+[FILE] LISEZ_MOI.txt (0 MB / 1914 o)
+[FILE] Prerequis\vc_redist.x64.exe (17.99 MB / 18863624 o)
+[DIR]  VST3\MeowClipper.vst3
+[DIR]  VST3\MeowComp.vst3
+[DIR]  VST3\MeowDeEsser.vst3
+[DIR]  VST3\MeowEq.vst3
+[DIR]  VST3\MeowGate.vst3
+[DIR]  VST3\MeowLimiter.vst3
+[DIR]  VST3\MeowSpectrum.vst3
+[DIR]  VST3\MeowClipper.vst3\Contents
+[DIR]  VST3\MeowClipper.vst3\Contents\Resources
+[DIR]  VST3\MeowClipper.vst3\Contents\x86_64-win
+[FILE] VST3\MeowClipper.vst3\Contents\Resources\moduleinfo.json (0 MB / 1140 o)
+[FILE] VST3\MeowClipper.vst3\Contents\x86_64-win\MeowClipper.vst3 (8.96 MB / 9393664 o)
+[DIR]  VST3\MeowComp.vst3\Contents
+[DIR]  VST3\MeowComp.vst3\Contents\Resources
+[DIR]  VST3\MeowComp.vst3\Contents\x86_64-win
+[FILE] VST3\MeowComp.vst3\Contents\Resources\moduleinfo.json (0 MB / 1041 o)
+[FILE] VST3\MeowComp.vst3\Contents\x86_64-win\MeowComp.vst3 (8.99 MB / 9430528 o)
+[DIR]  VST3\MeowDeEsser.vst3\Contents
+[DIR]  VST3\MeowDeEsser.vst3\Contents\Resources
+[DIR]  VST3\MeowDeEsser.vst3\Contents\x86_64-win
+[FILE] VST3\MeowDeEsser.vst3\Contents\Resources\moduleinfo.json (0 MB / 1095 o)
+[FILE] VST3\MeowDeEsser.vst3\Contents\x86_64-win\MeowDeEsser.vst3 (8.95 MB / 9382400 o)
+[DIR]  VST3\MeowEq.vst3\Contents
+[DIR]  VST3\MeowEq.vst3\Contents\Resources
+[DIR]  VST3\MeowEq.vst3\Contents\x86_64-win
+[FILE] VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json (0 MB / 1035 o)
+[FILE] VST3\MeowEq.vst3\Contents\x86_64-win\MeowEq.vst3 (9.07 MB / 9509888 o)
+[DIR]  VST3\MeowGate.vst3\Contents
+[DIR]  VST3\MeowGate.vst3\Contents\Resources
+[DIR]  VST3\MeowGate.vst3\Contents\x86_64-win
+[FILE] VST3\MeowGate.vst3\Contents\Resources\moduleinfo.json (0 MB / 1083 o)
+[FILE] VST3\MeowGate.vst3\Contents\x86_64-win\MeowGate.vst3 (7.19 MB / 7541248 o)
+[DIR]  VST3\MeowLimiter.vst3\Contents
+[DIR]  VST3\MeowLimiter.vst3\Contents\Resources
+[DIR]  VST3\MeowLimiter.vst3\Contents\x86_64-win
+[FILE] VST3\MeowLimiter.vst3\Contents\Resources\moduleinfo.json (0 MB / 1136 o)
+[FILE] VST3\MeowLimiter.vst3\Contents\x86_64-win\MeowLimiter.vst3 (8.99 MB / 9428480 o)
+[DIR]  VST3\MeowSpectrum.vst3\Contents
+[DIR]  VST3\MeowSpectrum.vst3\Contents\Resources
+[DIR]  VST3\MeowSpectrum.vst3\Contents\x86_64-win
+[FILE] VST3\MeowSpectrum.vst3\Contents\Resources\moduleinfo.json (0 MB / 1053 o)
+[FILE] VST3\MeowSpectrum.vst3\Contents\x86_64-win\MeowSpectrum.vst3 (8.82 MB / 9253376 o)
+Total : 78.99 MB

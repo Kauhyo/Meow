@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+MeowEq | Contents\Resources\moduleinfo.json | 1035 bytes | 12/10/2026 14:41:46
+MeowEq | Contents\x86_64-win\MeowEq.vst3 | 9509888 bytes | 12/10/2026 14:41:45
+MeowComp | Contents\Resources\moduleinfo.json | 1041 bytes | 12/10/2026 11:39:37
+MeowComp | Contents\x86_64-win\MeowComp.vst3 | 9430528 bytes | 12/10/2026 11:39:37
+MeowSpectrum | Contents\Resources\moduleinfo.json | 1053 bytes | 12/10/2026 11:41:39
+MeowSpectrum | Contents\x86_64-win\MeowSpectrum.vst3 | 9253376 bytes | 12/10/2026 11:41:39
+MeowLimiter | Contents\Resources\moduleinfo.json | 1136 bytes | 12/10/2026 15:09:10
+MeowLimiter | Contents\x86_64-win\MeowLimiter.vst3 | 9428480 bytes | 12/10/2026 15:09:10
+MeowClipper | Contents\Resources\moduleinfo.json | 1140 bytes | 12/10/2026 17:21:21
+MeowClipper | Contents\x86_64-win\MeowClipper.vst3 | 9393664 bytes | 12/10/2026 17:21:20
+MeowDeEsser | Contents\Resources\moduleinfo.json | 1095 bytes | 12/10/2026 17:43:07
+MeowDeEsser | Contents\x86_64-win\MeowDeEsser.vst3 | 9382400 bytes | 12/10/2026 17:43:06
+MeowGate | Contents\Resources\moduleinfo.json | 1083 bytes | 12/10/2026 17:18:52
+MeowGate | Contents\x86_64-win\MeowGate.vst3 | 7541248 bytes | 12/10/2026 17:18:52

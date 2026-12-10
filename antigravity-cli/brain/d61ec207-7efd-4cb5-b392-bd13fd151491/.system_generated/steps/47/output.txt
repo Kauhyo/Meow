@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+?? MEOW_Suite_VST3/DESINSTALLER_MEOW_SUITE.bat
+?? MEOW_Suite_VST3/INSTALLER_MEOW_SUITE.bat
+?? MEOW_Suite_VST3/LISEZ_MOI.txt
+?? MEOW_Suite_VST3/Prerequis/vc_redist.x64.exe
+?? MEOW_Suite_VST3/VST3/MeowClipper.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowClipper.vst3/Contents/x86_64-win/MeowClipper.vst3
+?? MEOW_Suite_VST3/VST3/MeowComp.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowComp.vst3/Contents/x86_64-win/MeowComp.vst3
+?? MEOW_Suite_VST3/VST3/MeowDeEsser.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowDeEsser.vst3/Contents/x86_64-win/MeowDeEsser.vst3
+?? MEOW_Suite_VST3/VST3/MeowEq.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowEq.vst3/Contents/x86_64-win/MeowEq.vst3
+?? MEOW_Suite_VST3/VST3/MeowGate.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowGate.vst3/Contents/x86_64-win/MeowGate.vst3
+?? MEOW_Suite_VST3/VST3/MeowLimiter.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowLimiter.vst3/Contents/x86_64-win/MeowLimiter.vst3
+?? MEOW_Suite_VST3/VST3/MeowSpectrum.vst3/Contents/Resources/moduleinfo.json
+?? MEOW_Suite_VST3/VST3/MeowSpectrum.vst3/Contents/x86_64-win/MeowSpectrum.vst3
