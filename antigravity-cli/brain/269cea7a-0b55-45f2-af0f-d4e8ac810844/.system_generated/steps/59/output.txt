@@ -1,0 +1,24 @@
+Command exited with code 0.
+
+Command output:
+
+Filename                    LineNumber Line                                                                            
+--------                    ---------- ----                                                                            
+jucer_ProjectExporter.h            221     auto getAAXPathRelative() const                                             
+jucer_ProjectExporter.h            223         const String userAaxFolder = aaxPathValueWrapper.getCurrentValue();     
+jucer_ProjectExporter.h            537     ValueTreePropertyWithDefaultWrapper vstLegacyPathValueWrapper, aaxPathVal...
+jucer_ProjectExport_MSVC.h         459         aaxPathValueWrapper.init ({ settings, Ids::aaxFolder, nullptr },        
+jucer_ProjectExport_MSVC.h         460                                   getAppSettings().getStoredPath (Ids::aaxPat...
+jucer_ProjectExport_MSVC.h         842                                           || project.shouldBuildAAX() || proj...
+jucer_ProjectExport_MSVC.h         864             if (project.shouldBuildAAX())                                       
+jucer_ProjectExport_MSVC.h        1793             const auto aaxSdk = owner.getAAXPathRelative();                     
+jucer_ProjectExport_MSVC.h        1839                 const auto aaxSdk = owner.getAAXPathRelative();                 
+jucer_ProjectExport_Xcode.h       1012         aaxPathValueWrapper.init ({ settings, Ids::aaxFolder, nullptr },        
+jucer_ProjectExport_Xcode.h       1013                                   getAppSettings().getStoredPath (Ids::aaxPat...
+jucer_ProjectExport_Xcode.h       1175                                          || project.shouldBuildAAX() || proje...
+jucer_ProjectExport_Xcode.h       1191             if (project.shouldBuildAAX())                                       
+jucer_ProjectExporter.cpp          316     if (shouldBuildTargetType (build_tools::ProjectType::Target::AAXPlugIn) &...
+jucer_ProjectExporter.cpp          318         props.add (new FilePathPropertyComponent (aaxPathValueWrapper.getWrap...
+jucer_ProjectExporter.cpp          493     const auto aaxFolder = getAAXPathRelative();                                
+
+

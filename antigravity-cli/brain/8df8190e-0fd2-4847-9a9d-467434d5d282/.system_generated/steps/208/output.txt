@@ -1,0 +1,121 @@
+Command exited with code 0.
+
+Command output:
+Initialized empty Git repository in C:/Users/brazi/Desktop/SUITE_MEOW_MAC/.git/
+warning: in the working copy of '.gitattributes', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of '.gitignore', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'LISEZ-MOI_MAC.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowClipper/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowClipper/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowClipper/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowClipper/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowComp/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowComp/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowComp/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowComp/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowDeEsser/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowDeEsser/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowDeEsser/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowDeEsser/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowEq/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowEq/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowEq/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowEq/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowGate/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowGate/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowGate/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowGate/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowLimiter/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowLimiter/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowLimiter/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowLimiter/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowShared/MeowPresetManager.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowShared/MeowTutorial.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowShared/MeowUi.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowSpectrum/Source/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowSpectrum/Source/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowSpectrum/Source/PluginProcessor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'MeowSpectrum/Source/PluginProcessor.h', LF will be replaced by CRLF the next time Git touches it
+[main (root-commit) 196eac2] Initial SUITE MEOW macOS build (7 VST3 + AU)
+ 37 files changed, 18670 insertions(+)
+ create mode 100644 .gitattributes
+ create mode 100644 .github/workflows/build-macos.yml
+ create mode 100644 .gitignore
+ create mode 100644 CMakeLists.txt
+ create mode 100644 COMPILER_ET_INSTALLER_MAC.command
+ create mode 100644 LISEZ-MOI_MAC.txt
+ create mode 100644 MeowClipper/Source/PluginEditor.cpp
+ create mode 100644 MeowClipper/Source/PluginEditor.h
+ create mode 100644 MeowClipper/Source/PluginProcessor.cpp
+ create mode 100644 MeowClipper/Source/PluginProcessor.h
+ create mode 100644 MeowComp/Source/PluginEditor.cpp
+ create mode 100644 MeowComp/Source/PluginEditor.h
+ create mode 100644 MeowComp/Source/PluginProcessor.cpp
+ create mode 100644 MeowComp/Source/PluginProcessor.h
+ create mode 100644 MeowDeEsser/Source/PluginEditor.cpp
+ create mode 100644 MeowDeEsser/Source/PluginEditor.h
+ create mode 100644 MeowDeEsser/Source/PluginProcessor.cpp
+ create mode 100644 MeowDeEsser/Source/PluginProcessor.h
+ create mode 100644 MeowEq/Source/PluginEditor.cpp
+ create mode 100644 MeowEq/Source/PluginEditor.h
+ create mode 100644 MeowEq/Source/PluginProcessor.cpp
+ create mode 100644 MeowEq/Source/PluginProcessor.h
+ create mode 100644 MeowGate/Source/PluginEditor.cpp
+ create mode 100644 MeowGate/Source/PluginEditor.h
+ create mode 100644 MeowGate/Source/PluginProcessor.cpp
+ create mode 100644 MeowGate/Source/PluginProcessor.h
+ create mode 100644 MeowLimiter/Source/PluginEditor.cpp
+ create mode 100644 MeowLimiter/Source/PluginEditor.h
+ create mode 100644 MeowLimiter/Source/PluginProcessor.cpp
+ create mode 100644 MeowLimiter/Source/PluginProcessor.h
+ create mode 100644 MeowShared/MeowPresetManager.h
+ create mode 100644 MeowShared/MeowTutorial.h
+ create mode 100644 MeowShared/MeowUi.h
+ create mode 100644 MeowSpectrum/Source/PluginEditor.cpp
+ create mode 100644 MeowSpectrum/Source/PluginEditor.h
+ create mode 100644 MeowSpectrum/Source/PluginProcessor.cpp
+ create mode 100644 MeowSpectrum/Source/PluginProcessor.h
+commit 196eac2da462c07e25c68ac7aa5d08821b575995
+Author: Kauhyo <Kauhyo@users.noreply.github.com>
+Date:   Fri Dec 11 12:39:59 2026 +0100
+
+    Initial SUITE MEOW macOS build (7 VST3 + AU)
+
+ .gitattributes                          |    5 +
+ .github/workflows/build-macos.yml       |   85 ++
+ .gitignore                              |    5 +
+ CMakeLists.txt                          |   99 ++
+ COMPILER_ET_INSTALLER_MAC.command       |   92 ++
+ LISEZ-MOI_MAC.txt                       |   48 +
+ MeowClipper/Source/PluginEditor.cpp     |  871 ++++++++++++
+ MeowClipper/Source/PluginEditor.h       |  154 +++
+ MeowClipper/Source/PluginProcessor.cpp  |  510 +++++++
+ MeowClipper/Source/PluginProcessor.h    |  151 ++
+ MeowComp/Source/PluginEditor.cpp        | 1008 ++++++++++++++
+ MeowComp/Source/PluginEditor.h          |  159 +++
+ MeowComp/Source/PluginProcessor.cpp     |  677 +++++++++
+ MeowComp/Source/PluginProcessor.h       |  172 +++
+ MeowDeEsser/Source/PluginEditor.cpp     | 1268 +++++++++++++++++
+ MeowDeEsser/Source/PluginEditor.h       |  218 +++
+ MeowDeEsser/Source/PluginProcessor.cpp  |  619 +++++++++
+ MeowDeEsser/Source/PluginProcessor.h    |  188 +++
+ MeowEq/Source/PluginEditor.cpp          | 2271 +++++++++++++++++++++++++++++++
+ MeowEq/Source/PluginEditor.h            |  228 ++++
+ MeowEq/Source/PluginProcessor.cpp       |  735 ++++++++++
+ MeowEq/Source/PluginProcessor.h         |  375 +++++
+ MeowGate/Source/PluginEditor.cpp        | 1001 ++++++++++++++
+ MeowGate/Source/PluginEditor.h          |  161 +++
+ MeowGate/Source/PluginProcessor.cpp     |  549 ++++++++
+ MeowGate/Source/PluginProcessor.h       |  144 ++
+ MeowLimiter/Source/PluginEditor.cpp     |  983 +++++++++++++
+ MeowLimiter/Source/PluginEditor.h       |  160 +++
+ MeowLimiter/Source/PluginProcessor.cpp  |  899 ++++++++++++
+ MeowLimiter/Source/PluginProcessor.h    |  326 +++++
+ MeowShared/MeowPresetManager.h          |  751 ++++++++++
+ MeowShared/MeowTutorial.h               |  491 +++++++
+ MeowShared/MeowUi.h                     | 2232 ++++++++++++++++++++++++++++++
+ MeowSpectrum/Source/PluginEditor.cpp    |  711 ++++++++++
+ MeowSpectrum/Source/PluginEditor.h      |  123 ++
+ MeowSpectrum/Source/PluginProcessor.cpp |  138 ++
+ MeowSpectrum/Source/PluginProcessor.h   |   63 +
+ 37 files changed, 18670 insertions(+)

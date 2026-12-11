@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1:28 : 15
++     if (-not (Test-Path $jucerFile)) {
++               ~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...Eq\MeowEq.jucer:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 

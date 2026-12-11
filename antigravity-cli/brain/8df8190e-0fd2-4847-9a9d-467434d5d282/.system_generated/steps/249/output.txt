@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+e090004 Sync mÃ©moire Antigravity (2026-12-11 15:44)
+6892b99 Sync mÃ©moire Antigravity (2026-12-10 18:52)
+464bb54 Sync mÃ©moire Antigravity (2026-12-10 17:51)
+Unstaged changes after reset:
+M	antigravity-cli/brain/d61ec207-7efd-4cb5-b392-bd13fd151491/.system_generated/logs/chunks/transcript/00000001.jsonl
+M	antigravity-cli/brain/d61ec207-7efd-4cb5-b392-bd13fd151491/.system_generated/logs/chunks/transcript_full/00000004.jsonl
+M	antigravity-cli/brain/d61ec207-7efd-4cb5-b392-bd13fd151491/.system_generated/logs/transcript.jsonl
+M	antigravity-cli/brain/d61ec207-7efd-4cb5-b392-bd13fd151491/.system_generated/logs/transcript_full.jsonl
+M	config/GEMINI.md
+M	config/skills/juce-meow-build/SKILL.md
+M	config/skills/juce-meow-build/scripts/build-meow.ps1
+Reset bad sandbox commit OK
+6892b99 Sync mÃ©moire Antigravity (2026-12-10 18:52)
+464bb54 Sync mÃ©moire Antigravity (2026-12-10 17:51)

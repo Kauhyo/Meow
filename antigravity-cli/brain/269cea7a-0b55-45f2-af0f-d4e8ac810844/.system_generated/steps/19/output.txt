@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:3 : 7
++   if (Test-Path $p) {
++       ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents:String) [Test-Path], UnauthorizedAccessExcep 
+   tion
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+=== MISSING: C:\Users\brazi\Documents ===
+Test-Path : Accès refusé
+Au caractère Ligne:3 : 7
++   if (Test-Path $p) {
++       ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Downloads:String) [Test-Path], UnauthorizedAccessExcep 
+   tion
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+=== MISSING: C:\Users\brazi\Downloads ===
+Test-Path : Accès refusé
+Au caractère Ligne:3 : 7
++   if (Test-Path $p) {
++       ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop:String) [Test-Path], UnauthorizedAccessExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+=== MISSING: C:\Users\brazi\Desktop ===
+=== EXISTS: C:\Program Files\Avid ===
+
+Name                        
+----                        
+Application Manager         
+Avid Link                   
+AVX2_Plug-ins               
+Cloud Client Services       
+Licenses                    
+Pro Tools                   
+Utilities                   
+=== EXISTS: C:\Program Files\Common Files\Avid\Audio\Plug-Ins ===
+AutoPan.aaxplugin           
+BF-76.aaxplugin             
+ChannelStrip.aaxplugin      
+ClickII.aaxplugin           
+Dither.aaxplugin            
+DownMixer.aaxplugin         
+DVerb.aaxplugin             
+DynamicsIII.aaxplugin       
+Eleven Lite.aaxplugin       
+EQIII.aaxplugin             
+InTune.aaxplugin            
+Invert-Duplicate.aaxplugin  
+LoFi.aaxplugin              
+MasterMeter.aaxplugin       
+Maxim.aaxplugin             
+Melodyne.aaxplugin          
+ModDelay_III.aaxplugin      
+Normalize-Gain.aaxplugin    
+NoteStack.AAXPlugIn         
+Pitch Shift Legacy.aaxplugin
+PitchControl.AAXPlugIn      
+PitchII.aaxplugin           
+RectiFi.aaxplugin           
+Reverse-DC Removal.aaxplugin
+SansAmp PSA-1.aaxplugin     
+SciFi.aaxplugin             
+SignalGenerator.aaxplugin   
+Splice.aaxplugin            
+Time Shift.aaxplugin        
+TimeAdjuster.aaxplugin      
+=== MISSING: C:\Program Files\PACE Anti-Piracy ===
+
+

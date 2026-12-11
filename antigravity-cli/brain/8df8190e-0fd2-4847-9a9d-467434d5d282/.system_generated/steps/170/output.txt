@@ -1,0 +1,5 @@
+Command exited with code 0.
+
+Command output:
+git version 2.55.0.windows.5
+GH_NOT_INSTALLED

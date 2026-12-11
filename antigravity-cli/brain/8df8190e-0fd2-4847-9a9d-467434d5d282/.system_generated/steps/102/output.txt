@@ -1,0 +1,1 @@
+Made 1 replacement in C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Source\PluginProcessor.h starting at line 96 (+7/-1 lines).

@@ -1,0 +1,77 @@
+Command exited with code 0.
+
+Command output:
+
+> Documents\vstmoijuce\MeowShared\MeowUi.h:2053:namespace MeowDsp
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2054:{
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2055:    // Approximation rationnelle de Padé de tanh(x) : ~5x plus rapide 
+que std::tanh,
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2056:    // C1-continue, exacte à < 0.0004 sur [-3, +3] et saturée 
+proprement à +/-1.0
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2057:    inline float fastTanh (float x) noexcept
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2058:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2059:        if (x < -3.0f) return -1.0f;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2060:        if (x >  3.0f) return  1.0f;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2061:        const float x2 = x * x;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2062:        return x * (27.0f + x2) / (27.0f + 9.0f * x2);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2063:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2064:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2065:    // Conversion dB -> linéaire ultra-rapide (exacte à < 0.01 dB sur 
+[-100, +36] dB)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2066:    inline float fastDbToGain (float db) noexcept
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2067:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2068:        if (db <= -100.0f) return 0.0f;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2069:        return std::exp (db * 0.11512925464970228f); // ln(10)/20
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2070:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2071:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2072:    // Conversion linéaire -> dB ultra-rapide
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2073:    inline float fastGainToDb (float lin, float floorDb = -100.0f) 
+noexcept
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2074:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2075:        if (lin <= 1.0e-5f) return floorDb;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2076:        return 8.685889638065037f * std::log (lin); // 20/ln(10)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2077:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2078:}
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2079:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2080://=====================================================================
+=========
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2081:// 6) BADGE MATÉRIEL OVERSAMPLING FAÇON FABFILTER (OS: OFF / 2x / 4x / 
+8x)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2082://    Synchronisé directement sur un paramètre Choice APVTS !
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2083://=====================================================================
+=========
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2084:class MeowOversamplingBadge  : public juce::Component
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2085:{
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2086:public:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2087:    MeowOversamplingBadge (juce::AudioProcessorValueTreeState& state,
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2088:                           const juce::String& paramId,
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2089:                           juce::StringArray modeLabels)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2090:        : apvts (state), parameterId (paramId), labels (std::move 
+(modeLabels))
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2091:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2092:        setMouseCursor (juce::MouseCursor::PointingHandCursor);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2093:        setWantsKeyboardFocus (false);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2094:        setMouseClickGrabsKeyboardFocus (false);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2095:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2096:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2097:    int getCurrentIndex() const noexcept
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2098:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2099:        if (auto* raw = apvts.getRawParameterValue (parameterId))
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2100:            return juce::jlimit (0, juce::jmax (0, labels.size() - 1), 
+(int) std::lround (raw->load()));
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2101:        return 0;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2102:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2103:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2104:    void paint (juce::Graphics& g) override
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2105:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2106:        auto r = getLocalBounds().toFloat().reduced (0.5f);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2107:        const int idx   = getCurrentIndex();
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2108:        const bool isOn = (idx > 0);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2109:        const juce::Colour pri       = MeowTheme::primary();
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2110:        const juce::Colour priBright = MeowTheme::primaryBright();
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2111:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2112:        g.setColour (isOn ? pri.withAlpha (hovered ? 0.24f : 0.14f)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2113:                          : (hovered ? juce::Colour (0xff1d1f26) : 
+juce::Colour (0xff111217)));
+
+

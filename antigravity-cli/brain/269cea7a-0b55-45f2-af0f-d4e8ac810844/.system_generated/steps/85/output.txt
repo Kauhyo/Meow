@@ -1,0 +1,18 @@
+Task: 269cea7a-0b55-45f2-af0f-d4e8ac810844/task-81
+Status: RUNNING
+Log: file:///C:/Users/brazi/.gemini/antigravity-cli/brain/269cea7a-0b55-45f2-af0f-d4e8ac810844/.system_generated/tasks/task-81.log
+Log output:
+<truncated 126 lines>
+de.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\Shared Code\MeowComp.lib
+=== BUILD AAX : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin\Contents\x64
+  include_juce_audio_plugin_client_AAX.cpp
+  include_juce_audio_plugin_client_AAX_utils.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.exp
+  Génération de code en cours
+
+Last progress: 1m18s ago

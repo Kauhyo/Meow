@@ -1,0 +1,47 @@
+The search for "Avid AAX SDK download Pro Tools Developer PACE signing requirements JUCE" returned the following summary:
+Developing, testing, and distributing an AAX audio plug-in using JUCE requires navigating Avid’s developer ecosystem, utilizing a special development build of Pro Tools, and completing a multi-step digital signing process via PACE Anti-Piracy[1][2]. 
+
+---
+
+### Step 1: Getting Access to the Avid AAX SDK & Developer Account
+Unlike VST3 or AU, you cannot natively build or distribute commercial AAX plug-ins without first registering as an official Avid developer[2].
+1. **Sign up:** Go to the Avid Developer portal and apply to become a registered AAX Developer[1][3]. 
+2. **Accept the SDK License:** Agree to the click-through license agreement to access the developer downloads page[3]. 
+3. **JUCE Integration Note:** Modern versions of JUCE (such as JUCE 8 and JUCE 9) actually bundle the core AAX SDK headers within their directory structure (`juce_audio_plugin_client/AAX/SDK`), meaning you can often compile an AAX binary right away via the Projucer or CMake without manually pathing to a separate download for local compilation[4][5]. However, you still need an official Avid account for licensing, testing tools, and commercial distribution.
+
+---
+
+### Step 2: Testing with "Pro Tools Developer" (Unsigned Builds)
+Commercial/retail versions of Pro Tools **will completely reject and refuse to load unsigned AAX plug-ins**[1][5]. To test your plug-in during development, you must use a specialized build called **Pro Tools Developer**[1][5]:
+1. **Request the License:** Reach out via the Avid Developer portal / send an email request (typically to `devauth@avid.com`) to obtain a **Pro Tools Developer Bundle activation code**[1][5].
+2. **Activate via iLok:** Deposit the license into your iLok account and sync it to your physical iLok USB or iLok Cloud session.
+3. **Download:** Grab the latest *Pro Tools Developer* build from your Avid Developer downloads section[1]. 
+4. **Build and Test:** Compile your AAX binary using JUCE. Drop the `.aaxplugin` bundle into the standard ProTools plug-ins folder (`/Library/Application Support/Avid/Audio/Plug-Ins` on macOS or `C:\Program Files\Common Files\Avid\Audio\Plug-Ins` on Windows). It will load and run successfully **only** inside Pro Tools Developer[1][4].
+
+---
+
+### Step 3: PACE Signing Requirements (For Public Distribution)
+To distribute your plug-in publicly so that it loads in *commercial, retail versions* of Pro Tools, your binary **must be digitally signed** using PACE Anti-Piracy tools (historically called Eden tools, or updated under PACE Code Signing frameworks)[1][2][6]. Avid and PACE manage this jointly—you cannot go directly to PACE without Avid's clearance[7].
+
+1. **Prepare Proof of Work:** Once your plug-in is fully debugged, prepare a brief overview of the plug-in and a **screen recording** showing your plug-in running successfully inside *Pro Tools Developer* (with audio/GUI interaction if possible)[1].
+2. **Submit to Avid:** Send an email to **`audiosdk@avid.com`** (or follow the current instructions on the Avid Developer site) with the subject line *"PACE AAX Code Signing Tools Request"*[1][7]. Include[7]:
+   * Company name and website URL[7]
+   * Admin full name and admin email address[7]
+   * Telephone number (with international dialing code)[7]
+   * Brief description of the plug-in[7]
+   * Your Avid Developer account email[7]
+   * Link/attachment of the screen recording showing it working in Pro Tools Developer[1]
+3. **Onboarding with PACE:** Once Avid verifies your status as a legitimate developer, they will forward your details to PACE on your behalf[7]. PACE will then contact you directly with instructions, credentials, and access to the code-signing software (such as `wraptool`)[1][5].
+4. **Physical iLok Requirement:** Note that executing the final digital signing process locally requires a physical iLok USB key (iLok 2 or higher) containing the appropriate PACE tools/central access licenses[3][2].
+5. **CI/CD & Packaging Integration:** Once you have your PACE account credentials and configurations (`--account`, `--password`, `--wcguid`, etc.), you integrate the signing command (e.g., via `wraptool sign`) as a post-build script step in your build pipeline (Xcode/Visual Studio/CMake) right before zipping or building your final installer package[5].
+
+Sources:
+[1] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaW99dJjiZJDGJQQ38C-oeVQxXEdRZncwLsZUMebjxxPtPiG528cu_pOioRE5S4BUubZC6mU9BLewfb_EanyiNDKjtDvR0ipCpvkXNALTjguWfd0bk3P7wbmEm1mNO0my-GxYTDrAvOgEbtsYqG5IdT0kS726Sxrj3)
+[2] [note.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGobW-GU2BUXiV1smWiDLYJj1coMfRbykgFtffqU_CY4Q3efopeCsP3xWJvhGUaiUbfT1Cb14Bk3BnYsi9e0A4dmiHwnG4-p7Au_dSxtoxJr7Pa4y14VmWY2CWZna3iuU4TnM05)
+[3] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE1RmfyrilQYTHB-6sBxtlj0sPIM6XxOL2IZM6yCn93RH1jlSKXEoLwV4Byyzi13YLhe3B0nQqQFPp6RLJHUTFG6RIE1fWzGlzPs33iFoBFPUHiruUC)
+[4] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGRavQTeNdP2O2Z-DS5gceONNc6AiO2Leviyshs6V4yzlQmgvmoaZ5QuS-e5lsZyA6HbIyn2aLZ-tm3vMPHKhRqP7cebuefkWNB8id_-6nOQuJWvYpHpibXMov6NaSlFxSs39ID1kB9P77iTA312F3CL6bsKMmaIP8YOg==)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB42tgvZuYmWDrDTxQIOWs01-JfXS6iW9Jjgtours4KBFuy67tZA7Y6LcdueWVvqUno6gRlTeUyngzI6ExQRxiApeywDMhgUDP-WAvJzC7ek4v3ipZ8oUpMo1WFhqdjmRd9UhBtb0uT_PhgR07WGxBVOUE0rgF)
+[6] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp5wwqc1R22AhXDgdt7WZlGcZeQBSPckVFKkNTag2adh79S9M-4WMt8EYNEck1zJeu4Lnxe49zXwd2R4-c1iOZ8om30QXFNxllVdIuN5fKXqYEIMu29sQrm0IAGgYgpS2suedkdjKZzZJ6KrZDt8WMdhLe6EXYojTfKohHs6p80z9gDiCmuXYF7tTHjw==)
+[7] [paceap.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDvxPZiTGdioBLCL8Kn61Q93_doWl9h118yhib-yxyjn-_3l9eX_gilJzgcmXT2YFn-4tNsVUqErmdLHTW6Qr-v8T1iemrnv26eoL2dW_30ovn5UNpHvMP1O2QmQuuCbu0mWQr43YnIhfrbazbABbvNO_swqmeRUe9HMX8efDma8clXBiV)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

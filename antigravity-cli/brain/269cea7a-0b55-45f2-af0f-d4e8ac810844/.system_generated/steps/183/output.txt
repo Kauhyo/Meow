@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+Name               Length LastWriteTime      
+----               ------ -------------      
+MeowSpectrum.vst3 9253376 11/12/2026 11:02:41
+MeowLimiter.vst3  9424896 11/12/2026 11:04:55
+MeowEq.vst3       9531904 11/12/2026 11:07:21
+
+

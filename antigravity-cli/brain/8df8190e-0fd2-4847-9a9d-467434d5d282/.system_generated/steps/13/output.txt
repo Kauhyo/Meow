@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+
+Name                          LastWriteTime       Length
+----                          -------------       ------
+installer_suite_meow_aax.bat  11/12/2026 09:18:36   2607
+installer_suite_meow_vst3.bat 10/12/2026 16:18:51   5504
+
+
+
+Name                LastWriteTime       Length
+----                -------------       ------
+MeowPresetManager.h 09/12/2026 20:58:41  27466
+MeowTutorial.h      10/12/2026 10:54:32  17290
+MeowUi.h            10/12/2026 11:31:11 102632
+
+

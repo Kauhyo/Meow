@@ -1,0 +1,283 @@
+Command exited with code 0.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 260
++ ... = "C:\Users\brazi\Desktop\SUITE_MEOW_MAC"; if (Test-Path $dst) { Remo ...
++                                                    ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_MAC:String) [Test-Path], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:1 : 314
++ ... rce $dst }; New-Item -ItemType Directory -Path (Join-Path $dst "MeowS ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_MAC:String) [New-Item], Unauthorize 
+   dAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'SUITE_MEOW_MAC' est refusé.
+Au caractère Ligne:1 : 314
++ ... rce $dst }; New-Item -ItemType Directory -Path (Join-Path $dst "MeowS ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_MAC:String) [New-Item], Unauthorize 
+   dAccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowShared' est refusé.
+Au caractère Ligne:1 : 314
++ ... rce $dst }; New-Item -ItemType Directory -Path (Join-Path $dst "MeowS ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\..._MAC\MeowShared:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowShared», car il n'existe 
+pas.
+Au caractère Ligne:1 : 398
++ ... | Out-Null; Copy-Item -Path "C:\Users\brazi\Documents\vstmoijuce\Meow ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...juce\MeowShared:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowEq' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MEOW_MAC\MeowEq:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...C\MeowEq\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...e\MeowEq\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...e\MeowEq\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowComp' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...OW_MAC\MeowComp:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MeowComp\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...MeowComp\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...MeowComp\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowSpectrum' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...AC\MeowSpectrum:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...Spectrum\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...Spectrum\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...Spectrum\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowLimiter' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MAC\MeowLimiter:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...wLimiter\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wLimiter\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wLimiter\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowClipper' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MAC\MeowClipper:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...wClipper\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wClipper\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wClipper\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowDeEsser' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MAC\MeowDeEsser:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...wDeEsser\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wDeEsser\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wDeEsser\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowGate' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...OW_MAC\MeowGate:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:1 : 741
++ ...  "$p\Source"; New-Item -ItemType Directory -Path $pDst -Force | Out-N ...
++                   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MeowGate\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowGate\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...MeowGate\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowGate\Source», car il 
+n'existe pas.
+Au caractère Ligne:1 : 801
++ ... | Out-Null; Copy-Item -Path "$pSrc\*.h","$pSrc\*.cpp" -Destination $p ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...MeowGate\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+SOURCES COPIED OK

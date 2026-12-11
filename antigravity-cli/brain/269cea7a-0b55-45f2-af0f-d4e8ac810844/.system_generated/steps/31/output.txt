@@ -1,0 +1,80 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                      
+--------                                                                                                      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX                                     
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU                                      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail                                  
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\LV2                                     
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\Standalone                              
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\Unity                                   
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\VST3                                    
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client.h              
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AAX.cpp        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AAX.mm         
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AAX_utils.cpp  
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_ARA.cpp        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AUv3.mm        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AU_1.mm        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_AU_2.mm        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_LV2.cpp        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_LV2.mm         
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_Standalone.cpp 
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_Unity.cpp      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST2.cpp       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST2.mm        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST3.cpp       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\juce_audio_plugin_client_VST3.mm        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\SDK                                 
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\juce_AAX_Modifier_Injector.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\SDK\Interfaces                      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\SDK\Libs                            
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\SDK\Utilities                       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AAX\SDK\LICENSE.txt                     
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK                         
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUBase.cpp              
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUBase.h                
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUBuffer.cpp            
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUBuffer.h              
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUBufferAllocator.cpp   
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AudioUnitSDK.h          
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUEffectBase.cpp        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUEffectBase.h          
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUInputElement.cpp      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUInputElement.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUMIDIBase.cpp          
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUMIDIBase.h            
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUMIDIEffectBase.cpp    
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUMIDIEffectBase.h      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUMIDIUtility.h         
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUOutputElement.cpp     
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUOutputElement.h       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUPlugInDispatch.cpp    
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUPlugInDispatch.h      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUScopeElement.cpp      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUScopeElement.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUSilentTimeout.h       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\AUUtility.h             
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\ComponentBase.cpp       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\ComponentBase.h         
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\JUCE_UPSTREAM.txt       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\LICENSE.txt             
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\MusicDeviceBase.cpp     
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\AU\AudioUnitSDK\MusicDeviceBase.h       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_CheckSettingMacros.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_CreatePluginFilter.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_IncludeModuleHeaders.h      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_IncludeSystemHeaders.h      
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_LinuxMessageThread.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_PluginScaleFactorUtilities.h
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_PluginUtilities.h           
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\detail\juce_VSTWindowUtilities.h        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\LV2\juce_LV2ManifestHelper.cpp          
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\Standalone\juce_StandaloneFilterWindow.h
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\Unity\juce_UnityPluginInterface.h       
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\VST3\juce_VST3ManifestHelper.cpp        
+C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_audio_plugin_client\VST3\juce_VST3ModuleInfo.h              
+
+

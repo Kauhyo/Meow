@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+=== EXISTS: C:\Users\brazi\Documents ===
+
+Name               LastWriteTime      
+----               -------------      
+JUCE 2             07/12/2026 13:41:29
+juce-9.0.6-windows 07/12/2026 13:37:52
+Pro Tools          25/11/2026 10:13:13
+vstmoijuce         10/12/2026 15:36:33
+=== EXISTS: C:\Users\brazi\Downloads ===
+=== EXISTS: C:\Users\brazi\Desktop ===
+MEOW_Suite_VST3    10/12/2026 18:48:57
+=== EXISTS: C:\ ===
+Avid               25/11/2026 08:30:50
+
+

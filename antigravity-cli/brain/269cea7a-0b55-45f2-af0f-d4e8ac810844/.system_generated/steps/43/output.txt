@@ -1,0 +1,22 @@
+Command exited with code 0.
+
+Command output:
+
+LineNumber Line                                                                                                        
+---------- ----                                                                                                        
+       383     pluginAAXCategoryValue.referTo           (projectRoot, Ids::pluginAAXCategory,          getUndoManage...
+       564         auto aaxCategory = projectRoot.getProperty (Ids::pluginAAXCategory, {}).toString();                 
+       568             pluginAAXCategoryValue = aaxCategory;                                                           
+       572             constexpr auto prefix = "AAX_ePlugInCategory_";                                                 
+       581                 pluginAAXCategoryValue = Array<var> (iter->second);                                         
+      1196             pluginAAXCategoryValue.setDefault  (getDefaultAAXCategories());                                 
+      1626     props.add (new MultiChoicePropertyComponent (pluginAAXCategoryValue, "Plugin AAX Category", getAllAAX...
+      2373     auto v = pluginAAXCategoryValue.get();                                                                  
+---AAX WRAPPER---
+       422             case AudioProcessorParameter::compressorLimiterGainReductionMeter:  return AAX_eMeterType_CLG...
+      1684                 if (bypass && pluginInstance->getBypassParameter() == nullptr)                              
+      1717             if (auto* bypassParam = audioProcessor.getBypassParameter())                                    
+      1747             auto* bypassParameter = pluginInstance->getBypassParameter();                                   
+      2583         descriptor.AddCategory (JucePlugin_AAXCategory);                                                    
+
+

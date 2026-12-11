@@ -1,0 +1,35 @@
+Command exited with code 0.
+
+Command output:
+
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:40:static std::map<String, int> 
+getAAXCategoryValues()
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:41:{
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:42:    return
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:43:    {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:44:        { "None",           0x00000000 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:45:        { "EQ",             0x00000001 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:46:        { "Dynamics",       0x00000002 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:47:        { "PitchShift",     0x00000004 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:48:        { "Reverb",         0x00000008 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:49:        { "Delay",          0x00000010 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:50:        { "Modulation",     0x00000020 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:51:        { "Harmonic",       0x00000040 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:52:        { "NoiseReduction", 0x00000080 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:53:        { "Dither",         0x00000100 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:54:        { "SoundField",     0x00000200 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:55:        { "HWGenerators",   0x00000400 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:56:        { "SWGenerators",   0x00000800 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:57:        { "WrappedPlugin",  0x00001000 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:58:        { "Effect",         0x00002000 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:59:        { "MIDIEffect",     0x00010000 },
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:60:    };
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:61:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:62:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:63://=========================================
+=====================================
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:64:Project::ProjectFileModificationPoller::Pro
+jectFileModificationPoller (Project& p)
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:65:    : project (p)
+
+

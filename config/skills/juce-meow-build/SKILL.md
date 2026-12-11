@@ -58,6 +58,9 @@ powershell -ExecutionPolicy Bypass -File "C:\Users\brazi\.gemini\config\skills\j
 
 # Compiler aussi le Standalone .exe (ex. pour capture visuelle QA)
 powershell -ExecutionPolicy Bypass -File "C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1" -Plugins MeowEq -IncludeStandalone
+
+# Compiler uniquement les AAX (Pro Tools 64-bit, SDK AAX inclus dans JUCE 9)
+powershell -ExecutionPolicy Bypass -File "C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts\build-meow.ps1" -Plugins MeowEq,MeowComp -IncludeAAX -SkipVST3
 ```
 
 ### Pourquoi ces règles strictes ?

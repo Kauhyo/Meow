@@ -1,0 +1,149 @@
+Duration: 6m4s
+Command exited with code 0.
+
+Command output:
+=== PROJUCER RESAVE : MeowEq ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowEq\MeowEq.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowEq_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Shared Code\MeowEq.lib
+=== BUILD AAX : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin\Contents\x64
+  include_juce_audio_plugin_client_AAX.cpp
+  include_juce_audio_plugin_client_AAX_utils.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_AAX.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxdll
+          1 fichier(s) copié(s).
+  Create Package Directories
+  Set Folder Icon
+  Fichier introuvable - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin\Contents\x64\..\..\desktop.ini
+                       C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin
+[OK] MeowEq.aaxplugin (9.04 MB, 12/11/2026 09:14:47)
+=== PROJUCER RESAVE : MeowComp ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowComp\MeowComp.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp
+  PluginEditor.cpp
+  include_juce_audio_basics.cpp
+  include_juce_audio_devices.cpp
+  include_juce_audio_formats.cpp
+  include_juce_audio_plugin_client_ARA.cpp
+  include_juce_audio_processors_headless_ara.cpp
+  include_juce_audio_processors_headless_lv2_libs.cpp
+  include_juce_audio_utils.cpp
+  include_juce_core_CompilationTime.cpp
+  include_juce_data_structures.cpp
+  include_juce_dsp.cpp
+  include_juce_events.cpp
+  include_juce_gui_basics_2.cpp
+  include_juce_gui_basics_3.cpp
+  include_juce_gui_basics_4.cpp
+  include_juce_gui_basics_5.cpp
+  include_juce_gui_extra.cpp
+  include_juce_audio_formats_flac_1.c
+  include_juce_audio_formats_flac_2.c
+  include_juce_audio_formats_ogg.c
+  include_juce_audio_formats_opus.c
+  include_juce_audio_formats_opusfile.c
+  include_juce_audio_formats_vorbis.c
+  include_juce_core_zlib.c
+  include_juce_graphics_libjpg_1.c
+  include_juce_graphics_libjpg_2.c
+  include_juce_graphics_libjpg_3.c
+  include_juce_graphics_libpng.c
+  include_juce_graphics_libwebp_dec.c
+  include_juce_graphics_libwebp_dsp_dec.c
+  include_juce_graphics_libwebp_dsp_dec_avx2.c
+  include_juce_graphics_libwebp_dsp_dec_sse41.c
+  include_juce_graphics_libwebp_dsp_enc.c
+  include_juce_graphics_libwebp_dsp_enc_avx2.c
+  include_juce_graphics_libwebp_dsp_enc_sse41.c
+  include_juce_graphics_libwebp_enc.c
+  include_juce_graphics_libwebp_sharpyuv.c
+  include_juce_graphics_libwebp_utils.c
+  include_juce_graphics_lunasvg.c
+  include_juce_graphics_Sheenbidi.c
+  include_juce_audio_processors.cpp
+  include_juce_audio_processors_headless.cpp
+  include_juce_core.cpp
+  include_juce_graphics.cpp
+  include_juce_graphics_Harfbuzz.cpp
+  include_juce_gui_basics.cpp
+  MeowComp_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\Shared Code\MeowComp.lib
+=== BUILD AAX : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin\Contents
+  Impossible de trouver C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin\Contents\x64
+  include_juce_audio_plugin_client_AAX.cpp
+  include_juce_audio_plugin_client_AAX_utils.cpp
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowComp_AAX.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxdll
+          1 fichier(s) copié(s).
+  Create Package Directories
+  Set Folder Icon
+  Fichier introuvable - C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin\Contents\x64\..\..\desktop.ini
+                       C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin
+[OK] MeowComp.aaxplugin (8.96 MB, 12/11/2026 09:17:44)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

@@ -1,0 +1,48 @@
+Command exited with code 0.
+
+Command output:
+
+LineNumber Line                                                                                                        
+---------- ----                                                                                                        
+        45 #include <juce_audio_processors_headless/format_types/juce_LegacyAudioParameter.h>                          
+        75 #include <AAX_CEffectParameters.h>                                                                          
+       105 #ifndef JucePlugin_AAX_Chunk_Identifier                                                                     
+       106  #define JucePlugin_AAX_Chunk_Identifier     'juce'                                                         
+       109 constexpr int32_t juceChunkType = JucePlugin_AAX_Chunk_Identifier;                                          
+       416     static AAX_EMeterType getMeterTypeForCategory (AudioProcessorParameter::Category category)              
+       420             case AudioProcessorParameter::inputMeter:                           return AAX_eMeterType_Input;
+       421             case AudioProcessorParameter::outputMeter:                          return AAX_eMeterType_Out...
+       422             case AudioProcessorParameter::compressorLimiterGainReductionMeter:  return AAX_eMeterType_CLG...
+       423             case AudioProcessorParameter::expanderGateGainReductionMeter:       return AAX_eMeterType_EGG...
+       424             case AudioProcessorParameter::analysisMeter:                        return AAX_eMeterType_Ana...
+       425             case AudioProcessorParameter::genericParameter:                                                 
+       426             case AudioProcessorParameter::inputGain:                                                        
+       427             case AudioProcessorParameter::outputGain:                                                       
+       428             case AudioProcessorParameter::otherMeter:                                                       
+       429             default:                                                            return AAX_eMeterType_Other;
+       477         PluginInstanceInfo (JuceAAX_Processor& p)  : parameters (p) {}                                      
+       479         JuceAAX_Processor& parameters;                                                                      
+       495         float* const* meterTapBuffers;                                                                      
+       512             meterTapBuffers   = AAX_FIELD_INDEX (JUCEAlgorithmContext, meterTapBuffers),                    
+       582         AAX_Result ParameterUpdated (AAX_CParamID) override                                                 
+       595                     AudioProcessorEditor::ParameterControlHighlightInfo info;                               
+       596                     info.parameterIndex  = index;                                                           
+       685                     auto parameterIndex = pluginEditor->getControlParameterIndex (*e.eventComponent);       
+       687                     if (auto aaxParamID = owner.getAAXParamIDFromJuceIndex (parameterIndex))                
+       707             void mouseDown (const MouseEvent& e) override  { callMouseMethod (e, &AAX_IViewContainer::Han...
+       708             void mouseUp   (const MouseEvent& e) override  { callMouseMethod (e, &AAX_IViewContainer::Han...
+       709             void mouseDrag (const MouseEvent& e) override  { callMouseMethod (e, &AAX_IViewContainer::Han...
+       797     class JuceAAX_Processor final : public AAX_CEffectParameters,                                           
+       806             inParameterChangedCallback = false;                                                             
+       813             AAX_CEffectParameters::GetNumberOfChunks (&juceChunkIndex);                                     
+       822         static AAX_CEffectParameters* AAX_CALLBACK Create()                                                 
+       842             juceParameters.clear();                                                                         
+       852             return AAX_CEffectParameters::Uninitialize();                                                   
+       865             addAudioProcessorParameters();                                                                  
+       880                 return AAX_CEffectParameters::GetChunkIDFromIndex (index, chunkID);                         
+       889                 return AAX_CEffectParameters::GetChunkSize (chunkID, oSize);                                
+       904                 return AAX_CEffectParameters::GetChunk (chunkID, oChunk);                                   
+       921                 return AAX_CEffectParameters::SetChunk (chunkID, chunk);                                    
+       925             // Notify Pro Tools that the parameters were updated.                                           
+
+

@@ -1,0 +1,17 @@
+Command exited with code 0.
+
+Command output:
+
+Name                    PSIsContainer Length
+----                    ------------- ------
+MeowClipper.vst3                 True       
+MeowComp.vst3                    True       
+MeowDeEsser.vst3                 True       
+MeowEq.vst3                      True       
+MeowGate.vst3                    True       
+MeowLimiter.vst3                 True       
+MeowSpectrum.vst3                True       
+INSTALLER_MEOW_VST3.bat         False 4099  
+LISEZ-MOI.txt                   False 1435  
+
+

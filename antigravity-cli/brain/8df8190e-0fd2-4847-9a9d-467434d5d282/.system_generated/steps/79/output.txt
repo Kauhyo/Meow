@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+MeowEq         | SrcMax: 11/12/2026 11:00:04 | VST3: 11/12/2026 11:07:21 | AAX: 11/12/2026 09:14:47
+MeowComp       | SrcMax: 10/12/2026 11:33:07 | VST3: 10/12/2026 11:39:37 | AAX: 11/12/2026 09:17:44
+MeowSpectrum   | SrcMax: 11/12/2026 10:49:06 | VST3: 11/12/2026 11:02:41 | AAX: ABSENT
+MeowLimiter    | SrcMax: 11/12/2026 10:51:55 | VST3: 11/12/2026 11:04:55 | AAX: ABSENT
+MeowClipper    | SrcMax: 10/12/2026 17:16:19 | VST3: 10/12/2026 17:21:20 | AAX: ABSENT
+MeowDeEsser    | SrcMax: 10/12/2026 17:38:46 | VST3: 10/12/2026 17:43:06 | AAX: ABSENT
+MeowGate       | SrcMax: 10/12/2026 17:13:52 | VST3: 10/12/2026 17:18:52 | AAX: ABSENT

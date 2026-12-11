@@ -1,0 +1,201 @@
+Command exited with code 0.
+
+Command output:
+
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:189:    bundleIdentifierValue.    setDefault 
+(getDefaultBundleIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:190:    pluginAUExportPrefixValue.setDefault 
+(build_tools::makeValidIdentifier (projectName, false, true, false) + "AU");
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:191:    pluginAAXIdentifierValue. setDefault 
+(getDefaultAAXIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:192:    pluginLV2URIValue.        setDefault 
+(getDefaultLV2URI());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:193:    pluginARAFactoryIDValue.  setDefault 
+(getDefaultARAFactoryIDString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:194:    pluginARAArchiveIDValue.  setDefault 
+(getDefaultARADocumentArchiveID());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:195:    
+pluginARACompatibleArchiveIDsValue.setDefault (getDefaultARACompatibleArchiveIDs());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:196:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:197:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:198:void Project::updateVersionDependencies()
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:199:{
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:200:    pluginARAArchiveIDValue.setDefault 
+(getDefaultARADocumentArchiveID());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:201:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:202:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:203:String Project::getDocumentTitle()
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:210:    bundleIdentifierValue.setDefault    
+(getDefaultBundleIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:211:    companyWebsiteValue.setDefault      
+(getDefaultCompanyWebsiteString());
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:212:    pluginAAXIdentifierValue.setDefault 
+(getDefaultAAXIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:213:    pluginARAFactoryIDValue.setDefault  
+(getDefaultARAFactoryIDString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:214:    pluginARAArchiveIDValue.setDefault  
+(getDefaultARADocumentArchiveID());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:215:    pluginManufacturerValue.setDefault  
+(getDefaultPluginManufacturerString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:216:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:217:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:218:void Project::updateWebsiteDependencies()
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:219:{
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:220:    pluginLV2URIValue.setDefault 
+(getDefaultLV2URI());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:221:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:222:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:223:void Project::updateProjectSettings()
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:224:{
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:370:    pluginCodeValue.referTo               
+   (projectRoot, Ids::pluginCode,                 getUndoManager(), makeValid4CC (getProjectUIDString() + 
+getProjectUIDString()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:371:    pluginChannelConfigsValue.referTo     
+   (projectRoot, Ids::pluginChannelConfigs,       getUndoManager());
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:372:    pluginAAXIdentifierValue.referTo      
+   (projectRoot, Ids::aaxIdentifier,              getUndoManager(), getDefaultAAXIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:373:    pluginARAFactoryIDValue.referTo       
+   (projectRoot, Ids::araFactoryID,               getUndoManager(), getDefaultARAFactoryIDString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:374:    pluginARAArchiveIDValue.referTo       
+   (projectRoot, Ids::araDocumentArchiveID,       getUndoManager(), getDefaultARADocumentArchiveID());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:375:    pluginAUExportPrefixValue.referTo     
+   (projectRoot, Ids::pluginAUExportPrefix,       getUndoManager(),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:376:                                          
+    build_tools::makeValidIdentifier (getProjectNameString(), false, true, false) + "AU");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:377:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:378:    pluginAUMainTypeValue.referTo         
+   (projectRoot, Ids::pluginAUMainType,           getUndoManager(), getDefaultAUMainTypes(),    ",");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:379:    pluginAUSandboxSafeValue.referTo      
+   (projectRoot, Ids::pluginAUIsSandboxSafe,      getUndoManager(), false);
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:380:    pluginLV2PluginClassValue.referTo     
+   (projectRoot, Ids::pluginLV2PluginClass,       getUndoManager(), getDefaultLV2PluginClass());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:381:    pluginVSTCategoryValue.referTo        
+   (projectRoot, Ids::pluginVSTCategory,          getUndoManager(), getDefaultVSTCategories(),  ",");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:382:    pluginVST3CategoryValue.referTo       
+   (projectRoot, Ids::pluginVST3Category,         getUndoManager(), getDefaultVST3Categories());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:383:    pluginAAXCategoryValue.referTo        
+   (projectRoot, Ids::pluginAAXCategory,          getUndoManager(), getDefaultAAXCategories(),  ",");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:384:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:564:        auto aaxCategory = 
+projectRoot.getProperty (Ids::pluginAAXCategory, {}).toString();
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:565:
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:566:        if 
+(getAllAAXCategoryVars().contains (aaxCategory))
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:567:        {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:568:            pluginAAXCategoryValue = 
+aaxCategory;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:569:        }
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:570:        else
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:571:        {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:572:            constexpr auto prefix = 
+"AAX_ePlugInCategory_";
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:573:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:574:            if 
+(aaxCategory.startsWithIgnoreCase (prefix))
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:575:                aaxCategory = 
+aaxCategory.substring ((int) std::string_view (prefix).size());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:576:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:577:            const auto map = 
+getAAXCategoryValues();
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:578:            const auto iter = map.find 
+(aaxCategory);
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1586:               "or with 2 inputs and 2 
+outputs. If your plug-in requires side-chains, aux output buses etc., then you must leave "
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1587:               "this field empty and 
+override the isBusesLayoutSupported callback in your AudioProcessor.");
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1588:    props.add (new TextPropertyComponent 
+(pluginAAXIdentifierValue, "Plugin AAX Identifier", 256, false),
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1589:               "The value to use for the 
+JucePlugin_AAXIdentifier setting");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1590:    props.add (new TextPropertyComponent 
+(pluginAUExportPrefixValue, "Plugin AU Export Prefix", 128, false),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1591:               "A prefix for the names 
+of exported entry-point functions that the component exposes - typically this will be a version of your plugin's name 
+that can be used as part of a C++ token.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1592:    props.add (new 
+MultiChoicePropertyComponent (pluginAUMainTypeValue, "Plugin AU Main Type", getAllAUMainTypeStrings(), 
+getAllAUMainTypeVars(), 1),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1593:               "AU main type.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1594:    props.add (new 
+ChoicePropertyComponent (pluginAUSandboxSafeValue, "Plugin AU is sandbox safe"),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1595:               "Check this box if your 
+plug-in is sandbox safe. A sand-box safe plug-in is loaded in a restricted path and can only access it's own bundle 
+resources and "
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1596:               "the Music folder. Your 
+plug-in must be able to deal with this. Newer versions of GarageBand require this to be enabled.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1597:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1598:    {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1599:        Array<var> varChoices;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1600:        StringArray stringChoices;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1601:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1624:                "If neither of these are 
+included, the appropriate one will be automatically added based on the \"Plugin is a synth\" option.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1625:
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1626:    props.add (new 
+MultiChoicePropertyComponent (pluginAAXCategoryValue, "Plugin AAX Category", getAllAAXCategoryStrings(), 
+getAllAAXCategoryVars()),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1627:               "AAX category.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1628:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1629:    {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1630:        Array<var> vstCategoryVars;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1631:        for (auto s : 
+getAllVSTCategoryStrings())
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1632:            vstCategoryVars.add (s);
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1633:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1634:        props.add (new 
+MultiChoicePropertyComponent (pluginVSTCategoryValue, "Plugin VST (Legacy) Category", getAllVSTCategoryStrings(), 
+vstCategoryVars, 1),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1635:                   "VST category.");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1636:    }
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1637:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:1638:    props.add (new TextPropertyComponent 
+(pluginLV2PluginClassValue, "Plugin LV2 Class", 128, false),
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2544:}
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2545:
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2546:Array<var> 
+Project::getAllAAXCategoryVars() noexcept
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2547:{
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2548:    static auto result = std::invoke ([]
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2549:    {
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2550:        Array<var> values;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2551:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2552:        for (const auto& item : 
+getAAXCategoryValues())
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2553:            values.add (item.second);
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2554:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2555:        return values;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2556:    });
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2557:
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2558:    return result;
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2945:    flags.set 
+("JucePlugin_AUManufacturerCode",          "JucePlugin_ManufacturerCode");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2946:    flags.set 
+("JucePlugin_CFBundleIdentifier",          getBundleIdentifierString());
+> Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2947:    flags.set 
+("JucePlugin_AAXIdentifier",               getAAXIdentifierString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2948:    flags.set 
+("JucePlugin_AAXManufacturerCode",         "JucePlugin_ManufacturerCode");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2949:    flags.set 
+("JucePlugin_AAXProductId",                "JucePlugin_PluginCode");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2950:    flags.set ("JucePlugin_AAXCategory", 
+                String (getAAXCategory()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2951:    flags.set 
+("JucePlugin_AAXDisableBypass",            boolToString (isPluginAAXBypassDisabled()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2952:    flags.set 
+("JucePlugin_AAXDisableMultiMono",         boolToString (isPluginAAXMultiMonoDisabled()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2953:    flags.set ("JucePlugin_IAAType",     
+                toCharLiteral (getIAATypeCode()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2954:    flags.set ("JucePlugin_IAASubType",  
+                "JucePlugin_PluginCode");
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2955:    flags.set ("JucePlugin_IAAName",     
+                toStringLiteral (getIAAPluginName()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2956:    flags.set 
+("JucePlugin_VSTNumMidiInputs",            getVSTNumMIDIInputsString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2957:    flags.set 
+("JucePlugin_VSTNumMidiOutputs",           getVSTNumMIDIOutputsString());
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2958:    flags.set 
+("JucePlugin_ARAContentTypes",             String (getARAContentTypes()));
+  Documents\JUCE 2\JUCE\extras\Projucer\Source\Project\jucer_Project.cpp:2959:    flags.set 
+("JucePlugin_ARATransformationFlags",      String (getARATransformationFlags()));
+
+

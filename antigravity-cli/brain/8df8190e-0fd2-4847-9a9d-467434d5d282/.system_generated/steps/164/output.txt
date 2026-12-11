@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+
+Name                              PSIsContainer Length
+----                              ------------- ------
+.github                                    True       
+MeowClipper                                True       
+MeowComp                                   True       
+MeowDeEsser                                True       
+MeowEq                                     True       
+MeowGate                                   True       
+MeowLimiter                                True       
+MeowShared                                 True       
+MeowSpectrum                               True       
+CMakeLists.txt                            False 3691  
+COMPILER_ET_INSTALLER_MAC.command         False 3639  
+LISEZ-MOI_MAC.txt                         False 2529  
+
+

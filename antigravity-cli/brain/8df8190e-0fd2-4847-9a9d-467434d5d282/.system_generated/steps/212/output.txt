@@ -1,0 +1,11 @@
+Command exited with code 1.
+
+Command output:
+Set-Location : Accès refusé
+Au caractère Ligne:1 : 241
++ ... e = 'Stop'; Set-Location 'C:\Users\brazi\Desktop\SUITE_MEOW_MAC'; git ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_MAC:String) [Set-Location], Unautho 
+   rizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.SetLocationCommand
+ 

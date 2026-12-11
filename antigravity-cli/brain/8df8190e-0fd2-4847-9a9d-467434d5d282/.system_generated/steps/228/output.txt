@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[main cbb8030] Use macos-latest runner (macos-14 retired)
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+To https://github.com/Kauhyo/mac-vst.git
+   196eac2..cbb8030  main -> main

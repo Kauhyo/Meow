@@ -1,0 +1,18 @@
+Command exited with code 0.
+
+Command output:
+
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2149:    cmake_parse_arguments(JUCE_ARG "" 
+"${one_value_args}" "${multi_value_args}" ${ARGN})
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2150:
+> Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2151:    set(base_folder 
+"${CMAKE_CURRENT_BINARY_DIR}/${target}_artefacts")
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2152:    set(products_folder "${base_folder}/$<CONFIG>")
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2153:    set(juce_library_code 
+"${base_folder}/JuceLibraryCode")
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2154:
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2155:    set_target_properties(${target} PROPERTIES 
+JUCE_GENERATED_SOURCES_DIRECTORY "${juce_library_code}")
+  Documents\JUCE 2\JUCE\extras\Build\CMake\JUCEUtils.cmake:2156:
+
+

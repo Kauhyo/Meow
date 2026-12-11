@@ -1,0 +1,18 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem -Path "C:\Users\brazi\Desktop" -Force | Sel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop:String) [Get-ChildItem], UnauthorizedAccessExc 
+   eption
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Impossible de trouver le chemin d'accès « C:\Users\brazi\Desktop », car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem -Path "C:\Users\brazi\Desktop" -Force | Sel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\Desktop:String) [Get-ChildItem], ItemNotFoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

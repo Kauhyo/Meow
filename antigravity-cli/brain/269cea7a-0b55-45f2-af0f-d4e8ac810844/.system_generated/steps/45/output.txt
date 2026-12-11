@@ -1,0 +1,49 @@
+Command exited with code 0.
+
+Command output:
+
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1364:// 1.5) PASSERELLE CLAVIER FL STUDIO (Barre Espace = Play/Pause sans 
+quitter le plugin !)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1365://=====================================================================
+=========
+> Documents\vstmoijuce\MeowShared\MeowUi.h:1366:class MeowSpacebarBridge  : public juce::KeyListener
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1367:{
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1368:public:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1369:    // Empêche les potards, boutons et ComboBox de voler le focus 
+clavier à l'hôte
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1370:    static void configureNonTextChildren (juce::Component& root)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1371:    {
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1372:        for (int i = 0; i < root.getNumChildComponents(); ++i)
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1403:            HWND target = (owner != nullptr) ? owner : ((root != 
+nullptr && root != hwnd) ? root : parent);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1404:
+> Documents\vstmoijuce\MeowShared\MeowUi.h:1405:            const UINT   scan  = ::MapVirtualKeyW (VK_SPACE, 
+MAPVK_VK_TO_VSC);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1406:            const LPARAM lDown = static_cast<LPARAM> (1u | (scan << 
+16));
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1407:            const LPARAM lUp   = static_cast<LPARAM> (1u | (scan << 
+16) | (1u << 30) | (1u << 31));
+> Documents\vstmoijuce\MeowShared\MeowUi.h:1408:            ::PostMessageW (target, WM_KEYDOWN, VK_SPACE, lDown);
+> Documents\vstmoijuce\MeowShared\MeowUi.h:1409:            ::PostMessageW (target, WM_KEYUP,   VK_SPACE, lUp);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1410:            return true;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1411:        }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1412:       #endif
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1413:        return false;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1414:    }
+  Documents\vstmoijuce\MeowShared\MeowUi.h:1415:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2197:        mainView.setBounds (0, 0, baseW, baseH);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2198:
+> Documents\vstmoijuce\MeowShared\MeowUi.h:2199:        MeowSpacebarBridge::configureNonTextChildren (mainView);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2200:        setWantsKeyboardFocus (true);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2201:        addKeyListener (&spacebarBridge);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2202:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2203:        setResizable (true, true);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2204:        if (auto* c = getConstrainer())
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2205:            c->setFixedAspectRatio ((double) baseW / (double) baseH);
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2231:private:
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2232:    MeowLookAndFeel    editorLaf;
+> Documents\vstmoijuce\MeowShared\MeowUi.h:2233:    MeowSpacebarBridge spacebarBridge;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2234:    MainViewType       mainView;
+  Documents\vstmoijuce\MeowShared\MeowUi.h:2235:};
+
+

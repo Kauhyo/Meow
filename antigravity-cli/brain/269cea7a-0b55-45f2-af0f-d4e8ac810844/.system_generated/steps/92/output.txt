@@ -1,0 +1,4 @@
+Command exited with code 0.
+
+Command output:
+Cree : C:\Users\brazi\Documents\vstmoijuce\installer_suite_meow_aax.bat

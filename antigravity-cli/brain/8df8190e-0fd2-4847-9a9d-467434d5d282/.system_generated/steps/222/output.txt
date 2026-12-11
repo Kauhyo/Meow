@@ -1,0 +1,43 @@
+The search for ""The configuration 'macos-14" github actions supported macos runners macos-15 macos-latest" returned the following summary:
+In GitHub Actions, macOS runner labels are used in your workflow files (`runs-on: ...`) to specify the operating system environment for your jobs[1]. 
+
+Regarding the specific versions you mentioned:
+
+* **`macos-14`**: Refers to macOS Sonoma. *(Note: macOS 14 runner images were retired by GitHub in late 2026[2], so workflows should be updated to newer versions).*
+* **`macos-15`**: Refers to macOS Sequoia[3].
+* **`macos-latest`**: A dynamic label that automatically points to the current standard stable macOS runner version provided by GitHub[1] (which transitioned to `macos-15` and subsequent newer versions[3][2]).
+
+### Example Usage in a Workflow File
+
+If you want to run a job on a specific macOS version or use the floating `latest` tag, configure your `runs-on` property like this:
+
+```yaml
+name: CI
+
+on: [push]
+
+jobs:
+  build:
+    runs-on: macos-15  # Or use 'macos-latest'
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up environment and build
+        run: |
+          echo "Running on a GitHub-hosted macOS runner"
+          sw_vers
+          xcodebuild -version
+```
+
+### Best Practices:
+* **Use explicit versions** (like `macos-15`) if your build tools, dependencies, or Xcode versions require a strict, predictable environment.
+* **Use `macos-latest`** if you want your CI pipeline to automatically stay up-to-date with GitHub's newest standard macOS runner image[1].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOCkO31pv7e6rOQggjJC8qwmcQLJGbnIZnBAUuS64xr5U2fhLTTsul7ikHgI9sZmMxEAK-JFcAnU_l1-7zH5YwoEbxytfaA2KCkqXxnAwB0Z21Lgsw-rDGb690qKM1tuf2IAtOowsK5k7LO4P8yiaDU0vQlBwYmbN0NI_E2ZeV)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW0Dp009oGK_WtOQlNPuP8uwgNU-_zJOZjjedjTBNFXhcyICZERpKWbjinuIByuXNM2H7vpLoszQWZM1-1gwfJIUQKWavXnYphjJhb1zigPjz8bT-YsnJ7iRk0p18Oywpf4IFNjW1f1etu52LHcrap10KbWtQy_YbUnSWsH-whUGKd-kBMREQ7lO6x9i6P4Co-kg==)
+[3] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFOIhIpw-haZmHS7dSMM1Vg_1-vmDrpi8BM06W4mkKVogQKdmQOzcYttCjsccQvivCC8wuN-WyA-y9ldyqKnE-6HfMu_Sju0TOit2MuAAWweI-ejQlJwuUQihi6hQir4kB4cpskfeHWjVlN)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

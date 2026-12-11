@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+[OK] MeowEq         -> 11/12/2026 11:26:07
+[OK] MeowComp       -> 11/12/2026 11:29:53
+[OK] MeowSpectrum   -> 11/12/2026 11:33:28
+[OK] MeowLimiter    -> 11/12/2026 11:35:33
+[OK] MeowClipper    -> 11/12/2026 11:38:02
+[OK] MeowDeEsser    -> 11/12/2026 11:40:29
+[OK] MeowGate       -> 10/12/2026 17:18:52

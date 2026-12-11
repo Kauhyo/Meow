@@ -1,0 +1,53 @@
+Command exited with code 0.
+
+Command output:
+
+Name                                                                                                         Attributes
+----                                                                                                         ----------
+.cache                                                                                                        Directory
+.config                                                                                                       Directory
+.copilot                                                                                                      Directory
+.gemini                                                                                                       Directory
+.vscode                                                                                                       Directory
+.vscode-shared                                                                                                Directory
+AppData                                                                                               Hidden, Directory
+Application Data                                                                                  ... NotContentIndexed
+Contacts                                                                                            ReadOnly, Directory
+Cookies                                                                                           ... NotContentIndexed
+Desktop                                                                                             ReadOnly, Directory
+Documents                                                                                           ReadOnly, Directory
+Downloads                                                                                           ReadOnly, Directory
+Favorites                                                                                           ReadOnly, Directory
+IntelGraphicsProfiles                                                                             ... System, Directory
+kDrive Gaétan Meow                                                                                ...hive, ReparsePoint
+Links                                                                                               ReadOnly, Directory
+Local Settings                                                                                    ... NotContentIndexed
+Menu Démarrer                                                                                     ... NotContentIndexed
+Mes documents                                                                                     ... NotContentIndexed
+Modèles                                                                                           ... NotContentIndexed
+Music                                                                                               ReadOnly, Directory
+OneDrive                                                                                            ReadOnly, Directory
+Pictures                                                                                            ReadOnly, Directory
+Recent                                                                                            ... NotContentIndexed
+REW                                                                                                           Directory
+Saved Games                                                                                         ReadOnly, Directory
+Searches                                                                                            ReadOnly, Directory
+SendTo                                                                                            ... NotContentIndexed
+source                                                                                                        Directory
+Videos                                                                                              ReadOnly, Directory
+Voisinage d'impression                                                                            ... NotContentIndexed
+Voisinage réseau                                                                                  ... NotContentIndexed
+install4joutput.log                                                                                             Archive
+NTUSER.DAT                                                                                        ... NotContentIndexed
+ntuser.dat.LOG1                                                                                   ...n, System, Archive
+ntuser.dat.LOG2                                                                                   ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TM.blf                                           ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TM.blf.cnpf                                      ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TMContainer00000000000000000001.regtrans-ms      ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TMContainer00000000000000000001.regtrans-ms.cnpf ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TMContainer00000000000000000002.regtrans-ms      ...n, System, Archive
+NTUSER.DAT{974c58bb-c0b3-11f1-9bcf-8c8caa2032f2}.TMContainer00000000000000000002.regtrans-ms.cnpf ...n, System, Archive
+ntuser.ini                                                                                               Hidden, System
+PaceKeyChain                                                                                                    Archive
+
+

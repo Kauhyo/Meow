@@ -1,0 +1,168 @@
+Command exited with code 1.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 261
++ ...  "C:\Users\brazi\Desktop\SUITE_MEOW_VST3"; if (Test-Path $dst) { Remo ...
++                                                    ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_VST3:String) [Test-Path], Unauthori 
+   zedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:1 : 315
++ ... -Force $dst }; New-Item -ItemType Directory -Path $dst -Force | Out-N ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop:String) [New-Item], UnauthorizedAccessExceptio 
+   n
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'SUITE_MEOW_VST3' est refusé.
+Au caractère Ligne:1 : 315
++ ... -Force $dst }; New-Item -ItemType Directory -Path $dst -Force | Out-N ...
++                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_VST3:String) [New-Item], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ST3\MeowEq.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3», car il n'existe pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...ST3\MeowEq.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...3\MeowComp.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3», car il n'existe 
+pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...3\MeowComp.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...owSpectrum.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowSpectrum\Builds\VisualStudio2026\x64\Release\VST3\MeowSpectrum.vst3», car il 
+n'existe pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...owSpectrum.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...eowLimiter.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\MeowLimiter.vst3», car il 
+n'existe pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...eowLimiter.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...eowClipper.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowClipper\Builds\VisualStudio2026\x64\Release\VST3\MeowClipper.vst3», car il 
+n'existe pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...eowClipper.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...eowDeEsser.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowDeEsser\Builds\VisualStudio2026\x64\Release\VST3\MeowDeEsser.vst3», car il 
+n'existe pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...eowDeEsser.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...3\MeowGate.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowGate\Builds\VisualStudio2026\x64\Release\VST3\MeowGate.vst3», car il n'existe 
+pas.
+Au caractère Ligne:1 : 602
++ ... 3\$p.vst3"; Copy-Item -Path $src -Destination (Join-Path $dst "$p.vst ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...3\MeowGate.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 682
++ ... vst3") -Recurse -Force }; Get-ChildItem -Path $dst -Directory | ForEa ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop\SUITE_MEOW_VST3:String) [Get-ChildItem], Unaut 
+   horizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Impossible de trouver le chemin d'accès «C:\Users\brazi\Desktop\SUITE_MEOW_VST3», car il n'existe pas.
+Au caractère Ligne:1 : 682
++ ... vst3") -Recurse -Force }; Get-ChildItem -Path $dst -Directory | ForEa ...
++                               ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\Desktop\SUITE_MEOW_VST3:String) [Get-ChildItem], ItemNot 
+   FoundException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

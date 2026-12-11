@@ -1,0 +1,40 @@
+Command exited with code 0.
+
+Command output:
+
+FileDescription       ProductName ProductVersion      FileVersion
+---------------       ----------- --------------      -----------
+Pro Tools Application Pro Tools   26.11.1 (2026.R2.1) 26.11.1.270
+---AAX LIBS---
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+                                                                 
+
+

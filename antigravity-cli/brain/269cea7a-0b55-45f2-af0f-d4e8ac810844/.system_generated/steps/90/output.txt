@@ -1,0 +1,74 @@
+Command exited with code 0.
+
+Command output:
+=== MeowEq BUNDLE ===
+Contents | 1
+desktop.ini | 126
+PlugIn.ico | 363247
+Contents\Resources | 1
+Contents\Win32 | 1
+Contents\x64 | 1
+Contents\x64\MeowEq.aaxplugin | 9479168
+--- EXPORTS (MeowEq) ---
+
+          1    0 002355D0 ACFCanUnloadNow = ACFCanUnloadNow
+          2    1 002355E0 ACFGetClassFactory = ACFGetClassFactory
+          3    2 00235360 ACFGetSDKVersion = ACFGetSDKVersion
+          4    3 00235600 ACFRegisterComponent = ACFRegisterComponent
+          5    4 00235610 ACFRegisterPlugin = ACFRegisterPlugin
+          6    5 00235380 ACFShutdown = ACFShutdown
+          7    6 002353C0 ACFStartup = ACFStartup
+--- AAX DEFINES (MeowEq) ---
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:25:#ifndef  JucePlugin_Build_AAX
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:26: #define JucePlugin_Build_AAX              1
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:118:#ifndef  JucePlugin_AAXIdentifier
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:119: #define JucePlugin_AAXIdentifier          
+com.meow.MeowEq
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:121:#ifndef  JucePlugin_AAXManufacturerCode
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:122: #define JucePlugin_AAXManufacturerCode    
+JucePlugin_ManufacturerCode
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:124:#ifndef  JucePlugin_AAXProductId
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:125: #define JucePlugin_AAXProductId           
+JucePlugin_PluginCode
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:127:#ifndef  JucePlugin_AAXCategory
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:128: #define JucePlugin_AAXCategory            1
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:130:#ifndef  JucePlugin_AAXDisableBypass
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:131: #define JucePlugin_AAXDisableBypass       0
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:133:#ifndef  JucePlugin_AAXDisableMultiMono
+Documents\vstmoijuce\MeowEq\JuceLibraryCode\JucePluginDefines.h:134: #define JucePlugin_AAXDisableMultiMono    0
+=== MeowComp BUNDLE ===
+Contents | 1
+desktop.ini | 126
+PlugIn.ico | 363247
+Contents\Resources | 1
+Contents\Win32 | 1
+Contents\x64 | 1
+Contents\x64\MeowComp.aaxplugin | 9400320
+--- EXPORTS (MeowComp) ---
+          1    0 0022E650 ACFCanUnloadNow = ACFCanUnloadNow
+          2    1 0022E660 ACFGetClassFactory = ACFGetClassFactory
+          3    2 0022E3E0 ACFGetSDKVersion = ACFGetSDKVersion
+          4    3 0022E680 ACFRegisterComponent = ACFRegisterComponent
+          5    4 0022E690 ACFRegisterPlugin = ACFRegisterPlugin
+          6    5 0022E400 ACFShutdown = ACFShutdown
+          7    6 0022E440 ACFStartup = ACFStartup
+--- AAX DEFINES (MeowComp) ---
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:25:#ifndef  JucePlugin_Build_AAX
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:26: #define JucePlugin_Build_AAX              1
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:118:#ifndef  JucePlugin_AAXIdentifier
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:119: #define JucePlugin_AAXIdentifier          
+com.meow.MeowComp
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:121:#ifndef  JucePlugin_AAXManufacturerCode
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:122: #define JucePlugin_AAXManufacturerCode    
+JucePlugin_ManufacturerCode
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:124:#ifndef  JucePlugin_AAXProductId
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:125: #define JucePlugin_AAXProductId           
+JucePlugin_PluginCode
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:127:#ifndef  JucePlugin_AAXCategory
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:128: #define JucePlugin_AAXCategory            2
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:130:#ifndef  JucePlugin_AAXDisableBypass
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:131: #define JucePlugin_AAXDisableBypass       0
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:133:#ifndef  JucePlugin_AAXDisableMultiMono
+Documents\vstmoijuce\MeowComp\JuceLibraryCode\JucePluginDefines.h:134: #define JucePlugin_AAXDisableMultiMono    0
+
+

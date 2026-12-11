@@ -1,0 +1,32 @@
+Command exited with code 0.
+
+Command output:
+
+Desktop\SUITE_MEOW_MAC\MeowClipper\Source\PluginEditor.h:17:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowClipper\Source\PluginProcessor.h:20:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowComp\Source\PluginEditor.h:10:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowComp\Source\PluginProcessor.h:23:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowDeEsser\Source\PluginEditor.h:19:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowDeEsser\Source\PluginProcessor.h:22:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowEq\Source\PluginEditor.h:10:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowEq\Source\PluginProcessor.h:10:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowGate\Source\PluginEditor.h:18:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowGate\Source\PluginProcessor.h:21:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowLimiter\Source\PluginEditor.h:17:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowLimiter\Source\PluginProcessor.h:23:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowSpectrum\Source\PluginEditor.h:10:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowSpectrum\Source\PluginProcessor.h:9:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowPresetManager.h:19:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowTutorial.h:20:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:23:#pragma once
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:40: #include <windows.h>
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1389:            HWND hwnd = static_cast<HWND> (peer->getNativeHandle());
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1390:            if (hwnd == nullptr) return false;
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1392:            HWND parent = ::GetParent (hwnd);
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1396:            HWND root   = ::GetAncestor (hwnd, GA_ROOT);
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1397:            HWND owner  = (root != nullptr) ? ::GetWindow (root, 
+GW_OWNER) : nullptr;
+Desktop\SUITE_MEOW_MAC\MeowShared\MeowUi.h:1398:            HWND target = (owner != nullptr) ? owner : ((root != 
+nullptr && root != hwnd) ? root : parent);
+
+

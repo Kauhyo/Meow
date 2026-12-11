@@ -1,0 +1,66 @@
+Command exited with code 0.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...win\MeowEq.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowEq
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...n\MeowComp.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowComp
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...owSpectrum.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowSpectrum
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowLimiter.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowLimiter
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowClipper.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowClipper
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowDeEsser.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowDeEsser
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 508
++ ... p.vst3\Contents\Resources\moduleinfo.json"; if ((Test-Path $f) -and ( ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...n\MeowGate.vst3:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MANQUANT] MeowGate

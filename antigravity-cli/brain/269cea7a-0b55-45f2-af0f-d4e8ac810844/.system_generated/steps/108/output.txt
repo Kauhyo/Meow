@@ -1,0 +1,31 @@
+The search for "Waves StudioRack load third party VST3 in Pro Tools free" returned the following summary:
+Yes, you can use **Waves StudioRack** (which is available completely free[1]) as a workaround to load and run **third-party VST3 plugins inside Pro Tools** (including free versions like Pro Tools Intro)[2][3]. 
+
+Because Pro Tools natively uses the **AAX** plugin format[4] and does not support VST3 plugins on its own[5], StudioRack acts as a host wrapper[2]. StudioRack itself is an AAX plugin in Pro Tools, but inside StudioRack, you can load VST3 plugins made by other manufacturers (such as FabFilter, Izotope, Valhalla, Plugin Alliance, etc.)[6][2][7].
+
+### How to set it up and use it:
+
+1. **Install the VST3 versions of your third-party plugins:** 
+   When installing your non-Waves plugins, make sure you check the box to install their **VST3** formats[2]. If you only installed the VST2 or AU versions, StudioRack will not be able to see them. (Note: Most modern plugins install VST3 by default).
+2. **Download and install Waves StudioRack:** 
+   Download the free *Waves Central* installer from the Waves website, and install the free **StudioRack** plugin[8][5].
+3. **Scan for Plugins:**
+   * Open Pro Tools and insert **StudioRack** (choose the Stereo or Mono component) onto an audio track or auxiliary track[7]. 
+   * Inside the StudioRack interface, go to the settings/preferences menu and tell it to **scan for VST3 plugins**[9] (pointing it to your system’s standard VST3 folder if it doesn’t detect them automatically).
+4. **Load your VST3s:**
+   * Click on an insert slot inside StudioRack, and you will now see your third-party VST3 plugins available alongside your Waves plugins[6][10].
+   * You can build chains of up to 8 plugins, create parallel splits, use multiband crossovers, and assign parameters to macros directly inside StudioRack[10].
+
+Sources:
+[1] [waves.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUfYa3nfGjo1rAR7u6aVmlwbUVsYN0hnkkwjimMa21H0RCho3eJ9RbjUD831tksasY42rgIUhLuFO7w7EU8vMI4YagbxosfXyJFQNs2IKhlstSgJnt1zcdwUzfrwdSGH4WMIft5A==)
+[2] [waves.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFr1wSCoMcRFpkJZvB4UHu0s4Sw2qFY83TWFuIp-eJ-ImXWInMNvtD48CrKuEVW0mw4CNXG1RcaePgQwD8Tw11ozT62KtjLmMUD3D7EHL6zkk4p2nSzorLfBw7cI72gncXfueC3UdMVOTGYKZ4z3RPnXqB-IRLUQBCNOqmTU2LsZmGK1QJ-3WIcYtLPKbM=)
+[3] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG20LMzJFhekasnTOsGHSKPGkAQAt416rGbX5QXPafd_XRqeuhR6Fk_xMh450QklbUNOROptGNGLwSghE56e79CLamjrxhTsufgb9j2mgUfFIZON_RDRZM8OHJaMvJ81GNL)
+[4] [waves.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFEyz3Q_kKgsyDQP-8G57qqPBlzLIKhOAXyApIuTcRenbFvnF2m9L38W3xUaNSloxeA4Hh_09rJH4gNzBQ11_8D__1hkELO-ZqDUCAxyjPgUmwp5DO6f-lZaRNXj_hjBuBUeU0UZGYVaGx_lRRMA==)
+[5] [soundonsound.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEHE5qttSvysL9h6etXWPFRSYnt0XZgdXSvAXXzXynGjfprnfHDYehi8hHM1uX7ZqAkiEGC4mYPWR9xzoUfXREdnn_LTXkCbf2Zh4K4AQsHLIePuTFb3cEqfZdavyx48-5eJdrBdgy2D7WrPCsOIhYXXUuKbazRIpO94nboC5K-P3k=)
+[6] [waves.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGirB0-jNP4FFPBxQLTSh5HOBocdiJzBBv4_-Z_AU6Z623879pesCkqcHzb1E5VwERj2em6anatpJPjAejQcsYZeDQSpHs7ydbUSnZrv6bWlHuO1bR_G1Oia97jAnlD)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHE61oHu6W-QTMBuGMuyHOJsW1QUWF3Glm1A3L0Bum-pbtns3R4UH9qg12IFOOMmsF0yPzhN8dOEAJ0BaFECI9FJHsRYOsFCA4QvJmaEWR5XPIhGszg4LOt_FbsYE8XiZVorDI5tpemXby-ioKtcqmr3eESQwx-LITKUTmWPtnnKrcyp8BiNuqOnuqUWEIpkqQHMnmm)
+[8] [lechaletstudio.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDNwXTNWOk7_xpjnmjKv6ddGXIIHuLfNpdP_7Uo4w2qp-M2rDN5yL89VSYNwGAbmUzx8qGNXesKaJT3R-k3FNSGzSxI7jD0t6LJFy0HTP9CN2Sa3leJEWnzbIfgAHXo-ZDe3Tz2NxADPBHgHXzivezR9eNj0qXtFaHGG0Mw-4pTpVNZkpsRCc7WQ2AbeDPqhOy61wORbVrc7qlIQ==)
+[9] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8o07pl0h4rx3kkhXXCnCn1TO3aEatYSxf3OkzNRcE0OffpIKtE5gWB_TXaxVdeAE-0mqmF5grspeQB293_pyJXUYBqQOVdjzZeuxeQS25Uhc4mUM1F9m32ExVDsk_lJL2)
+[10] [synthandsoftware.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGM333ngC47aGM0m72aMKaWISuJaL49zEjA4pvw7P0NCjzpBBMtuG5ifczq7flGMlVmpY0WoCDsI-YNfuTyIrux9K2I9PVrrrUxViJbNkS_Bf0Hpnpu8JovjOk2-bOn0G-PLCWFtITQ53SztKjLlfKRb0sCeJmyjHLh_OOYh1FIWc1zu-HLnB7joSE27lhU88kh)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

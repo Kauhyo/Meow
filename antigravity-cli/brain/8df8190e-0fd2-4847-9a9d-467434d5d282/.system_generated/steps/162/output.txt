@@ -1,0 +1,13 @@
+Duration: 19m58s
+Command exited with code 0.
+
+Command output:
+Exception lors de l'appel de «WriteAllText» avec «3» argument(s): «L'accès au chemin d'accès 
+'C:\Users\brazi\Desktop\SUITE_MEOW_MAC\COMPILER_ET_INSTALLER_MAC.command' est refusé.»
+Au caractère Ligne:95 : 15
++ ... -join "`n"; [System.IO.File]::WriteAllText("C:\Users\brazi\Desktop\SU ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : UnauthorizedAccessException
+ 
+MAC SCRIPT OK
