@@ -1,0 +1,69 @@
+Duration: 9m27s
+Command exited with code 0.
+
+Command output:
+=== PROJUCER RESAVE : MeowEq ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowEq\MeowEq.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowEq_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Shared Code\MeowEq.lib
+=== BUILD VST3 : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+=== BUILD AAX : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_AAX.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxdll
+          1 fichier(s) copié(s).
+  Create Package Directories
+  Set Folder Icon
+                       C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin
+[OK] MeowEq.vst3 (9.09 MB, 12/15/2026 09:50:09)
+[OK] MeowEq.aaxplugin (9.06 MB, 12/15/2026 09:52:25)
+=== PROJUCER RESAVE : MeowComp ===
+Re-saving file: C:\Users\brazi\Documents\vstmoijuce\MeowComp\MeowComp.jucer
+Finished saving: Visual Studio 2026
+=== BUILD SHARED CODE : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowComp_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\Shared Code\MeowComp.lib
+=== BUILD VST3 : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowComp_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\\MeowComp.vst3\Contents\Resources\moduleinfo.json""
+=== BUILD AAX : MeowComp ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowComp_AAX.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxdll
+          1 fichier(s) copié(s).
+  Create Package Directories
+  Set Folder Icon
+                       C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin
+[OK] MeowComp.vst3 (9 MB, 12/15/2026 09:54:53)
+[OK] MeowComp.aaxplugin (8.97 MB, 12/15/2026 09:57:08)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

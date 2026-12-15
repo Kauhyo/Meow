@@ -1,0 +1,7 @@
+Command exited with code 0.
+
+Command output:
+[ABSENT] C:\Program Files\Common Files\Avid\Audio\Plug-Ins\MeowEq.aaxplugin\Contents\x64\MeowEq.aaxplugin
+[ABSENT] C:\Program Files\Common Files\Avid\Audio\Plug-Ins\MeowComp.aaxplugin\Contents\x64\MeowComp.aaxplugin
+[OK] C:\Program Files\Common Files\VST3\MeowEq.vst3\Contents\x86_64-win\MeowEq.vst3 (12/15/2026 09:50:09, 9.09 MB)
+[OK] C:\Program Files\Common Files\VST3\MeowComp.vst3\Contents\x86_64-win\MeowComp.vst3 (12/15/2026 09:54:53, 9 MB)
