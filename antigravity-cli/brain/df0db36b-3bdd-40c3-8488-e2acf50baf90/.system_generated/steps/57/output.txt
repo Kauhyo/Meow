@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+
+Name             LinkType Target                                                                                       
+----             -------- ------                                                                                       
+MeowLimiter.vst3 Junction {C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\x64\Release\VST3\...
+
+

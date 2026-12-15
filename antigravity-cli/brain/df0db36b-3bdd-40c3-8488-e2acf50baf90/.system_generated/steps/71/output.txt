@@ -1,0 +1,37 @@
+Command exited with code 0.
+
+Command output:
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 395
++ ... | Out-Null; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Sou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...\PluginEditor.h:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.h
+», car il n'existe pas.
+Au caractère Ligne:1 : 395
++ ... | Out-Null; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Sou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...\PluginEditor.h:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 395
++ ... | Out-Null; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Sou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...luginEditor.cpp:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source\PluginEditor.cpp
+», car il n'existe pas.
+Au caractère Ligne:1 : 395
++ ... | Out-Null; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Sou ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...luginEditor.cpp:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 

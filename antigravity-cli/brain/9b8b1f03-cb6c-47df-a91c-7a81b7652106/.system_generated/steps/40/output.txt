@@ -1,0 +1,18 @@
+The search for ""Pro Tools Developer" "sibling" OR "same folder" "Plug-Ins" Windows macOS AAX" returned the following summary:
+When working with the **Pro Tools Developer Build** (a specialized version of Pro Tools given to registered developers to load and test *unsigned* AAX plugins without commercial PACE/iLok signature requirements)[1][2], you can use a local directory behavior to streamline your workflow:
+
+If you place a folder named **`Plug-Ins`** directly as a **sibling** (in the exact same directory/folder path) to the Pro Tools Developer application build, the application will restrict its scanning and **load only the plugins contained within that specific folder**[2]. 
+
+### Why this is useful:
+* **Faster Startup Times:** Normally, Pro Tools scans the entire system-wide directory (`/Library/Application Support/Avid/Audio/Plug-Ins` on macOS[3] or `C:\Program Files\Common Files\Avid\Audio\Plug-Ins` on Windows[3]), which can take a long time and load hundreds of unrelated commercial plugins.
+* **Isolated Testing:** Having a sibling `Plug-Ins` folder next to your development build allows you to isolate your test builds (or a minimal set of plugins) without cluttering or conflicting with your production environment. 
+
+*Note: Ensure you are placing this sibling folder next to the main Pro Tools Developer executable/app bundle directory, rather than accidentally nesting it inside internal application resources[4].*
+
+Sources:
+[1] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFA_KSnmYTn5Qo0USGS8QPVJAVgYhMj7wCjCyApN5ebBWSZBgGr98E0WVGAbYEqelsUIiDXPc2zMm8xzPGCfjaqLnTX1LBle_zky69-lt3eiNC8XvNj6-Qsrcv7gY02R_Jexo-6M0A6LIPZ070t1QpUuxSowJFQ6nUo3Qq5)
+[2] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB8gZjgDbJ59r98pY-xuvbkZKun-d_czXQ8v_RUrnfxCMmWXeAU-_nLdYbJ3Sb5JEZIxt66w4dmkvQ3WoMZ6hlT3sNkOZMbuEtRELtVNlvQNgQlqiS-xemSOmcHBCInIoY6Fq5tOpUokRLichOo0Elpl3x66hZqf2yTHkstDZMnZ-jhN_ghLB1EOZADA==)
+[3] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE_AqwY5Q3gwujUqfjtGBcV88dS_iP_k7ecnH_ZDmJx1aT0mdLxOY1oUzddhwjAnFqFWyvL5hg3Qofifasymc1SHWPRno1fj8E3ybSUbpGW7RWv9Q5HrCMx4TL5ZESMHKmo)
+[4] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHB8gZjgDbJ59r98pY-xuvbkZKun-d_czXQ8v_RUrnfxCMmWXeAU-_nLdYbJ3Sb5JEZIxt66w4dmkvQ3WoMZ6hlT3sNkOZMbuEtRELtVNlvQNgQlqiS-xemSOmcHBCInIoY6Fq5tOpUokRLichOo0Elpl3x66hZqf2yTHkstDZMnZ-jhN_ghLB1EOZADA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,56 @@
+Command exited with code 0.
+
+Command output:
+=== PRO TOOLS DEVELOPER VERSION ===
+
+
+FileDescription : Pro Tools Application
+ProductName     : Pro Tools
+FileVersion     : 26.4.0.5"
+ProductVersion  : 26.4.0" (2026.R1.0)
+
+
+
+=== PACE / ILOK INSTALL ===
+
+=== LOGS PRO TOOLS ===
+--- C:\Users\brazi\AppData\Local\Avid\Logs ---
+--- C:\Users\brazi\AppData\Local\Avid\Pro Tools ---
+--- C:\ProgramData\PACE ---
+--- C:\Program Files\Avid\Pro Tools\LogFiles ---
+--- C:\Program Files\Avid\Pro Tools Developer\LogFiles ---
+FullName                                                       LastWriteTime      
+--------                                                       -------------      
+C:\Program Files\iLok License Manager\Plugins                  15/12/2026 09:24:10
+C:\Program Files\iLok License Manager\iLok License Manager.exe 10/12/2026 17:15:58
+C:\Program Files\iLok License Manager\iLoktool.exe             10/12/2026 15:10:26
+C:\Program Files\iLok License Manager\libeay32.dll             30/07/2026 20:33:56
+C:\Program Files\iLok License Manager\libeay32MD.dll           30/07/2026 20:33:56
+C:\Program Files\iLok License Manager\qt.conf                  10/12/2026 17:11:22
+C:\Program Files\iLok License Manager\QT5Core.dll              10/12/2026 17:11:20
+C:\Program Files\iLok License Manager\QT5Gui.dll               10/12/2026 17:11:22
+C:\Program Files\iLok License Manager\QT5Network.dll           10/12/2026 17:11:22
+C:\Program Files\iLok License Manager\QT5Widgets.dll           10/12/2026 17:11:22
+C:\Program Files\iLok License Manager\ssleay32.dll             30/07/2026 20:33:56
+C:\Program Files\iLok License Manager\winsparkle.dll           10/12/2026 17:11:22
+                                                               15/12/2026 10:22:24
+                                                               15/12/2026 10:18:57
+                                                               15/12/2026 10:18:32
+                                                               15/12/2026 10:18:27
+                                                               11/12/2026 09:33:42
+                                                               11/12/2026 09:33:41
+                                                               25/11/2026 10:27:16
+                                                               25/11/2026 09:51:52
+                                                               11/12/2026 09:33:42
+                                                               25/11/2026 08:42:16
+Test-Path : Accès refusé
+Au caractère Ligne:18 : 9
++     if (Test-Path $p) {
++         ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\AppData\Roaming\Avid:String) [Test-Path], Unauthorized 
+   AccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+                                                               15/12/2026 10:20:12
+
+

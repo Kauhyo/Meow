@@ -1,0 +1,19 @@
+Command exited with code 0.
+
+Command output:
+=== C:\Users\brazi\AppData\Local\Avid\Logs ===
+  ProTools_2026_12_15_10_22_21.txt                   2026-12-15 10:22:24 (11893 B)
+  ProTools_2026_12_15_10_18_56.txt                   2026-12-15 10:18:57 (11776 B)
+  ProTools_2026_12_15_10_18_29.txt                   2026-12-15 10:18:32 (10586 B)
+  ProTools_2026_12_15_10_18_17.txt                   2026-12-15 10:18:27 (11874 B)
+  ProTools_2026_12_11_09_27_58.txt                   2026-12-11 09:33:42 (6662205 B)
+  ScopeRecorder                                      2026-12-11 09:33:41 (1 B)
+  ProTools_2026_11_25_11_00_22.txt                   2026-11-25 10:27:16 (33090022 B)
+  ProTools_2026_11_25_09_53_38.txt                   2026-11-25 09:51:52 (437569 B)
+=== C:\Users\brazi\AppData\Local\Avid\Pro Tools ===
+  Cookies                                            2026-12-11 09:33:42 (1 B)
+  Crashpad                                           2026-11-25 08:42:16 (1 B)
+=== C:\ProgramData\PACE ===
+  Eden                                               2026-12-15 10:20:12 (1 B)
+=== C:\Program Files\Avid\Pro Tools\LogFiles ===
+=== C:\Program Files\Avid\Pro Tools Developer\LogFiles ===

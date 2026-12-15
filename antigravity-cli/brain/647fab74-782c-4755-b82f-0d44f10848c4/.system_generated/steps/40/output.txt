@@ -1,0 +1,804 @@
+Command exited with code 0.
+
+Command output:
+=== ILOK LIST ===
+=== ILOK CLOUD STATUS ===
+Finding Cloud Sessions...
+Checking the status of each Cloud Session...
+Open
+  27111640-AEDE-11F1-86D3-0050569F9C2A: brazilletg@gmail.com
+=== ILOK AUTHS ===
+
+Number of AuthChains found: 29
+
+AuthChain[0]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x0E840A5F Pro Limiter
+    publisherId =    0x00000065
+    instance =       0x002B8F1F (2854687)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[1]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x0FA8FC83 Pro Expander
+    publisherId =    0x00000065
+    instance =       0x002B482D (2836525)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[2]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x170B2683 Pro Compressor
+    publisherId =    0x00000065
+    instance =       0x002B7E7B (2850427)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[3]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x1C5BD538 Reverb One
+    publisherId =    0x00000065
+    instance =       0x00318065 (3244133)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[4]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x25E88BDC Eleven MK II
+    publisherId =    0x00000065
+    instance =       0x0030A32F (3187503)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[5]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x2E8A519D Bomb Factory BF-3A
+    publisherId =    0x00000065
+    instance =       0x0031FFDA (3276762)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[6]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x45706D77 Reel Tape Delay
+    publisherId =    0x00000065
+    instance =       0x0030CFAB (3198891)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[7]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x49841617 Smack!
+    publisherId =    0x00000065
+    instance =       0x00315527 (3233063)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[8]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x4F372FCC BF Classic Compressors v4
+    publisherId =    0x00000065
+    instance =       0x00315FE8 (3235816)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[9]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x55BC6A76 X-Form
+    publisherId =    0x00000065
+    instance =       0x002B8CE7 (2854119)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[10]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x5A903DE5 Reel Tape Flanger
+    publisherId =    0x00000065
+    instance =       0x0030BFC3 (3194819)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[11]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x8CCB1AF4 Tel-Ray Variable Delay
+    publisherId =    0x00000065
+    instance =       0x0031DDE9 (3268073)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[12]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xA2C3FB06 SoundReplacer
+    publisherId =    0x00000065
+    instance =       0x0031DC1B (3267611)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[13]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xBBC1E453 BF Moogerfooger Bundle v4
+    publisherId =    0x00000065
+    instance =       0x003216F0 (3282672)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[14]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xBBC46B9E Reel Tape Saturation
+    publisherId =    0x00000065
+    instance =       0x003130A2 (3223714)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[15]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xC5CCEED6 Impact
+    publisherId =    0x00000065
+    instance =       0x003104F6 (3212534)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[16]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xC7A1D917 Focusrite d2/d3
+    publisherId =    0x00000065
+    instance =       0x003157BB (3233723)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[17]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xCB765EF9 BF Fairchild Bundle v4
+    publisherId =    0x00000065
+    instance =       0x00318725 (3245861)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[18]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xCC0027C6 JOEMEEK VC5 Meequalizer
+    publisherId =    0x00000065
+    instance =       0x002CAFD6 (2928598)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[19]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xCCC2D630 Pro Multiband Dynamics
+    publisherId =    0x00000065
+    instance =       0x002B0AD1 (2820817)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[20]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xD034623F JOEMEEK SC2 Compressor
+    publisherId =    0x00000065
+    instance =       0x002CB37F (2929535)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[21]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xD4344440 BF Voce Bundle v4
+    publisherId =    0x00000065
+    instance =       0x0031C3FA (3261434)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[22]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xE40D546F BF Pultec Bundle v4
+    publisherId =    0x00000065
+    instance =       0x00310762 (3213154)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[23]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xF3C453A4 Pro Subharmonic
+    publisherId =    0x00000065
+    instance =       0x002B0630 (2819632)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[24]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xF5885ADE ReVibe
+    publisherId =    0x00000065
+    instance =       0x002BFB2C (2882348)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[25]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xF7E969A7 Space
+    publisherId =    0x00000065
+    instance =       0x002BB393 (2864019)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       False
+  Auth[1] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[26]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x50782203 HEAT
+    publisherId =    0x00000065
+    instance =       0x001946E5 (1656549)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:19.259000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[27]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0x8C511595 Avid Complete Plug-in Bundle
+    publisherId =    0x00000065
+    instance =       0x0028B7A0 (2668448)
+    authType =       Bundle 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:18.759000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+
+AuthChain[28]: Authorized
+  locationType =     IlokCloudRemote
+  serialNumber =     27111640-AEDE-11F1-86D3-0050569F9C2A
+  Auth[0] 
+    authId =         0xEDCE5222 Pro Tools Studio Subscription
+    publisherId =    0x00000065
+    instance =       0x003059C9 (3168713)
+    authType =       Product 
+    subtype =        Subscription 
+    hasTerms =       True
+    timeLimit:
+      startDate =    2026-09-11T19:14:19.177000Z
+      now =          2026-12-15T09:28:43.000000Z
+      stopDate =     2027-09-22T23:59:59.000000Z
+      secondsLeft =  24330675
+      refreshDays =  2
+      graceDays =    14
+      timeToRefresh= False
+      inGracePeriod= False
+      validNow =     True
+

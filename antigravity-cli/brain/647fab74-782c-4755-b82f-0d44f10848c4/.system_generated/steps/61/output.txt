@@ -1,0 +1,215 @@
+Command exited with code 0.
+
+Command output:
+
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:14:debug,15-d�c.-26 10:22:12,Main 
+Thread,EndpointsCacheData::getEndpoint "GENERAL ENDPOINTS HAVE NOT BEEN SET YET. Key: avid-kb"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:15:debug,15-d�c.-26 10:22:12,Main 
+Thread,EndpointsCacheData::getEndpoint "GENERAL ENDPOINTS HAVE NOT BEEN SET YET. Key: avid-host"
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:16:debug,15-d�c.-26 10:22:12,Main 
+Thread,Constructor Start : RealELFInterface()
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:17:debug,15-d�c.-26 10:22:12,Main 
+Thread,Constructor End   : RealELFInterface()
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:18:debug,15-d�c.-26 10:22:12,Main 
+Thread,Destructor Start : ~RealELFInterface()
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:19:debug,15-d�c.-26 10:22:12,Main 
+Thread,********* ELFDestroy() *********
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:20:debug,15-d�c.-26 10:22:12,Main 
+Thread,Destructor End   : ~RealELFInterface()
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:21:debug,15-d�c.-26 10:22:12,Main 
+Thread,AMAccountContentFallBackScheme :: AccountTab state changed to "ui created"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:22:debug,15-d�c.-26 10:22:12,Main 
+Thread,EndpointsCacheData::getEndpoint "GENERAL ENDPOINTS HAVE NOT BEEN SET YET. Key: myavid-host"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:23:debug,15-d�c.-26 10:22:12,Main 
+Thread,EndpointsCacheData::getEndpoint "GENERAL ENDPOINTS HAVE NOT BEEN SET YET. Key: salesForceString"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:76:debug,15-d�c.-26 10:22:12,AppController 
+Thread,Directory was removed "C:/Program Files (x86)/Common Files/Avid/CustomDataAppMan"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:77:debug,15-d�c.-26 10:22:12,AppController 
+Thread,ProductDefinitionCache::returned  "C:/Program Files (x86)/Common Files/Avid/CustomDataAppMan" 0
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:78:debug,15-d�c.-26 10:22:12,AppController 
+Thread,Constructor Start : RealELFInterface()
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:79:debug,15-d�c.-26 10:22:12,AppController 
+Thread,Constructor End   : RealELFInterface()
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:80:debug,15-d�c.-26 10:22:12,Main 
+Thread,changed state to Application Active
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:81:debug,15-d�c.-26 10:22:12,AppController 
+Thread,AppController::Initialize_Part1 StartPaceReaderThread start
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:82:debug,15-d�c.-26 10:22:12,AppController 
+Thread,AppController::Initialize_Part1 StartPaceAgentThread start
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:83:debug,15-d�c.-26 10:22:12,LicenseReader 
+Thread,** LICENSE **  ProductLicenseReader::slotUpdateLicenseStatesAndInformation
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:84:debug,15-d�c.-26 10:22:12,PaceReader 
+Thread,PaceLicenseReader::readPaceProductLicInfo() - prodDef: "Pro Tools 12"
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:85:debug,15-d�c.-26 10:22:12,PaceReader 
+Thread,Constructor Start : RealELFInterface()
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:86:debug,15-d�c.-26 10:22:12,PaceReader 
+Thread,Constructor End   : RealELFInterface()
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:87:warning,15-d�c.-26 10:22:12,Qt bearer 
+thread,QObject::startTimer: Timers cannot have negative intervals
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:88:debug,15-d�c.-26 10:22:12,EmbeddedHelper 
+Thread,AMHelper::start
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:89:debug,15-d�c.-26 10:22:12,EmbeddedHelper 
+Thread,ServiceMapper::fetch
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:141:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initLoginService
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:142:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initRestoreSessionManager
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:143:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initCloudLicensingManager
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:144:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initSynchronizationManager
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:145:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initSynchronizationServices - finished
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:146:debug,15-d�c.-26 10:22:13,EmbeddedHelper 
+Thread,AMHelper::initDownloadManager
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:235:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Metric Halo ChannelStrip                     Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F140C0F8F}     FNC Version: 1.0             Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:236:debug,15-d�c.-26 10:22:14,Main Thread,
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:237:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Cloud Client Services                        Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F051AE847}     FNC Version: 1.0             Category: Plugins/Services        Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:238:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Nugen ISL 2 ST | Native                      Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F4149E308}     FNC Version: 1.0             Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:239:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Sonnox Oxford Inflator                       Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F3CE8B24C}     FNC Version: 2.0             Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:240:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Sorenson Squeeze Standard                    Product Code: 
+{D65DB0A6-FBDD-CA9F-E381-7C9C3FE7395F}     FNC Version: 11.0            Category: Plugins/MC              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:508:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: RePitch Elements                             Product Code: 
+{306A254B-26B7-4D0A-A500-E8D6871968CB}     FNC Version: 1.0             Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:509:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: White Boost                                  Product Code: 
+{C5A79F18-4DFD-AA65-2903-591FAF4D0C5F}     FNC Version: 12.0.0          Category: Plugins/PT              Always 
+Refreshable: 0    "
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:510:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Media Composer | Cloud VM                    Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F31F07554}     FNC Version: 1.0             Category: Artist Suite            Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:511:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Maxim                                        Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F38050F60}     FNC Version: 12.0.0          Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:512:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Black Op Distortion                          Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F5924E6B1}     FNC Version: 12.0.0          Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:513:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,"=====   FNC Dsp Name: Flux Ircam Trax                              Product Code: 
+{C5A79F18-4DFD-AA65-2903-591F112D96B5}     FNC Version: 3.0             Category: Plugins/PT              Always 
+Refreshable: 0    "
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:579:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:580:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,=====================   FNCMiddleware::slotProcessNotificationFromHelper  ===============================
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:581:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Subject name:  "avid.ssoClientConnection.errors"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:582:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:583:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,=== SSO Client Connection Errors
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:584:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Notification subject "avid.ssoClientConnection.errors"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:585:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:586:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,=====================   FNCMiddleware::slotProcessNotificationFromHelper  ===============================
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:587:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Subject name:  "avid.sendInitData.finished"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:662:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:663:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,=====================   FNCMiddleware::slotProcessNotificationFromHelper  ===============================
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:664:debug,15-d�c.-26 10:22:14,PaceAgent 
+Thread,PaceAgent::slotStartPACEAgent() - stopping PACE Agent
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:665:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Subject name:  "avid.synchronization.started"
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:666:debug,15-d�c.-26 10:22:14,PaceAgent 
+Thread,RealELFInterface::StartPACEAgent() - PACE Agent unregistered
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:667:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:668:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Synchronization started
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:669:debug,15-d�c.-26 10:22:14,Main 
+Thread,loginFinished Hiding splash screen
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:677:debug,15-d�c.-26 10:22:14,Main 
+Thread,"Marketplace" loading url-  "https://avid.com/marketplace"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:678:debug,15-d�c.-26 10:22:14,Main 
+Thread,"Marketplace" was reset
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:679:debug,15-d�c.-26 10:22:14,Main 
+Thread,AMStatusMessageArea::createMessage - created message 1 "Synchronisation du compte"
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:680:debug,15-d�c.-26 10:22:14,Main 
+Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:681:debug,15-d�c.-26 10:22:14,Main 
+Thread,AMStatusMessageArea updated state, LoginState =  "LoggedIn only" OnlineState =  "Online only" visibleTabState = 
+ ""
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:682:debug,15-d�c.-26 10:22:14,Main 
+Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:683:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,Notification subject "avid.synchronization.started"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:684:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:685:debug,15-d�c.-26 10:22:14,FNCMiddleware 
+Thread,=================================================================================================
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:804:debug,15-d�c.-26 10:22:14,Main 
+Thread,"MyProfilePage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: 
+hostingApplicationListener is not defined" 1 ""
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:805:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:806:debug,15-d�c.-26 10:22:14,Main 
+Thread,request -  
+QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:807:debug,15-d�c.-26 10:22:14,Main 
+Thread,host -  "static.cloudflareinsights.com"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:808:debug,15-d�c.-26 10:22:14,Main 
+Thread,requested by -  QUrl("https://www.avid.com/marketplace")
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:809:debug,15-d�c.-26 10:22:14,Main 
+Thread,Link version - "26.10.0.8"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:810:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:993:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:994:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:995:debug,15-d�c.-26 10:22:14,Main 
+Thread,request -  QUrl("https://www.avid.com/_next/image?url=https%3A%2F%2Fedge.sitecorecloud.io%2Favidtech-d6a2e9a9%2F
+media%2Favidcom%2Fmarketplace%2Fbanners%2Fcloudbounce.png%3Fh%3D340%26iar%3D0%26w%3D1480&w=1920&q=75")
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:996:debug,15-d�c.-26 10:22:14,Main 
+Thread,host -  "www.avid.com"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:997:debug,15-d�c.-26 10:22:14,Main 
+Thread,requested by -  QUrl("https://www.avid.com/marketplace")
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:998:debug,15-d�c.-26 10:22:14,Main 
+Thread,Link version - "26.10.0.8"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1047:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1048:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1049:debug,15-d�c.-26 10:22:14,Main 
+Thread,request -  
+QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1050:debug,15-d�c.-26 10:22:14,Main 
+Thread,host -  "static.cloudflareinsights.com"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1051:debug,15-d�c.-26 10:22:14,Main 
+Thread,requested by -  QUrl("https://my.avid.com/appman/home")
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1052:debug,15-d�c.-26 10:22:14,Main 
+Thread,Link version - "26.10.0.8"
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1053:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1421:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+  C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1422:debug,15-d�c.-26 10:22:14,Main 
+Thread,------------------------------
+> C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log:1423:debug,15-d�c.-26 10:22:14,Main 
+Thread,request -  
+QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+
+

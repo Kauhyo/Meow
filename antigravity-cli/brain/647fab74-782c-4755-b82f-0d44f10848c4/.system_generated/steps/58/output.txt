@@ -1,0 +1,28 @@
+The search for ""Pro Tools Developer Build" iLok Cloud "Managed" OR "Automatic" OR "USB" OR "Available" Avid" returned the following summary:
+If you are trying to activate or troubleshoot an Avid Pro Tools build (such as a developer build, internal engineering build, or standard release) using the **iLok License Manager**, licensing options generally fall into a few specific states depending on where your license resides and how you choose to connect it[1][2]:
+
+### 1. **iLok Cloud ("Managed" or "Automatic")**
+* **How it works:** iLok Cloud allows you to run Pro Tools without needing a physical USB dongle, provided your computer has a stable, active internet connection[3][2]. 
+* **Automatic/Managed Sessions:** In the iLok License Manager, cloud-enabled licenses can be set to start an active Cloud Session automatically when the application launches, or they can be managed manually via right-clicking the license in your account and selecting **"Open Cloud Session."** 
+* *Note:* Only one active iLok Cloud session can run a Pro Tools license per account at a time[3]. If you open Pro Tools on a second machine using the cloud, the first one will lose connection[3].
+
+### 2. **iLok USB ("USB" Key / Dongle)**
+* **How it works:** This is the traditional hardware method using a physical PACE iLok USB smart key (Gen 2 or Gen 3) plugged into your computer[4][2].
+* **Usage:** Developer builds or standard offline work environments often rely on a physical USB key because it does not require a constant internet connection[4][2]. You simply drag and drop the Pro Tools license from your account onto the physical USB icon within the iLok License Manager[4][1].
+
+### 3. **License Status: "Available"**
+* **What it means:** In the iLok License Manager dashboard, an **"Available"** license status means the license is successfully deposited in your user account, but it has **not** yet been activated to a destination (meaning it is currently sitting loose in your account, neither assigned to an active iLok Cloud session nor dragged onto a physical USB dongle)[5]. 
+* **Action required:** To use Pro Tools, you must right-click the "Available" license and activate it either by dragging it to a connected physical **USB** key or by initiating an **iLok Cloud** session[1][5].
+
+***
+
+*If you are encountering a specific error code or prompt regarding a Developer Build or license state during startup, please share the exact error text for targeted troubleshooting.*
+
+Sources:
+[1] [sweetwater.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4CW6HIIwGVEZbT-IpVHxHhQrTiD58P8aTceoTQal5eBlZVJCC5NfuVmdVko5VrRc1RTP6sZrFjjrA39B5pzy9Pw6eka7FuSArk-FDRhDBAW9fjy-7O6VzXKx75ADeBDUSJdJaALRam-DwY-cbCYnvFimMGQA4V9MTdxopcYLwC6Chd2u9FpTZV7qJ64cPilBk-o4=)
+[2] [lafilm.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-RcypPYl_9y5iJHR3TTfC9hElNDI3M9KWO41aKNBMIyzChKx8Nj6owWCa7L9QjVzgNQi8KDWeVRgIHhvSFSznrWIAB9M2GUbljFv2CW1gaEHfqngCJ4SU_1EzGJPWzywsacdATFpmR7Ixfvzr97ehbUJgCisd3SyrHP6z6fczRso4GMpG6M6jTxbUfrciqQ__)
+[3] [ctmsolutions.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUJ8HNCJ32s7pWyKb-J7uGlZcyH-cfFyYuL2AIFbL5vXFN_r-Id-m60tYLYKZl7HEtTEJ7zvPF75KCa2unkabR_c_rg7bRbqrHjDX5AsuuVFHyVJ0d9kHUV9-jnhiQdwbyvqtOhmsNNVvD9L0NzAfylNCaTOsvQckGjGNp7srKKzY_h2EMon251-JJZy5vWnUsOAn4)
+[4] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFbNOPnCut0GwG3mmmTV9-F3PtFX_is_w8RxyRUNn8tQ6OOxuHCfmqzjXeo_zVMDV_tZrOEi1-_Lor54S_9zjct2Yuu2-DcejXZnqiB73f9nfxMWIf0SjA=)
+[5] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYmR2s9OCJB17VdJKE0fpndQm57pPKh3RhNZqL3uwsugXEhx_0sS5ump1Vi7omlpR3NcF2aANYpT-QTXRL7cUXCYy9Gfe1gKPt2DjbXpQpvR8qBwo-hh7Oc8q-dPCClRXO2SM2k8fFzqz5eVTdi9NYf3wrYXTVIF2aq6MiPA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

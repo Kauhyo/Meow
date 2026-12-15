@@ -1,0 +1,232 @@
+Command exited with code 0.
+
+Command output:
+
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:14:AuthChain[0
+]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:15:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:18:    authId 
+=         0x0E840A5F Pro Limiter
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:25:    authId 
+=         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:42:AuthChain[1
+]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:43:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:46:    authId 
+=         0x0FA8FC83 Pro Expander
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:53:    authId 
+=         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:70:AuthChain[2
+]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:71:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:74:    authId 
+=         0x170B2683 Pro Compressor
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:81:    authId 
+=         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:98:AuthChain[3
+]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:99:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:102:    
+authId =         0x1C5BD538 Reverb One
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:109:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:126:AuthChain[
+4]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:127:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:130:    
+authId =         0x25E88BDC Eleven MK II
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:137:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:154:AuthChain[
+5]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:155:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:158:    
+authId =         0x2E8A519D Bomb Factory BF-3A
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:165:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:182:AuthChain[
+6]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:183:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:186:    
+authId =         0x45706D77 Reel Tape Delay
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:193:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:210:AuthChain[
+7]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:211:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:214:    
+authId =         0x49841617 Smack!
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:221:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:238:AuthChain[
+8]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:239:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:242:    
+authId =         0x4F372FCC BF Classic Compressors v4
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:249:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:266:AuthChain[
+9]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:267:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:270:    
+authId =         0x55BC6A76 X-Form
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:277:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:294:AuthChain[
+10]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:295:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:298:    
+authId =         0x5A903DE5 Reel Tape Flanger
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:305:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:322:AuthChain[
+11]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:323:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:326:    
+authId =         0x8CCB1AF4 Tel-Ray Variable Delay
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:333:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:350:AuthChain[
+12]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:351:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:354:    
+authId =         0xA2C3FB06 SoundReplacer
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:361:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:378:AuthChain[
+13]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:379:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:382:    
+authId =         0xBBC1E453 BF Moogerfooger Bundle v4
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:389:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:406:AuthChain[
+14]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:407:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:410:    
+authId =         0xBBC46B9E Reel Tape Saturation
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:417:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:434:AuthChain[
+15]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:435:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:438:    
+authId =         0xC5CCEED6 Impact
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:445:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:462:AuthChain[
+16]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:463:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:466:    
+authId =         0xC7A1D917 Focusrite d2/d3
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:473:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:490:AuthChain[
+17]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:491:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:494:    
+authId =         0xCB765EF9 BF Fairchild Bundle v4
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:501:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:518:AuthChain[
+18]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:519:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:522:    
+authId =         0xCC0027C6 JOEMEEK VC5 Meequalizer
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:529:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:546:AuthChain[
+19]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:547:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:550:    
+authId =         0xCCC2D630 Pro Multiband Dynamics
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:557:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:574:AuthChain[
+20]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:575:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:578:    
+authId =         0xD034623F JOEMEEK SC2 Compressor
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:585:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:602:AuthChain[
+21]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:603:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:606:    
+authId =         0xD4344440 BF Voce Bundle v4
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:613:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:630:AuthChain[
+22]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:631:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:634:    
+authId =         0xE40D546F BF Pultec Bundle v4
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:641:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:658:AuthChain[
+23]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:659:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:662:    
+authId =         0xF3C453A4 Pro Subharmonic
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:669:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:686:AuthChain[
+24]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:687:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:690:    
+authId =         0xF5885ADE ReVibe
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:697:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:714:AuthChain[
+25]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:715:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:718:    
+authId =         0xF7E969A7 Space
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:725:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:742:AuthChain[
+26]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:743:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:746:    
+authId =         0x50782203 HEAT
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:763:AuthChain[
+27]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:764:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:767:    
+authId =         0x8C511595 Avid Complete Plug-in Bundle
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:784:AuthChain[
+28]: Authorized
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:785:  
+locationType =     IlokCloudRemote
+.gemini\antigravity-cli\brain\647fab74-782c-4755-b82f-0d44f10848c4\.system_generated\steps\40\output.txt:788:    
+authId =         0xEDCE5222 Pro Tools Studio Subscription
+
+

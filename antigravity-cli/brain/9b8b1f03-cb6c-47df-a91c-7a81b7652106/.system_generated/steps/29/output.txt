@@ -1,0 +1,31 @@
+The search for ""Pro Tools Developer" "Plug-Ins" folder "Pro Tools" Windows "Avid" "AAX_SDK" "Developer Build"" returned the following summary:
+When developing and testing AAX plug-ins for Pro Tools on Windows using the **Avid AAX SDK** and a **Pro Tools Developer Build**[1][2]:
+
+### 1. Standard AAX Plug-In Directory (Windows)
+Normally, Pro Tools loads all commercial and production 64-bit AAX plug-ins from the shared system path[3][4]:
+```text
+C:\Program Files\Common Files\Avid\Audio\Plug-Ins\
+```
+*(Unused or disabled plug-ins can be moved to a sibling folder named `C:\Program Files\Common Files\Avid\Audio\Plug-Ins (Unused)\`[4]).*
+
+### 2. Developer Workflow & Local Plug-Ins Sibling Folder
+When working with a **Pro Tools Developer Build** (which allows you to run and debug unsigned code without full PACE production signing/notarization)[1][2]:
+* **Local Sandboxing/Testing:** Pro Tools Developer builds can be configured or run alongside a local workspace. If a local `Plug-Ins` folder is placed as a sibling to the Developer Build executable/directory, Pro Tools will restrict its scan and load exclusively from that specific folder[2]. This is a convenient developer workflow to bypass scanning the entire system's massive library of installed commercial plug-ins during rapid iteration[2].
+
+### 3. Clearing the Plug-In Cache for Rescanning
+Pro Tools does not feature an in-app "Rescan Plug-Ins" button[4]. If you compile a new binary build of your `.aaxplugin` and replace it in the target directory, Pro Tools will often load cached data unless you clear it[2][4]. 
+
+For modern Pro Tools versions, clear or delete individual cache files located in[4]:
+```text
+C:\Users\Public\Pro Tools\AAXPlugInCache\
+```
+*(Delete the corresponding `.plugincache` file for your plug-in so that the Developer Build forces a fresh scan upon its next launch[5][4]).*
+
+Sources:
+[1] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGume5A0WauJl19lXSM1ebyIb6fphSKIzyKFGgOkFUxz8daxz-WssEQFhNiU8Am7MU-adBVacD8Us0RL6BSpkB-IVUQpbbhcbRJ0UECpEv1S3TXeOs=)
+[2] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE44ghV3Q3eF-_v56Tn9ic0JodovHjCv02fYV1Z8Yexyq30nkRt1Sham10vwNRmyGzXMX5MyQOqb-6KM1ZAzseJGC1JT_M8F8vCeFAq58SVyJY3EWa3wOEKEq2PnI-ooQdkvgL158P9i1UEyHGqKT1bexPr06lJFhKObTLi4nIvY5PZrgwGumwX3wcx)
+[3] [sweetwater.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExoAgescbI5t-G57_awlr3ukpmIjJ-xAddHjKVjG1Pib_Zp7efwdHtZU8BebHWxcw4RfxUwRvaOihJnPmx-L3OQlIisT86FIXXU1sbJfN5efNJ0rdHrgzymKkWs6JG-ejKyN0LbkTPy-mrpdhwWFrh8wLr1QB-TYvkQgzZOoCOlOA4ow3W2sO0bg==)
+[4] [sonisto.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1KtoSmQv4uICh_FOO0en4a9Jze4Dc6HqAZwK137ibFAMalpPZPF3YV49cHm5nnGk47hcqtd4WVwwnMPFVrhhp19uApV3w_mQG3TjBTqjKZyQHBI5h7EOleDXGEmfcLfAxVcWwTf8I)
+[5] [sonisto.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH1KtoSmQv4uICh_FOO0en4a9Jze4Dc6HqAZwK137ibFAMalpPZPF3YV49cHm5nnGk47hcqtd4WVwwnMPFVrhhp19uApV3w_mQG3TjBTqjKZyQHBI5h7EOleDXGEmfcLfAxVcWwTf8I)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,34 @@
+The search for ""Pro Tools Developer Build" "iLok" activate cloud OR USB Avid developer" returned the following summary:
+If you are working with an **Avid Pro Tools Developer Build** or evaluating toolkits via the **Avid Developer program**[1], managing your licensing and activations via iLok follows the standard PACE/Avid framework, though developer or internal engineering builds sometimes have specific constraints. 
+
+Depending on what you are trying to achieve with your activation, here is how **iLok Cloud** versus **iLok USB** functions for Pro Tools:
+
+### 1. iLok USB Key (Local / Offline Activation)
+* **Best for:** Isolated developer machines, offline testing environments, or running specific perpetual/internal developer licenses that require zero internet dependency[2].
+* **How to activate:** 
+  1. Open the **iLok License Manager** application on your machine[3].
+  2. Log in to your iLok account[4].
+  3. Drag and drop the available Pro Tools / developer license directly onto the icon of your physical USB iLok plugged into the computer[5].
+
+### 2. iLok Cloud (Online Activation)
+* **Best for:** Flexibility, modern workstation switching, and environments with a stable, permanent internet connection[6].
+* **How to activate:**
+  1. Open **iLok License Manager**[3].
+  2. Go to the top menu and select **File > Open Your Cloud Session** (note that only one active cloud session can run per iLok user account at a time)[6][3].
+  3. Drag your Pro Tools license into your active **iLok Cloud Session** container[3], or right-click the license and choose **Activate** (selecting your cloud session as the destination).
+* *Requirements:* Requires a continuous internet connection. If connectivity drops for more than a few minutes, Pro Tools will prompt you for a valid license state[6].
+
+### Considerations for Developer / Special Builds:
+* **Account Linking:** Ensure your iLok user ID is correctly linked to your Avid Master Account / Avid Developer portal profile so that evaluation licenses or specialized builds deposit correctly to the right container[4][7].
+* **Cloud Compatibility:** While standard retail Pro Tools builds fully support iLok Cloud[6], specialized internal engineering or pre-release developer builds may occasionally enforce specific security policies (such as requiring a physical USB iLok or a dedicated developer dongle tier). If an iLok Cloud session throws an error on a custom build, check with your Avid representative or internal engineering lead to ensure the build flag supports cloud-Enabled PACE signatures.
+
+Sources:
+[1] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtNldae9JfXAmCceJ2JS9HYwH0T0b_RfdRY4U9JzkwUyNXRj255hsK5XM3pgWcVupUN_gSomsWacuqEkPBBzhipY36pG5bRGfw1WCW5wVGip0=)
+[2] [lafilm.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFR4u4EQn1qDciSnT60l_z3sw6keL7jlQyxY7hvi_ypd-uIvsTI0uBWmjmP4WR0N54XGLT4F9DeOH9WJzmaL4OLdorgFZkhj2uaQRseIrTBwIBjz-4iwFKtMjQi9shpk3pXkOuVTA4pC8BfcnhFUwyJ-WaiSJJsuUaoZRhFtoWN0qeDB3FRFf7NHQEjf1bnWbW2tw==)
+[3] [sweetwater.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFqCIvDCFweNgYvsyXUvGE5to9OfbtogPg33DEfi1DbWgeD_cUz7jIr6mDb8sXXFZMejogTZevH0dvGihP06dx7nWwqGiIa3BtnE-6WqwEFS2d24uLT-uvhBB2lvAuYRpYYDf-LoLaIY1Vyqrpy5McIpMT6mDCIVHe5qSWQiYeLosx6CgRapa8tUQRhCI-obpIgJ3Qt)
+[4] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEQiKcctNETNnVc0HztT6b0YgOnq15TLgwh5HhBRfOpokzS4y_1iSlkIYf2c41CDAgGqYuTT73MIxcqy773QZRA6TmR6AxAserT0M5AcgO7jpoWAHvd5k=)
+[5] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGee4ftAX4ML8P_B84oDw9Sh0TcygBTzCnl-_7nPHuK48kY0wlM_b6a5shLQfUe3jGrw1Y7B-Yr_R37N35HwdjeZSXC7lrnaJEjEOTRzW0xOB89SjtizCvY)
+[6] [ctmsolutions.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsPeW8UxFR2_npfuLBi5SXVWlB-ilBWLTOiw4gT_hDTM2_d7XcjFOL79fn4A4wW9xkB5XIcdo_qDicgkvQIzJkyuVuvF5oUlCQC7QPOvTPPtIi6XeFgZfYPFD5EEsSN6MHDR3LoHF4ZlJU1ZvefDWY-bSKtKfBoHs96nm3b1jMvJqK9B70ZuH-nMfLDckfp0pONYWPSw==)
+[7] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFVGepD36KhYKKqJTNYsmZsd8PWtnoinABESRgUeMCFreoo52VuGoIwnnmvMr3-7S9U9pIPwF6O-e3pyHvGbPPLDkZY0Muq2X2oASXu_ErKCNeStC8jqu4O08yQfb1WwD80)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                          
+--------                                                                                          
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Audio and MIDI Plugins Guide.pdf          
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Online Documentation.url                  
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Online Read Me and Release Information.url
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Pro Tools Quick Reference Guide.pdf       
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Pro Tools Reference Guide.pdf             
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Pro Tools Shortcuts.pdf                   
+C:\Program Files\Avid\Pro Tools Developer\Documentation\Using Pro Tools Sketch Guide.pdf          
+C:\Program Files\Avid\Pro Tools Developer\Documentation\What's New in Pro Tools 2026.4.pdf        
+
+

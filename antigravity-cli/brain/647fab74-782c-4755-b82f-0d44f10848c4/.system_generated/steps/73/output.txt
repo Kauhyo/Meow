@@ -1,0 +1,24 @@
+The search for ""Guest Cloud" iLok License Manager red icon open cloud session" returned the following summary:
+In the **iLok License Manager**, seeing a **red icon** next to a cloud session labeled **"Guest iLok Cloud open on this computer"** means that an iLok Cloud session is currently active on your machine, but **the owner of the session is not the iLok account currently signed into the application**[1]. 
+
+Here is a breakdown of what this means and how to handle it:
+
+### What does "Guest Cloud" mean?
+* **Another User's Session:** Someone else (or a different iLok account) previously opened an iLok Cloud session on this computer, and that session is still active[1]. 
+* **The Red Indicator:** iLok uses color-coded icons in the left-hand location list to differentiate your own hardware/cloud sessions from foreign or guest sessions[1]. A red/guest cloud icon alerts you that the active cloud container doesn't belong to the user profile currently logged into the License Manager interface.
+
+### How to fix or clear it:
+1. **Close the Guest Cloud Session:** 
+   * If you have access to the menu, go to the top menu bar, click on **File**, and select **Close Cloud Session** (or right-click the cloud session in the left-hand sidebar and choose close/sign out).
+2. **Sign in to Your Own Account:**
+   * Make sure you sign out of the current account (click the drop-down arrow next to your account ID at the top left[2]) and sign back in with your correct credentials[3].
+3. **Open Your Own Cloud Session:**
+   * Once the guest session is closed and you are logged into your proper account, you can open your own cloud session by going to **File > Open Your Cloud Session** (if required by your software plugins)[3][4].
+
+Sources:
+[1] [ilok.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFderDO5fRY0rH2qKSdl7JsG-UCeGFaESgAt8A-XAOQjvm6pixn48GuUTTS-k3Q4pBgfDVhyuOKRXqEIGp99F-U57A6DGfP8jHx9Vnd4F5gJhvqSvHacOmq)
+[2] [ilok.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEzlIxpyq9lucQsXZ5cGONxZHAWE7zGG_MCbe4e8AEIHO9kJ-95n3PffBARnpoAiAjwbKd-sAbmvqOURgs7MhTR2ScsI8qzGVpiD33a6-EPIU36aei9e2pt)
+[3] [sonnox.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRSeWpQuWv3xcqPNM7iQSYFRi-TsNysKGKkF_iv3YI_scrmGMSpTn7FKWlI0-2jLbp7cJRYsxdCZUN5EXedQKdvjvTDR-PeTlvaFLZEwgikSjCNXpM68S-28Fm4in1OZsb0m-EoKT1JCM6i0RvIRRigJppkVxfMOSiD-0k-1hv3NaqTyCtMvGDGViV_1nJaMBt9A==)
+[4] [mystrikingly.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnw2Po13Dt5iRGuTd_SRilkfEXrAyPLWcQRL9zyhD3kQLjbLSzCSYaBt5vq60AFqLbMxgCztyoMOB-VTqdZM3-GLN4ey57TlKQBJAyWr06NlCnypdcSHodiJeNyILi4OqP-8MnA3Z0hQnUlOuvmcmay3i-HjU92BrrVbko_FI31bMI1kRHTf8=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

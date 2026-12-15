@@ -1,0 +1,63 @@
+Command exited with code 0.
+
+Command output:
+warning,15-d�c.-26 10:22:12,Main Thread,QtWebEngine::initialize() called with QCoreApplication object already created and should be call before. This is depreciated and may fail in the future.
+warning,15-d�c.-26 10:22:12,Main Thread,QLayout: Attempting to add QLayout "" to AMOptionsButton "", which already has a layout
+warning,15-d�c.-26 10:22:12,Main Thread,QLayout::addChildLayout: layout "" already has a parent
+warning,15-d�c.-26 10:22:12,Main Thread,QLayout: Attempting to add QLayout "" to AMTabBar "wTabBar", which already has a layout
+debug,15-d�c.-26 10:22:12,AppController Thread,File changed "C:/Program Files/Common Files/Avid/CustomDataAppMan/Pro Tools.xml"
+debug,15-d�c.-26 10:22:12,AppController Thread,AMPersistentParser:: trying to parse "C:/Program Files/Common Files/Avid/CustomDataAppMan/Pro Tools.xml" 1
+debug,15-d�c.-26 10:22:12,AppController Thread,ProductDefinitionCache::file added to watchlist -  true "C:/Program Files/Common Files/Avid/CustomDataAppMan/Pro Tools.xml"
+debug,15-d�c.-26 10:22:12,AppController Thread,AppController::Initialize_Part1 StartPaceReaderThread start
+debug,15-d�c.-26 10:22:12,AppController Thread,AppController::Initialize_Part1 StartPaceAgentThread start
+debug,15-d�c.-26 10:22:12,PaceReader Thread,PaceLicenseReader::readPaceProductLicInfo() - prodDef: "Pro Tools 12"
+debug,15-d�c.-26 10:22:12,PaceReader Thread,Constructor Start : RealELFInterface()
+debug,15-d�c.-26 10:22:12,PaceReader Thread,Constructor End   : RealELFInterface()
+debug,15-d�c.-26 10:22:12,Main Thread,Trying to add license -  "Pro Tools"
+debug,15-d�c.-26 10:22:12,Main Thread,license not created yet - "Pro Tools" will be added when app definition is created
+debug,15-d�c.-26 10:22:13,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:22:13,Main Thread,Not found product associated with license info, will add it when item is added "Pro Tools"
+debug,15-d�c.-26 10:22:13,EmbeddedHelper Thread,AMHelper::initCloudLicensingManager
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Cloud Client Services                        Product Code: {C5A79F18-4DFD-AA65-2903-591F051AE847}     FNC Version: 1.0             Category: Plugins/Services        Always Refreshable: 0    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Forte for Pro Tools                          Product Code: {A0FC4A5E-06DB-4DCA-A81A-774DD516CFA5}     FNC Version: 1.0             Category: Plugins/PT              Always Refreshable: 1    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Pro Tools Speech To Text Engine              Product Code: {19369DA3-57A6-4D5F-98F5-026FAF8E0CAB}     FNC Version: 1.0             Category: Plugins/Services        Always Refreshable: 1    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Pro Tools Stem Separator                     Product Code: {671D6C46-DAB6-4A49-BCF6-20A7B2997F0B}     FNC Version: 1.0             Category: Plugins/PT              Always Refreshable: 1    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: BLEASS Arpeggiator for Pro Tools             Product Code: {003612FA-047B-4129-BE16-F38F73FE7D91}     FNC Version: 1.0             Category: Plugins/PT              Always Refreshable: 1    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Pro Tools                                    Product Code: {C5A79F18-4DFD-AA65-2903-591FED65FC61}     FNC Version: 12.0.0          Category: Artist Suite            Always Refreshable: 0    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Pro Tools | First                            Product Code: {C5A79F18-4DFD-AA65-2903-591FC052B7BA}     FNC Version: 12.0.0          Category: Artist Suite            Always Refreshable: 0    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Media Composer | Cloud VM                    Product Code: {C5A79F18-4DFD-AA65-2903-591F31F07554}     FNC Version: 1.0             Category: Artist Suite            Always Refreshable: 0    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Acoustica Essentials for Pro Tools           Product Code: {6D6502CB-B0CD-4584-97B3-12C6639CB8FF}     FNC Version: 1.0             Category: Plugins/PT              Always Refreshable: 1    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,"=====   FNC Dsp Name: Space                                        Product Code: {C5A79F18-4DFD-AA65-2903-591FE8B3EE3E}     FNC Version: 12.1.0          Category: Plugins/PT              Always Refreshable: 0    "
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread, ** INIT IN APPS TAB **  "Pro Tools"
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,Subject name:  "avid.ssoClientConnection.errors"
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,=== SSO Client Connection Errors
+debug,15-d�c.-26 10:22:14,FNCMiddleware Thread,Notification subject "avid.ssoClientConnection.errors"
+debug,15-d�c.-26 10:22:14,Main Thread,::AddApplication "Pro Tools" "Pro Tools" () false
+debug,15-d�c.-26 10:22:14,Main Thread,SetAppDefinition  "Pro Tools" "Pro Tools"   Debug Id =  "CreateAppDefFromProdDef 10-22-14" "Artist Suite" artistSuite
+debug,15-d�c.-26 10:22:14,Main Thread,Successfully added license -  "Pro Tools"
+debug,15-d�c.-26 10:22:14,Main Thread,this is PACE license
+debug,15-d�c.-26 10:22:14,Main Thread,found product in License Pace Product License Info List 0
+debug,15-d�c.-26 10:22:14,PaceAgent Thread,PaceAgent::slotStartPACEAgent() - stopping PACE Agent
+debug,15-d�c.-26 10:22:14,PaceAgent Thread,RealELFInterface::StartPACEAgent() - PACE Agent unregistered
+debug,15-d�c.-26 10:22:14,Main Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+debug,15-d�c.-26 10:22:14,Main Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+debug,15-d�c.-26 10:22:14,Main Thread,"HomePage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: hostingApplicationListener is not defined" 1 ""
+warning,15-d�c.-26 10:22:14,FNCMiddleware Thread,**************** QUERY RETURNED NO RESULTS!!! ***********************************
+debug,15-d�c.-26 10:22:14,Main Thread,"MarketplacePage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: hostingApplicationListener is not defined" 1 ""
+debug,15-d�c.-26 10:22:14,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:14,Main Thread,"MyProfilePage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: hostingApplicationListener is not defined" 1 ""
+debug,15-d�c.-26 10:22:14,Main Thread,request -  QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+debug,15-d�c.-26 10:22:14,Main Thread,host -  "static.cloudflareinsights.com"
+debug,15-d�c.-26 10:22:14,Main Thread,"ContentDropPage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: hostingApplicationListener is not defined" 1 ""
+debug,15-d�c.-26 10:22:14,Main Thread,request -  QUrl("https://www.avid.com/_next/image?url=https%3A%2F%2Fedge.sitecorecloud.io%2Favidtech-d6a2e9a9%2Fmedia%2Favidcom%2Fmarketplace%2Fbanners%2Fcloudbounce.png%3Fh%3D340%26iar%3D0%26w%3D1480&w=1920&q=75")
+debug,15-d�c.-26 10:22:14,Main Thread,request -  QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+debug,15-d�c.-26 10:22:14,Main Thread,host -  "static.cloudflareinsights.com"
+debug,15-d�c.-26 10:22:14,Main Thread,"MarketplacePage" got console message QWebEnginePage::WarningMessageLevel "Warning: fragment with name NavigationItemBaseFields already exists.\ngraphql-tag enforces all fragment names across your application to be unique; read more about\nthis in the docs: http://dev.apollodata.com/core/fragments.html#unique-names" 106 "https://www.avid.com/_next/static/chunks/2901-9f4d06343ab9f9ef.js"
+debug,15-d�c.-26 10:22:14,Main Thread,"MarketplacePage" got console message QWebEnginePage::WarningMessageLevel "Warning: fragment with name NavigationColumnFields already exists.\ngraphql-tag enforces all fragment names across your application to be unique; read more about\nthis in the docs: http://dev.apollodata.com/core/fragments.html#unique-names" 106 "https://www.avid.com/_next/static/chunks/2901-9f4d06343ab9f9ef.js"
+debug,15-d�c.-26 10:22:14,Main Thread,request -  QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+debug,15-d�c.-26 10:22:14,Main Thread,host -  "static.cloudflareinsights.com"
+debug,15-d�c.-26 10:22:14,Main Thread,"ContentDropPage" got console message QWebEnginePage::WarningMessageLevel "Deprecated API for given entry type." 1 "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+debug,15-d�c.-26 10:22:14,Main Thread,"HomePage" got console message QWebEnginePage::WarningMessageLevel "Deprecated API for given entry type." 1 "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+debug,15-d�c.-26 10:22:14,Main Thread,"MarketplacePage" got console message QWebEnginePage::WarningMessageLevel "Deprecated API for given entry type." 1 "https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092"
+debug,15-d�c.-26 10:22:15,Main Thread,request -  QUrl("https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092")
+debug,15-d�c.-26 10:22:15,Main Thread,host -  "static.cloudflareinsights.com"

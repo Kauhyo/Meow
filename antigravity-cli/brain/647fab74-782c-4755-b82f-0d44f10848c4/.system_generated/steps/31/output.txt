@@ -1,0 +1,117 @@
+Duration: 8s
+Command exited with code 0.
+
+Command output:
+=== DLLs PRO TOOLS vs PRO TOOLS DEVELOPER ===
+PT:     ProTools.exe                   2026-11-10 00:13  v=26.11.1.270
+PT:     ProToolsUserSetup.exe          2026-11-09 23:47  v=1.1.0.0
+PT:     ProToolsApp_Resource404.dll    2026-11-09 21:19  v=26.11.1.270
+PT:     ProToolsApp_Resource407.dll    2026-11-09 21:20  v=26.11.1.270
+PT:     ProToolsApp_Resource40C.dll    2026-11-09 21:19  v=26.11.1.270
+PT:     ProToolsApp_Resource411.dll    2026-11-09 21:19  v=26.11.1.270
+PT:     ProToolsApp_Resource412.dll    2026-11-09 21:19  v=26.11.1.270
+PT:     ProToolsApp_Resource804.dll    2026-11-09 21:19  v=26.11.1.270
+PT:     ProToolsApp_ResourceC0A.dll    2026-11-09 21:20  v=26.11.1.270
+PT:     ProToolsInterplayOption.dll    2026-11-09 21:18  v=26.11.1.270
+PT:     ProToolsWebServices.dll        2026-11-09 20:55  v=10.0.0.3
+PT:     ProTools_Blue.dll              2026-11-10 00:13  v=26.11.1.270
+PT:     ProTools_Green.dll             2026-11-10 00:14  v=26.11.1.270
+PT:     ProTools_Indigo.dll            2026-11-10 00:14  v=26.11.1.270
+PT:     ProTools_Red.dll               2026-11-10 00:14  v=26.11.1.270
+PT:     ProTools_Resource404.dll       2026-11-09 21:18  v=26.11.1.270
+PT:     ProTools_Resource407.dll       2026-11-09 21:18  v=26.11.1.270
+PT:     ProTools_Resource40C.dll       2026-11-09 21:18  v=26.11.1.270
+PT:     ProTools_Resource411.dll       2026-11-09 21:16  v=26.11.1.270
+PT:     ProTools_Resource412.dll       2026-11-09 21:17  v=26.11.1.270
+PT:     ProTools_Resource804.dll       2026-11-09 21:17  v=26.11.1.270
+PT:     ProTools_ResourceC0A.dll       2026-11-09 21:19  v=26.11.1.270
+PT Dev: ProTools.exe                   2026-04-21 18:17  v=26.4.0.5"
+PT Dev: ProToolsUserSetup.exe          2026-04-21 15:40  v=1.1.0.0
+PT Dev: ProToolsApp_Resource404.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsApp_Resource407.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsApp_Resource40C.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsApp_Resource411.dll    2026-04-21 15:40  v=26.4.0.5"
+PT Dev: ProToolsApp_Resource412.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsApp_Resource804.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsApp_ResourceC0A.dll    2026-04-21 15:41  v=26.4.0.5"
+PT Dev: ProToolsInterplayOption.dll    2026-04-21 15:36  v=2, 5, 0, 0
+PT Dev: ProToolsWebServices.dll        2026-04-21 15:23  v=10.0.0.3
+PT Dev: ProTools_Orange.dll            2026-04-21 18:17  v=26.4.0.5"
+PT Dev: ProTools_Resource404.dll       2026-04-21 15:58  v=26.4.0.5"
+PT Dev: ProTools_Resource407.dll       2026-04-21 15:58  v=26.4.0.5"
+PT Dev: ProTools_Resource40C.dll       2026-04-21 15:58  v=26.4.0.5"
+PT Dev: ProTools_Resource411.dll       2026-04-21 15:57  v=26.4.0.5"
+PT Dev: ProTools_Resource412.dll       2026-04-21 15:57  v=26.4.0.5"
+PT Dev: ProTools_Resource804.dll       2026-04-21 15:58  v=26.4.0.5"
+PT Dev: ProTools_ResourceC0A.dll       2026-04-21 15:59  v=26.4.0.5"
+=== LOGS AVID LINK & PACE ===
+--- C:\ProgramData\PACE\Eden ---
+
+FullName                                                    LastWriteTime       Length  
+--------                                                    -------------       ------  
+C:\ProgramData\PACE\Eden\LdLogs                             15/12/2026 10:17:40         
+C:\ProgramData\PACE\Eden\com.paceap.eden.clientdb.v1.01.sdb 15/12/2026 10:22:22 12513280
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000000.txt            25/11/2026 09:54:07 6780458 
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000001.txt            25/11/2026 10:27:25 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000002.txt            25/11/2026 14:55:34 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000003.txt            26/11/2026 10:48:15 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000004.txt            26/11/2026 16:04:34 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000005.txt            30/11/2026 10:53:31 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000006.txt            30/11/2026 11:16:56 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000007.txt            01/12/2026 16:43:51 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000008.txt            02/12/2026 13:51:17 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000009.txt            03/12/2026 10:57:27 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000010.txt            03/12/2026 14:51:24 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000011.txt            07/12/2026 10:56:50 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000012.txt            08/12/2026 23:06:11 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000013.txt            09/12/2026 18:01:09 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000014.txt            09/12/2026 23:10:50 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000015.txt            10/12/2026 17:52:43 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000016.txt            10/12/2026 18:54:54 186     
+C:\ProgramData\PACE\Eden\LdLogs\LdLog_000017.txt            11/12/2026 15:46:35 470     
+
+
+--- C:\Users\brazi\AppData\Local\Avid\Avid Link ---
+
+FullName                                                                                       LastWriteTime       Leng
+                                                                                                                   th  
+--------                                                                                       -------------       ----
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache                                              25/11/2026 08:28:11     
+C:\Users\brazi\AppData\Local\Avid\Avid Link\QtWebEngine                                        25/11/2026 08:28:10     
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine                                  25/11/2026 08:28:11     
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link                25/11/2026 08:28:11     
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache          15/12/2026 10:22:15     
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\data_0   15/12/2026 10:21:45 4...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\data_1   15/12/2026 10:21:45 2...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\data_2   15/12/2026 10:21:43 1...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\data_3   15/12/2026 10:21:43 4...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000002 25/11/2026 08:28:13 6...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000003 25/11/2026 08:28:13 2...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000009 25/11/2026 08:28:14 2...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_00000a 25/11/2026 08:28:14 3...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_00000b 25/11/2026 08:28:14 6...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_00000c 25/11/2026 08:28:14 3...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_00000d 25/11/2026 08:28:14 9...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000010 25/11/2026 08:28:14 1...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000011 25/11/2026 08:28:14 5...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000012 25/11/2026 08:28:14 1...
+C:\Users\brazi\AppData\Local\Avid\Avid Link\cache\QtWebEngine\storage-Avid Link\Cache\f_000013 25/11/2026 08:28:14 5...
+
+
+--- C:\ProgramData\Avid\Licenses ---
+
+FullName                                LastWriteTime       Length
+--------                                -------------       ------
+C:\ProgramData\Avid\Licenses\FTF        15/12/2026 10:22:12       
+C:\ProgramData\Avid\Licenses\Pro_Editor 15/12/2026 10:22:12       
+
+
+--- C:\Program Files\Avid\Licenses ---
+
+FullName                                                                 LastWriteTime       Length 
+--------                                                                 -------------       ------ 
+C:\Program Files\Avid\Licenses\Avid                                      25/11/2026 08:27:57        
+C:\Program Files\Avid\Licenses\Avid\Avid Application Manager             25/11/2026 08:27:57        
+C:\Program Files\Avid\Licenses\Avid\Avid Application Manager\LICENSE.pdf 24/10/2026 23:53:06 3224947
+
+

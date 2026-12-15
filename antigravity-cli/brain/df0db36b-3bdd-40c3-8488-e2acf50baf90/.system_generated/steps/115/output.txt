@@ -1,0 +1,18 @@
+Task: df0db36b-3bdd-40c3-8488-e2acf50baf90/task-111
+Status: RUNNING
+Log: file:///C:/Users/brazi/.gemini/antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/tasks/task-111.log
+Log output:
+<truncated 11 lines>
+ code en cours
+  Fin de la génération du code
+  MeowEq_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.dll
+          1 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\\MeowEq.vst3\Contents\Resources\moduleinfo.json""
+=== BUILD AAX : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.exp
+  Génération de code en cours
+
+Last progress: 1m15s ago

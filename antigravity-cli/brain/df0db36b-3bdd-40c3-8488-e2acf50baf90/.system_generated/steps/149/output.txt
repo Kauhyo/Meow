@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+6fd2797 Sync mÃ©moire Antigravity (2026-12-15 11:56)
+ba8ebc7 Sync mÃ©moire Antigravity (2026-12-15 10:16)
+f339396 Sync mÃ©moire Antigravity (2026-12-11 15:45)
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript/00000002.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript_full.jsonl
+?? antigravity-cli/brain/0098b3e7-9568-465f-b30d-5e5ae22bb2e6/
+?? antigravity-cli/brain/06078f46-ba38-45df-a07a-dfcdd4cfe4f6/
+?? antigravity-cli/brain/0ec53b7b-8d06-4c37-b99b-2aa8372a8707/
+?? antigravity-cli/brain/14d0be16-41c9-44ca-aa5f-ca8c4edf27d4/
+?? antigravity-cli/brain/269cea7a-0b55-45f2-af0f-d4e8ac810844/
+?? antigravity-cli/brain/2c820d8a-863a-4990-9fd5-f0386ee738be/
+?? antigravity-cli/brain/31ab8d25-f412-49bc-87a8-b1fade38fa26/
+?? antigravity-cli/brain/42b872cc-b6b8-453c-aa30-9958ae92db96/
+?? antigravity-cli/brain/553ae077-2b70-4294-ba9a-91b360168878/
+?? antigravity-cli/brain/5ba552de-e6c9-4c95-b6ff-101af0932f1b/
+?? antigravity-cli/brain/647fab74-782c-4755-b82f-0d44f10848c4/
+?? antigravity-cli/brain/6e6bdb5e-71ea-4ffd-a63b-e76166b2e4eb/
+?? antigravity-cli/brain/71a6727f-24ec-41d6-9612-1cde0b8f78ae/
+?? antigravity-cli/brain/7675f3c4-8b4c-4bcf-896e-891b3eaa7065/
+?? antigravity-cli/brain/7c40d475-4f8e-4ff9-9d8a-99008f2e1cda/
+?? antigravity-cli/brain/8df8190e-0fd2-4847-9a9d-467434d5d282/
+?? antigravity-cli/brain/90dae30e-607f-44bf-9f8f-2a2bf6f79c00/
+?? antigravity-cli/brain/97ae016b-daf5-45fd-a65f-9de8fc8f8f62/
+?? antigravity-cli/brain/9b8b1f03-cb6c-47df-a91c-7a81b7652106/
+?? antigravity-cli/brain/c62a0e94-96d9-4e2a-add3-ce6fabe6bf0a/
+?? antigravity-cli/brain/d61ec207-7efd-4cb5-b392-bd13fd151491/
+?? antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/steps/147/
+?? antigravity-cli/brain/e1dc7944-c5e0-4aca-a9e8-477144b6dbd2/
+?? antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/

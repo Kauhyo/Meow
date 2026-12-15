@@ -1,0 +1,73 @@
+Command exited with code 0.
+
+Command output:
+debug,15-déc.-26 10:22:14,Main Thread,slotshowpopup "" ()
+debug,15-déc.-26 10:22:14,Main Thread,found product in License Product Definition List - items count -  0
+debug,15-déc.-26 10:22:14,Main Thread,Successfully added license -  "Pro Tools"
+debug,15-déc.-26 10:22:14,Main Thread,this is PACE license
+debug,15-déc.-26 10:22:14,Main Thread,Items left in missing license list:
+debug,15-déc.-26 10:22:14,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-déc.-26 10:22:14,Main Thread,found product in License Pace Product License Info List 0
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: nSSOE  (Notification: SSO Client Connection)"
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: nOS  (Notification: entitlement Server State)"
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,"Marketplace" loading url-  "https://avid.com/marketplace"
+debug,15-déc.-26 10:22:14,Main Thread,"MyProfile" loading url-  "https://my.avid.com/appman"
+debug,15-déc.-26 10:22:14,Main Thread,"ContentDrop" loading url-  "https://my.avid.com/appman/customcontent"
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,AMStatusMessageArea updated state, LoginState =  "LoggedIn only" OnlineState =  "Online only" visibleTabState =  ""
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: (nLI)  ((... User is 'Signed In'))"
+debug,15-déc.-26 10:22:14,Main Thread,>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>>
+debug,15-déc.-26 10:22:14,Main Thread,
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,=====================   FNCMiddleware::slotProcessNotificationFromHelper  ===============================
+debug,15-déc.-26 10:22:14,PaceAgent Thread,PaceAgent::slotStartPACEAgent() - stopping PACE Agent
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,Subject name:  "avid.synchronization.started"
+debug,15-déc.-26 10:22:14,PaceAgent Thread,RealELFInterface::StartPACEAgent() - PACE Agent unregistered
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,Synchronization started
+debug,15-déc.-26 10:22:14,Main Thread,loginFinished Hiding splash screen
+debug,15-déc.-26 10:22:14,Main Thread,AMAccountContentFallBackScheme :: AccountTab state changed to "getting subscription data visible"
+debug,15-déc.-26 10:22:14,Main Thread,"MyProfile" loading url-  "https://my.avid.com/appman"
+debug,15-déc.-26 10:22:14,Main Thread,"MyProfile" was reset
+debug,15-déc.-26 10:22:14,Main Thread,"Home" loading url-  "https://my.avid.com/appman/home"
+debug,15-déc.-26 10:22:14,Main Thread,"Home" was reset
+debug,15-déc.-26 10:22:14,Main Thread,"ContentDrop" loading url-  "https://my.avid.com/appman/customcontent"
+debug,15-déc.-26 10:22:14,Main Thread,"ContentDrop" was reset
+debug,15-déc.-26 10:22:14,Main Thread,"Marketplace" loading url-  "https://avid.com/marketplace"
+debug,15-déc.-26 10:22:14,Main Thread,"Marketplace" was reset
+debug,15-déc.-26 10:22:14,Main Thread,AMStatusMessageArea::createMessage - created message 1 "Synchronisation du compte"
+debug,15-déc.-26 10:22:14,Main Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+debug,15-déc.-26 10:22:14,Main Thread,AMStatusMessageArea updated state, LoginState =  "LoggedIn only" OnlineState =  "Online only" visibleTabState =  ""
+debug,15-déc.-26 10:22:14,Main Thread,active message theme 20 is critical false is warning true title = "Synchronisation du compte" 0
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,Notification subject "avid.synchronization.started"
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,=================================================================================================
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,"Checking AvidAppManHelper Process for FNC updates.  Iteration: 1"
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,------------- Get FNC Raw Update Info From AvidAppManHelper Process -------------
+debug,15-déc.-26 10:22:14,OnlineStateChecker Thread,slotOnlineStateChanged:: timer reset, next scan in  15000
+debug,15-déc.-26 10:22:14,OnlineStateChecker Thread,slotOnlineStateChanged skip very frequent online state updates
+debug,15-déc.-26 10:22:14,FNCMiddleware Thread,sendMessage sending  "fnc.product.updateInfo.list" message via embedded helper
+debug,15-déc.-26 10:22:14,EmbeddedHelper Thread,LocalSocketClient::sendNotificationMessage "fnc.product.updateInfo.list"
+debug,15-déc.-26 10:22:14,EmbeddedHelper Thread,LocalSocketClient::sendXmlRequest "fnc.product.updateInfo.list"
+debug,15-déc.-26 10:22:14,Communication Manager Thread,tools::services::xml::XmlRequestHandlerWorker::XmlRequestHandlerWorker "fnc.product.updateInfo.list"
+debug,15-déc.-26 10:22:14,Communication Manager Thread,IncomingMessageHandler::onXmlRequestReceived - adds worker to thread pool
+debug,15-déc.-26 10:22:14,Thread (pooled),tools::services::xml::XmlRequestHandlerWorker::run
+debug,15-déc.-26 10:22:14,Thread (pooled),tools::services::xml::XmlRequestHandlerWorker::handleRequest "fnc.product.updateInfo.list"
+debug,15-déc.-26 10:22:14,Main Thread,"HomePage" got console message QWebEnginePage::WarningMessageLevel "ReferenceError: hostingApplicationListener is not defined" 1 ""
+debug,15-déc.-26 10:22:14,Main Thread,------------------------------
+debug,15-déc.-26 10:22:14,Main Thread,"HomePage" QUrl("https://my.avid.com/appman/home")  requested
+debug,15-déc.-26 10:22:14,Main Thread,------------------------------
+debug,15-déc.-26 10:22:14,Main Thread,------------------------------

@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+
+Name               LinkType Target                                                                                     
+----               -------- ------                                                                                     
+MeowComp.aaxplugin Junction {C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\Me...
+MeowEq.aaxplugin   Junction {C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\Meow...
+
+

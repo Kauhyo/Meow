@@ -1,0 +1,13 @@
+Duration: 26s
+Command exited with code 1.
+
+Command output:
+=== BUILD SHARED CODE : MeowLimiter ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Source\PluginProcessor.cpp(118,18): error C2039: 'setSkewFactorFromMidPoint' n'est pas membre de 'juce::NormalisableRange<float>' [C:\Users\brazi\Documents\vstmoijuce\MeowLimiter\Builds\VisualStudio2026\MeowLimiter_SharedCode.vcxproj]
+      C:\Users\brazi\Documents\JUCE 2\JUCE\modules\juce_core\maths\juce_NormalisableRange.h(51,7):
+      voir la déclaration de 'juce::NormalisableRange<float>'
+  

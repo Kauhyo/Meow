@@ -1,0 +1,23 @@
+Command exited with code 0.
+
+Command output:
+=== SERVICES PACE / ILOK / AVID ===
+
+Name                 DisplayName                             Status StartType
+----                 -----------                             ------ ---------
+PaceLicenseDServices PACE License Services                  Running Automatic
+smphost              SMP de l’Espace de stockages Microsoft Stopped    Manual
+
+
+=== PROCESSUS EN COURS ===
+
+ProcessName                Id Path                                                                      
+-----------                -- ----                                                                      
+Avid Link               14420 C:\Program Files\Avid\Avid Link\Avid Link.exe                             
+AvidAppManHelper        14752 C:\Program Files\Avid\Avid Link\nginx\AvidAppManHelper.exe                
+AvidAppManHelper        17064 C:\Program Files\Avid\Avid Link\nginx\AvidAppManHelper.exe                
+iLok License Manager     4108 C:\Program Files\iLok License Manager\iLok License Manager.exe            
+LDSvc                    6440                                                                           
+PACEEdenExperienceProxy  6012 C:\Program Files (x86)\Common Files\PACE\Proxy\PACEEdenExperienceProxy.exe
+
+

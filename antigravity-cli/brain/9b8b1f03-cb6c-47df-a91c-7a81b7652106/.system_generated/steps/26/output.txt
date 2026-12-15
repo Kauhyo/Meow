@@ -1,0 +1,27 @@
+The search for ""AAX" "Pro Tools Developer" "Plug-Ins" folder OR directory "unsigned" Avid SDK" returned the following summary:
+When developing AAX plug-ins using the Avid AAX SDK, working with unsigned binaries involves specific workflows, directory structures, and tools. Below is an overview of how the developer workflow, unsigned plug-ins, and local `Plug-Ins` directories interact:
+
+### 1. Standard AAX Plug-In Directories
+Normally, Pro Tools scans a single system-wide directory for all loaded `.aaxplugin` bundles[1]:
+* **macOS:** `/Library/Application Support/Avid/Audio/Plug-Ins/`[1]
+* **Windows:** `C:\Program Files\Common Files\Avid\Audio\Plug-Ins\`[1]
+
+### 2. Testing Unsigned Plug-Ins (Pro Tools Developer Build)
+Standard, retail versions of Pro Tools enforce strict digital code signing and will reject or ignore any `.aaxplugin` that has not been signed via PACE/Avid tools (returning an error that the plug-in is not valid)[2]. 
+
+To bypass this restriction during active development, Avid provides a specialized **Pro Tools Developer Build** (accessible via your Avid/Digidesign Developer account after agreeing to the AAX SDK terms)[3][2]. This developer build permits the loading and testing of **unsigned AAX plug-ins** without requiring formal code signing or notarization[4].
+
+### 3. Using a Local/Sibling "Plug-Ins" Directory for Development
+When iterating on a plug-in, scanning the entire system `Plug-Ins` directory can slow down launch times. Avid’s developer environment supports a convenient isolation method:
+* If you place a folder named **`Plug-Ins`** directly as a sibling to the Pro Tools Developer Build application (or configure a local development workspace context), the developer build can be targeted to load *only* the plugins inside that specific local directory[4]. 
+* This prevents Pro Tools from scanning the system-wide folder and lets you instantly test your newly compiled, unsigned binaries straight out of your IDE build output path[4].
+
+*(Note: Ensure you do not confuse this with internal application resource folders nested deep inside the app bundle[4]).*
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuwV2snyb2pP_uxGxqZkID3qYFCQLvVR6ELHBbnbJR-2MbcdI6nl3IZ2RFG3YCVAerkLDaB5PE3Xfl78vULtzQ4QayVEXEKk6SFP9h4n-059K5N-Mb5YtZxNcJ53NNFpzD)
+[2] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJjZdGc2d09TECjO_hUkgpfWOvM_3Qam5WcWC8Bgl_C4RLqG9WmBUii9Y3V9vggBdmO0DXwRIZSS97FkVoYJY7m5cZL_FNa6RVcWjVMf1uA-ZO_Nfxj2ax5X08MfRhVupTee4VSQ2v4WxeCWIKMrZ-z7uaMQKU4zE7G8Y9)
+[3] [avid.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbCZ2mPMm_HNBJSpk7Hbpt6m49TF4SA35CIZnpf3gmAzL5fv-lh-5t9WvuIZ__6hko0CKH4ZRzGppemGxZVoC11DKVFc5MX6lNEecNpu2dRe69Geut)
+[4] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELBUbyFbui0-6kOCDvv9oz_3jX4qNBC8NBIwXUOEasCEVNy8PQ3evRZatp4cQhe79vktiXa5Yh7OFZ1Y7IAPIOPPWQSazKvmrcF2Qg-N7RsvI2EKAFjE0SX127RcuH0F_Oer9GptEMBLXl5L7Xk4UCnuul7xix5Z-c2cEXjd0De6eWhzxj2XaHHDP3Og==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

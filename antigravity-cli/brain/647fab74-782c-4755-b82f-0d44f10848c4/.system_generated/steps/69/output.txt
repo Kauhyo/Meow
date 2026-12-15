@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                  LastWriteTime      
+--------                                                                  -------------      
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-15 103650.png 15/12/2026 10:36:50
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-15 101903.png 15/12/2026 10:19:03
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-15 092932.png 15/12/2026 09:29:32
+
+

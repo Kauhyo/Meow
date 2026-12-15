@@ -1,0 +1,386 @@
+Command exited with code 0.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 388
++ ... m_generated\logs\transcript.jsonl"; $mtime = if (Test-Path $t) { (Get ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 533
++ ...  = $_.Name; LastWrite = $mtime; HasTranscript = (Test-Path $t) } } |  ...
++                                                      ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ranscript.jsonl:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+Name                                 LastWrite           HasTranscript
+----                                 ---------           -------------
+df0db36b-3bdd-40c3-8488-e2acf50baf90 15/12/2026 10:56:56          True
+9b8b1f03-cb6c-47df-a91c-7a81b7652106 15/12/2026 10:43:33         False
+647fab74-782c-4755-b82f-0d44f10848c4 15/12/2026 10:18:50         False
+fd21f715-9baf-4578-8803-b5600e937510 15/12/2026 09:30:50         False
+8df8190e-0fd2-4847-9a9d-467434d5d282 11/12/2026 11:13:08         False
+269cea7a-0b55-45f2-af0f-d4e8ac810844 11/12/2026 09:00:18         False
+d61ec207-7efd-4cb5-b392-bd13fd151491 10/12/2026 18:42:43         False
+06078f46-ba38-45df-a07a-dfcdd4cfe4f6 10/12/2026 15:31:41         False
+e1dc7944-c5e0-4aca-a9e8-477144b6dbd2 10/12/2026 15:31:41         False
+6e6bdb5e-71ea-4ffd-a63b-e76166b2e4eb 10/12/2026 15:31:41         False
+
+

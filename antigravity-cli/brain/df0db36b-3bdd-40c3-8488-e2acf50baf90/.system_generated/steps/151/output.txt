@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+hint: It took 2.19 seconds to refresh the index after reset.  You can use
+hint: '--no-refresh' to avoid this.
+Unstaged changes after reset:
+M	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/logs/chunks/transcript/00000002.jsonl
+M	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/logs/chunks/transcript_full/00000008.jsonl
+M	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/logs/transcript.jsonl
+M	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/logs/transcript_full.jsonl
+M	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/messages/read.json
+D	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/messages/undelivered/86ba6373-8a1f-440e-b575-178e5e21d696
+D	antigravity-cli/brain/fd21f715-9baf-4578-8803-b5600e937510/.system_generated/messages/undelivered/8c6f4a05-d65f-4b62-8f2a-d3464c5dd75a
+M	config/GEMINI.md

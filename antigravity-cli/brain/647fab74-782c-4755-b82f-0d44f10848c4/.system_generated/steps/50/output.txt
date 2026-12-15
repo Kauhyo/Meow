@@ -1,0 +1,26 @@
+Command exited with code 0.
+
+Command output:
+=== LOGS AVID LINK / PROGRAMDATA ===
+
+FullName                                                                LastWriteTime       Length 
+--------                                                                -------------       ------ 
+C:\ProgramData\Avid\Licenses\FTF                                        15/12/2026 10:22:12        
+C:\ProgramData\Avid\Licenses\Pro_Editor                                 15/12/2026 10:22:12        
+C:\ProgramData\Avid\Support\Logs\AppManagerUI                           15/12/2026 10:22:11        
+C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 09-18-01.log 15/12/2026 10:16:49 1205576
+C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-21-37.log 15/12/2026 10:22:05 656384 
+C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log 15/12/2026 10:22:11 0      
+
+
+=== LOGS AVID APPDATA ===
+
+FullName                                                                LastWriteTime       Length
+--------                                                                -------------       ------
+C:\Users\brazi\AppData\Local\Avid\Logs                                  15/12/2026 10:22:21       
+C:\Users\brazi\AppData\Local\Avid\Logs\ProTools_2026_12_15_10_18_17.txt 15/12/2026 10:18:27 11874 
+C:\Users\brazi\AppData\Local\Avid\Logs\ProTools_2026_12_15_10_18_29.txt 15/12/2026 10:18:32 10586 
+C:\Users\brazi\AppData\Local\Avid\Logs\ProTools_2026_12_15_10_18_56.txt 15/12/2026 10:18:57 11776 
+C:\Users\brazi\AppData\Local\Avid\Logs\ProTools_2026_12_15_10_22_21.txt 15/12/2026 10:22:24 11893 
+
+

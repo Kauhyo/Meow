@@ -1,0 +1,55 @@
+Command exited with code 0.
+
+Command output:
+=== DERNIERS LDLOGS PACE ===
+
+Name             LastWriteTime       Length
+----             -------------       ------
+LdLog_000023.txt 15/12/2026 10:17:40      0
+LdLog_000022.txt 15/12/2026 10:16:57    726
+LdLog_000021.txt 15/12/2026 09:23:26    893
+LdLog_000020.txt 14/12/2026 10:16:20    186
+LdLog_000019.txt 12/12/2026 19:53:55    186
+
+
+=== LOGS AVID LINK ===
+Get-ChildItem : Accès refusé
+Au caractère Ligne:5 : 1
++ Get-ChildItem "C:\ProgramData\Avid" -Recurse -Include *.log,*.txt -Er ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+=== PATH CONTENANT AVID ===
+C:\Program Files\Common Files\PACE\Fusion\6\lib\
+=== ILOKTOOL HELP ===
+iloktool - 6.0.3 GM (b6887, r1d60b527, Release, 64 bit, built December 10, 2026)
+Copyright 2026, PACE Anti-Piracy, Inc., All rights reserved. CONFIDENTIAL.
+Usage: iloktool <operation> <options>
+
+<operation> is one of the following:
+help           Prints this help message.
+auths          Show all of the authorizations (licenses) available to your computer.
+cloud --open   Open an iLok cloud session.
+               Add --account argument to specify the ilok account to open.
+               If using --account, add --password argument to specify the account password.
+               If omitting --password, the keychain will be checked for the password to use.
+               If omitting both --account & --password, the default account and password will be used.
+               The saved default account & password are managed by the iLok License Manager app.
+cloud --close  Close a single or all iLok cloud session
+               Omitting both --account & --password arguments means close all sessions on this computer.
+               Provide --account & optional --password to close single session (see "cloud --open" for details).
+cloud --status Returns the cloud status: "Open" or "Closed".
+               "Open" means that one or more cloud sessions are open.
+               "Closed" means no cloud sessions are open.
+               Add -v or --verbose argument to see a list of any open cloud sessions.
+list           List the iLok devices attached to this machine.
+analysis -l    List the pending Fusion analysis uploads.
+         -r    Remove the pending Fusion analysis uploads.
+         -a    Specify an iLok.com account ID to use for pending Fusion analysis uploads.
+         -p    Specify an iLok.com password to use for pending Fusion analysis uploads.
+         -c    Close all open Fusion analysis sessions, committing and uploading their data.
+         -C    Sets the credentials for the pending uploads.
+remove-pswd    Remove the account password from the keychain.  Use --account to specify
+               the account.
+ld-verbosity   Get or set the logging verbosity of License Daemon.

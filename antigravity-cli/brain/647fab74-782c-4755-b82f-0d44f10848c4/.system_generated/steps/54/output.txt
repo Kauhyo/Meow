@@ -1,0 +1,64 @@
+Command exited with code 0.
+
+Command output:
+Log: C:\ProgramData\Avid\Support\Logs\AppManagerUI\15 déc. 2026 10-22-11.log
+undefined,15-d�c.-26 10:29:15,Synchronization Manager Thread,updating state for:  "Avid Link Notifications" with value:  true
+undefined,15-d�c.-26 10:29:15,Synchronization Manager Thread,updating state for:  "Account Access" with value:  true
+undefined,15-d�c.-26 10:29:15,Synchronization Manager Thread,updating state for:  "Shop" with value:  true
+undefined,15-d�c.-26 10:29:15,Synchronization Manager Thread,updating state for:  "Community" with value:  true
+undefined,15-d�c.-26 10:29:15,Synchronization Manager Thread,updating state for:  "Distribute" with value:  true
+debug,15-d�c.-26 10:29:15,Synchronization Manager Thread,HAPI, STATUS GREEN, RESET INTERVAL: 60000
+debug,15-d�c.-26 10:30:14,Synchronization Manager Thread,network::services::OnlineStateMonitor::_checkInetState
+debug,15-d�c.-26 10:30:14,Synchronization Manager Thread,OnlineStateMonitor::setState network::services::OnlineStateMonitor::OnlineState::Online
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,Fetching HealthAPI accessability states...
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,Trying to load accessability states from file...
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,File from "" doesn't store required data
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,Trying to load accessability states from network...
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,Sending request to HealthAPI server...
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "summary" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "MyAvidAPIs" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "SSO" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Collaboration" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Infrastructure" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Avid Link Notifications" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Account Access" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Shop" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Community" with value:  true
+undefined,15-d�c.-26 10:30:15,Synchronization Manager Thread,updating state for:  "Distribute" with value:  true
+debug,15-d�c.-26 10:30:15,Synchronization Manager Thread,HAPI, STATUS GREEN, RESET INTERVAL: 60000
+debug,15-d�c.-26 10:31:14,Synchronization Manager Thread,network::services::OnlineStateMonitor::_checkInetState
+debug,15-d�c.-26 10:31:14,Synchronization Manager Thread,OnlineStateMonitor::setState network::services::OnlineStateMonitor::OnlineState::Online
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,Fetching HealthAPI accessability states...
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,Trying to load accessability states from file...
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,File from "" doesn't store required data
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,Trying to load accessability states from network...
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,Sending request to HealthAPI server...
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "summary" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "MyAvidAPIs" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "SSO" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Collaboration" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Infrastructure" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Avid Link Notifications" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Account Access" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Shop" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Community" with value:  true
+undefined,15-d�c.-26 10:31:15,Synchronization Manager Thread,updating state for:  "Distribute" with value:  true
+debug,15-d�c.-26 10:31:15,Synchronization Manager Thread,HAPI, STATUS GREEN, RESET INTERVAL: 60000
+debug,15-d�c.-26 10:32:14,Synchronization Manager Thread,network::services::OnlineStateMonitor::_checkInetState
+debug,15-d�c.-26 10:32:14,Synchronization Manager Thread,OnlineStateMonitor::setState network::services::OnlineStateMonitor::OnlineState::Online
+undefined,15-d�c.-26 10:32:15,Synchronization Manager Thread,Fetching HealthAPI accessability states...
+undefined,15-d�c.-26 10:32:15,Synchronization Manager Thread,Trying to load accessability states from file...
+undefined,15-d�c.-26 10:32:15,Synchronization Manager Thread,File from "" doesn't store required data
+undefined,15-d�c.-26 10:32:15,Synchronization Manager Thread,Trying to load accessability states from network...
+undefined,15-d�c.-26 10:32:15,Synchronization Manager Thread,Sending request to HealthAPI server...
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "summary" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "MyAvidAPIs" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "SSO" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Collaboration" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Infrastructure" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Avid Link Notifications" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Account Access" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Shop" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Community" with value:  true
+undefined,15-d�c.-26 10:32:16,Synchronization Manager Thread,updating state for:  "Distribute" with value:  true
+debug,15-d�c.-26 10:32:16,Synchronization Manager Thread,HAPI, STATUS GREEN, RESET INTERVAL: 60000

@@ -1,0 +1,26 @@
+The search for ""Pro Tools Developer" Windows "Plug-Ins" folder "Common Files" site:forum.juce.com OR site:duc.avid.com" returned the following summary:
+On Windows, the standard path where Pro Tools (and the Pro Tools Developer build) scans for 64-bit AAX plug-ins is[1][2]:
+
+```text
+C:\Program Files\Common Files\Avid\Audio\Plug-Ins
+```
+
+### Key Developer Notes for Windows & AAX:
+* **The Bundle Structure:** An AAX plug-in on Windows is structured as a folder bundle ending in `.aaxplugin` (e.g., `MyPlugin.aaxplugin`)[3]. Inside this folder, there is typically a `Contents` folder containing an architecture subfolder (such as `x64`) where the actual binary `.aaxplugin` (DLL) file resides[3][4]. 
+* **Pro Tools Developer Build Behavior:** 
+  * The specialized *Pro Tools Developer Build* allows you to load and test unsigned AAX plug-ins[2].
+  * If a folder named **`Plug-Ins`** is placed right next to the Pro Tools Developer executable (as a sibling directory), Pro Tools will prioritize or limit its scanning to that specific folder instead of (or alongside) the main system path, which is useful for isolated plugin testing[2].
+* **Troubleshooting Missing Plugins:** If your compiled `.aaxplugin` bundle does not show up inside Pro Tools:
+  1. Ensure it is placed directly into `C:\Program Files\Common Files\Avid\Audio\Plug-Ins`[1].
+  2. Verify that it is a 64-bit build (Pro Tools 11 and later dropped 32-bit support entirely)[3][5].
+  3. Clear the Pro Tools plugin cache files located under `C:\Users\Public\Pro Tools\AAXPlugInCache` (or equivalent app data paths depending on your PT version) so that Pro Tools is forced to rescan the directory upon launch[1][6].
+
+Sources:
+[1] [sonisto.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF42EZnhE6ivSqmxmhl8QhKtfmAwNeT4VMyuYFrcELKZyhBsAbSDwZnfGwdEnjGqc-wvmDPKnWoK-cFRCBqnUf7mfiSIsij1u3--YMfjDjuAevPZylVz9UBIrXR_IN87LdkH1IXSS1jhQ==)
+[2] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMRhcDUkHzwXwfgKlMAeKPoqpE6ORIapbwB6sIEgtmr648_JEW4WsB5cAqq_qHMjT7q1tPNwLLd8UuW8tN_iIhyvdTU-piSrRi24FbU8PUgbEdYbjPbQH45nmyzbcVZTafU-B3SKSloWWp6z56oxQu46-bel4CWNmNKLwdNlevYH7zH2VATK46AmyCGQ==)
+[3] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEz-gZL_LeNAQ7rQZMaNp0lyTCgm7YWX74_y4Piy5n8HA2aGOSV_RKV-m9kA3gR9h0qXOq4InwT2md9QlzUyp1_X0MB9ZWot0jDaCOI-DfYmOdpKEZaN7JXXrqLlYc0WyDlWNjC8kNRmLbyF74EMrDqlTeLU32mQfjGC0Y9ff8xrzX4U_w=)
+[4] [juce.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFo6rTeglavZGZrCherIv_uUWlSEiVCcPIAwSXg0nlWGTuUq2LNje51xrbAdf-cd2XW2uymJUDQKWnvA6_ykQG9NPAim2Z5N2zOAIE4mUhXKGG48xUkCKUNJHUEPzFAGLV8Ggvu3F8hD0EbU_DmYNgy6Jo1EEeKLwPyhrNqwbnx6qO8oWD-_xAgH-jmy6DD)
+[5] [sweetwater.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTFVRIkHzGCzGGgoN3-ChP5VX7asS3RWEIy-O0h4tM5dQzwkI8Q85-VpGXGdiaSjXOsv-VHrY_xMuwUn45OcrZSI2-1pPTipDD9zeREycXfjeDJMDxUf94zpibdPKdA0b2CaUmrwEbVzkjq6Hkzoa-c2172mY4jOpqZYh3W7Huy6EZuR_VheB9dLw=)
+[6] [sonisto.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF42EZnhE6ivSqmxmhl8QhKtfmAwNeT4VMyuYFrcELKZyhBsAbSDwZnfGwdEnjGqc-wvmDPKnWoK-cFRCBqnUf7mfiSIsij1u3--YMfjDjuAevPZylVz9UBIrXR_IN87LdkH1IXSS1jhQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

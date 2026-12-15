@@ -1,0 +1,6 @@
+Command exited with code 1.
+
+Command output:
+=== DOSSIER AAX SYSTEME ===
+True
+=== BUNDLES AAX COMPILES ===

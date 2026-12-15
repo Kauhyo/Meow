@@ -1,0 +1,34 @@
+Command exited with code 0.
+
+Command output:
+Test-Path : Accès refusé
+Au caractère Ligne:6 : 20
++ ) | Where-Object { Test-Path $_ }
++                    ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Desktop:String) [Test-Path], UnauthorizedAccessExcepti 
+   on
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:6 : 20
++ ) | Where-Object { Test-Path $_ }
++                    ~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Downloads:String) [Test-Path], UnauthorizedAccessExcep 
+   tion
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+
+FullName                                                                  LastWriteTime       Length
+--------                                                                  -------------       ------
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-15 101903.png 15/12/2026 10:19:03  16010
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-15 092932.png 15/12/2026 09:29:32  60878
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-11 151422.png 11/12/2026 15:14:22  15870
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-11 124612.png 11/12/2026 12:46:12   7972
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-09 212137.png 09/12/2026 21:21:38  10880
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-09 212132.png 09/12/2026 21:21:32   4295
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-09 155532.png 09/12/2026 14:55:32    123
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-08 100336.png 08/12/2026 09:03:36  49244
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-08 100257.png 08/12/2026 09:02:58   6819
+C:\Users\brazi\Pictures\Screenshots\Capture d'écran 2026-12-08 095842.png 08/12/2026 08:58:43 201489
+
+

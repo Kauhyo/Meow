@@ -1,0 +1,85 @@
+Command exited with code 0.
+
+Command output:
+=== 15 déc. 2026 10-22-11.log ===
+debug,15-d�c.-26 10:24:57,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:57,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:24:57,Main Thread,Successfully added pace license info -  "Pro Tools"
+debug,15-d�c.-26 10:24:57,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:57,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:24:57,Main Thread,Successfully added pace license info -  "Pro Tools"
+debug,15-d�c.-26 10:24:57,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,AppManApplication::addedOrRemovedDevice - updateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,LicenseReader Thread,** LICENSE **  ProductLicenseReader::slotUpdateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: aLIC  (Action: Refresh license states and info)"
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,PaceReader Thread,PaceLicenseReader::readPaceProductLicInfo() - prodDef: "Pro Tools 12"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,this is PACE license
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,AppManApplication::addedOrRemovedDevice - updateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,LicenseReader Thread,** LICENSE **  ProductLicenseReader::slotUpdateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,PaceReader Thread,PaceLicenseReader::readPaceProductLicInfo() - prodDef: "Pro Tools 12"
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added pace license info -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: aLIC  (Action: Refresh license states and info)"
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,this is PACE license
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,AppManApplication::addedOrRemovedDevice - updateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,LicenseReader Thread,** LICENSE **  ProductLicenseReader::slotUpdateLicenseStatesAndInformation
+debug,15-d�c.-26 10:24:58,PaceReader Thread,PaceLicenseReader::readPaceProductLicInfo() - prodDef: "Pro Tools 12"
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added pace license info -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: aLIC  (Action: Refresh license states and info)"
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added license -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,this is PACE license
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+debug,15-d�c.-26 10:24:58,Main Thread,Trying to add pace license info-  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,Successfully added pace license info -  "Pro Tools"
+debug,15-d�c.-26 10:24:58,Main Thread,updateDetailsWidget another update "Pro Tools" "Pro Tools" "" ""
+=== 15 déc. 2026 10-21-37.log ===
+debug,15-d�c.-26 10:21:47,FNCMiddleware Thread,    Description:          "Pro Tools Extension that separates mixes into high-quality, editable stems using AI-powered local processing directly within the DAW�<a href=&quot;http://www.avid.com/resource-center/whats-new-in-pro-tools-202611&quot;>get the details</a>."
+debug,15-d�c.-26 10:21:47,FNCMiddleware Thread,AppsTabMiddleware::ProcessAutoDownload -  "Pro Tools Stem Separator"  is not currently installed - ignore the auto-download
+debug,15-d�c.-26 10:21:47,FNCMiddleware Thread, ** ADD IN APPS TAB ** (Not Installed)  FNC Id =  "157461"   Product =  "Pro Tools Stem Separator"
+debug,15-d�c.-26 10:21:48,FNCMiddleware Thread,    Description:          "Pro Tools Ultimate 2026.11.2 provides an updated HD Driver."
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread,    Description:          "Fixes Pro Tools syncing Cloud Projects and media for Track Collaboration as of December 2025 - <a href = https://kb.avid.com/pkb/articles/en_US/knowledge/Pro-Tools-Cloud-Projects-and-Track-Collaboration-have-stopped-syncing>learn more</a>"
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread,AppsTabMiddleware::ProcessAutoDownload -  "Cloud Client Services"  is not currently installed - ignore the auto-download
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread, ** ADD IN APPS TAB ** (Not Installed)  FNC Id =  "157121"   Product =  "Cloud Client Services"
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread,AppsTabMiddleware::ProcessAutoDownload -  "BLEASS Arpeggiator for Pro Tools"  is not currently installed - ignore the auto-download
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread, ** ADD IN APPS TAB ** (Not Installed)  FNC Id =  "157489"   Product =  "BLEASS Arpeggiator for Pro Tools"
+debug,15-d�c.-26 10:21:49,FNCMiddleware Thread,    Description:          "The AutoBeat Lite MIDI plugin is an Inner Circle Reward from Axart Labs that brings instant rhythmic inspiration to Pro Tools� <a href=&quot;https://www.avid.com/resource-center/autobeat-lite&quot;>learn more</a>"
+debug,15-d�c.-26 10:21:50,Main Thread,::AddApplication "Space" "Space" ("a5hiL000002qTJKQA2") false
+debug,15-d�c.-26 10:21:50,Main Thread,SetAppDefinition  "Space" "Space"   Debug Id =  "addEntryInAppsTab 10-21-46" "Plugins/PT" plugin
+debug,15-d�c.-26 10:21:50,Main Thread,updateDetailsWidget another update "Space" "" "" ""
+debug,15-d�c.-26 10:21:50,Main Thread,::AddApplication "Pro Tools Stem Separator" "Pro Tools Stem Separator" ("a5hiL00000E0vRHQAZ", "a5hiL000002qTUbQAM", "a5hiL000002qTJKQA2") false
+debug,15-d�c.-26 10:21:50,Main Thread,SetAppDefinition  "Pro Tools Stem Separator" "Pro Tools Stem Separator"   Debug Id =  "addEntryInAppsTab 10-21-47" "Plugins/PT" plugin
+debug,15-d�c.-26 10:21:50,Main Thread,updateDetailsWidget another update "Pro Tools Stem Separator" "" "" ""
+debug,15-d�c.-26 10:21:50,Main Thread,::AddApplication "Cloud Client Services" "Cloud Client Services" ("a5hiL000002qTUbQAM") false
+debug,15-d�c.-26 10:21:50,Main Thread,SetAppDefinition  "Cloud Client Services" "Cloud Client Services"   Debug Id =  "addEntryInAppsTab 10-21-49" "Plugins/Services" plugin
+debug,15-d�c.-26 10:21:50,Main Thread,updateDetailsWidget another update "Cloud Client Services" "" "" ""
+debug,15-d�c.-26 10:21:50,Main Thread,::AddApplication "BLEASS Arpeggiator for Pro Tools" "BLEASS Arpeggiator for Pro Tools" ("a5hiL00000E0vRHQAZ", "a5hiL000002qTUbQAM", "a5hiL000002qTJKQA2") false
+debug,15-d�c.-26 10:21:50,Main Thread,SetAppDefinition  "BLEASS Arpeggiator for Pro Tools" "BLEASS Arpeggiator for Pro Tools"   Debug Id =  "addEntryInAppsTab 10-21-49" "Plugins/PT" plugin
+debug,15-d�c.-26 10:21:50,Main Thread,updateDetailsWidget another update "BLEASS Arpeggiator for Pro Tools" "" "" ""
+debug,15-d�c.-26 10:21:50,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:53,AppController Thread,******** USER ACTION :  10 FOR APPLICATION :  "Pro Tools"
+debug,15-d�c.-26 10:21:53,FNCMiddleware Thread,------------- Start App Install ------------- Product ID:  "Pro Tools"   Update ID:  "157557"   Product Name:  "Pro Tools"
+debug,15-d�c.-26 10:21:53,Main Thread,">>>>> SYSTEM ACTIVITY MONITOR: uIN  (User: Install Application Pro Tools)"
+debug,15-d�c.-26 10:21:53,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:54,Install Manager Thread,Extracting  "Pro Tools" to  "C:/AvidDownloads/EX/Pro_Tools_26.11.2_Win"
+debug,15-d�c.-26 10:21:54,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:55,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:56,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:57,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:58,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:21:59,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:00,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:01,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:02,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:03,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:04,Main Thread,::UpdateApplication "Pro Tools" false
+debug,15-d�c.-26 10:22:05,Main Thread,::UpdateApplication "Pro Tools" false

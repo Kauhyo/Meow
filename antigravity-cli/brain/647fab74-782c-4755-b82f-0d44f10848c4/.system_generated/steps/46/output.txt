@@ -1,0 +1,51 @@
+Command exited with code 0.
+
+Command output:
+
+
+FileVersionRaw     : 26.4.0.5
+ProductVersionRaw  : 26.4.0.0
+Comments           : 
+CompanyName        : Avid Technology, Inc.
+FileBuildPart      : 0
+FileDescription    : Pro Tools Application
+FileMajorPart      : 26
+FileMinorPart      : 4
+FileName           : C:\Program Files\Avid\Pro Tools Developer\ProTools.exe
+FilePrivatePart    : 5
+FileVersion        : 26.4.0.5"
+InternalName       : ProTools.exe
+IsDebug            : False
+IsPatched          : False
+IsPrivateBuild     : False
+IsPreRelease       : False
+IsSpecialBuild     : False
+Language           : Anglais (États-Unis)
+LegalCopyright     : 1991-2026 Avid Technology, Inc.
+LegalTrademarks    : 
+OriginalFilename   : ProTools.exe
+PrivateBuild       : 
+ProductBuildPart   : 0
+ProductMajorPart   : 26
+ProductMinorPart   : 4
+ProductName        : Pro Tools
+ProductPrivatePart : 0
+ProductVersion     : 26.4.0" (2026.R1.0)
+SpecialBuild       : 
+
+
+
+
+
+FileVersion    : 26.4.0
+ProductVersion : 26.4.0
+
+
+
+
+
+FileVersion    : 26.11.1.270
+ProductVersion : 26.11.1
+
+
+

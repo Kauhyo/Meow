@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+=== DOSSIERS DANS PRO TOOLS DEVELOPER ===
+
+=== RECHERCHE README / DOCS DANS PRO TOOLS DEVELOPER ===
+=== CONTENU AVID AUDIO ===
+Name               
+----               
+avx2_plug-ins      
+Codecs             
+Controllers        
+Databases          
+Documentation      
+Ethernet Support   
+Factory Content    
+Licenses           
+LogFiles           
+plugins            
+Pro Tools Utilities
+PTHelp             
+QtUI               
+QuickTimeServer    
+Resources          
+Skins              
+System Plug-Ins    
+translations       
+Plug-Ins           
+Plug-Ins (Unused)  
+
+

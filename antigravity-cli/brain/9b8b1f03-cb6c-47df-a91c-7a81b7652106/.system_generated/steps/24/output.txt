@@ -1,0 +1,29 @@
+The search for ""Pro Tools Developer" AAX plug-in directory OR folder Windows custom location" returned the following summary:
+On Windows, Pro Tools and the AAX plug-in architecture **do not natively support custom plug-in directory paths or folder scanning configurations** (unlike DAWs that let you add custom VST search paths)[1]. Pro Tools strictly hardcodes its scan to a single default directory[1].
+
+### Default (Mandatory) AAX Directory
+* **Path:** `C:\Program Files\Common Files\Avid\Audio\Plug-Ins`[2]
+
+---
+
+### Workaround: How to use a Custom Location (e.g., on another drive)
+If you are trying to save space on your main system SSD (`C: drive`) and want your AAX plug-ins stored on a secondary drive, you cannot change the path via Pro Tools preferences[1][3]. Instead, Windows power users bypass this using a **Directory Junction (Symbolic Link)**[3]. 
+
+This tricks Windows and Pro Tools into thinking the plug-ins are still on the C: drive while they physically live elsewhere:
+
+1. **Move the existing folder:** Move your entire `C:\Program Files\Common Files\Avid\Audio\Plug-Ins` folder to your desired custom location on your other drive (e.g., `D:\Pro Tools Content\Plug-Ins`).
+2. **Open Command Prompt as Administrator:** Click the Windows Start menu, type `cmd`, right-click **Command Prompt**, and select **Run as administrator**.
+3. **Create the Symbolic Link:** Type the following command and press Enter[3]:
+   ```cmd
+   mklink /J "C:\Program Files\Common Files\Avid\Audio\Plug-Ins" "D:\Pro Tools Content\Plug-Ins"
+   ```
+   *(Replace `D:\Pro Tools Content\Plug-Ins` with the actual path to where you moved your folder).*
+
+If successful, a shortcut-like folder with a little arrow will reappear in your Avid Common Files directory, and Pro Tools will successfully scan and load the plug-ins from your custom location[1][3].
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJzPsTI66smrfDeDQlrsHqhtsOChiidxWVqzRefZSMhD2i27H6PWqLbotzvT8_Teq11BCTgqbgH8i1vt2ZuRU2360T5y5FhlPqhPGfr5lvFFS-5fnvFz-WDBvLXSOk-uuh)
+[2] [sweetwater.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpmEwepwWRpnd8pdFpjQC8cY9SNnBLWlvmijac9ytQ3gF_S00HsIqZdWX5UFjhNl8oNucOhXUKHNCXtUDOrVCN5pi-mg_G6hV0EvpbugIIqpxds1bazt-nbEbGGxQkMvcs4PoACUN5OrN_UO6R7IMuGa04B9l2XozFnA2zYl8FZ2HyR5_KIbRqmE0=)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHt_HN9fBBCPaiLbHXA3OB_wPvTXsCV4pUBjxVdMUgzTckuIAMUJoCxNuEJOqdUTwoA8fE2v9K0u1XuhfsU5ZVLPymS0gpNonZuBRTZY6IT2mVwPdoI6khMwJ0o09_IoggFgw2K86QR_VfuaogwuaemhVTxqMAYtBJcVgDUg9Qd_8O6WXPD-I0RkkJdEHVr-PZYs1vFcl8CzKcFu3GmOc75)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

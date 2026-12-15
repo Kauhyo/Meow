@@ -1,0 +1,31 @@
+Command exited with code 0.
+
+Command output:
+    authId =         0x0E840A5F Pro Limiter
+    authId =         0x0FA8FC83 Pro Expander
+    authId =         0x170B2683 Pro Compressor
+    authId =         0x1C5BD538 Reverb One
+    authId =         0x25E88BDC Eleven MK II
+    authId =         0x2E8A519D Bomb Factory BF-3A
+    authId =         0x45706D77 Reel Tape Delay
+    authId =         0x49841617 Smack!
+    authId =         0x4F372FCC BF Classic Compressors v4
+    authId =         0x55BC6A76 X-Form
+    authId =         0x5A903DE5 Reel Tape Flanger
+    authId =         0x8CCB1AF4 Tel-Ray Variable Delay
+    authId =         0xA2C3FB06 SoundReplacer
+    authId =         0xBBC1E453 BF Moogerfooger Bundle v4
+    authId =         0xBBC46B9E Reel Tape Saturation
+    authId =         0xC5CCEED6 Impact
+    authId =         0xC7A1D917 Focusrite d2/d3
+    authId =         0xCB765EF9 BF Fairchild Bundle v4
+    authId =         0xCC0027C6 JOEMEEK VC5 Meequalizer
+    authId =         0xCCC2D630 Pro Multiband Dynamics
+    authId =         0xD034623F JOEMEEK SC2 Compressor
+    authId =         0xD4344440 BF Voce Bundle v4
+    authId =         0xE40D546F BF Pultec Bundle v4
+    authId =         0xF3C453A4 Pro Subharmonic
+    authId =         0xF5885ADE ReVibe
+    authId =         0xF7E969A7 Space
+    authId =         0x50782203 HEAT
+    authId =         0xEDCE5222 Pro Tools Studio Subscription
