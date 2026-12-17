@@ -1,0 +1,21 @@
+Command exited with code 0.
+
+Command output:
+
+Mode   Name                         
+----   ----                         
+d----- MeowClipper                  
+d----- MeowComp                     
+d----- MeowDeEsser                  
+d----- MeowEq                       
+d----- MeowGate                     
+d----- MeowLimiter                  
+d----- MeowShared                   
+d----- MeowSpectrum                 
+d----- _Archives                    
+d----- _Exports                     
+d----- _Sauvegardes                 
+-a---- installer_suite_meow_aax.bat 
+-a---- installer_suite_meow_vst3.bat
+
+

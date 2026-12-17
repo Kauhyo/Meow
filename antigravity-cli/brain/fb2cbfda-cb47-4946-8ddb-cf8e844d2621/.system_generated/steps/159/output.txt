@@ -1,0 +1,16 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "notches" OR "low cut" "dot" "0 dB" "vertical" "Q"" returned the following summary:
+This collection of keywords relates to the user interface layout and creation behavior of filter bands in **FabFilter Pro-Q 3** and **Pro-Q 4**[1][2]. 
+
+Key mechanics referenced by these terms include:
+* **Low Cut / Notch:** Different filter shapes available in the plug-in[3]. In Pro-Q, double-clicking or clicking in specific regions of the interface (such as the far low/left areas) instantly generates a Notch or Low Cut filter[4].
+* **0 dB Line (Unity Line) / Dot / Vertical:** When interacting with the interactive EQ display, clicking or dragging near the **0 dB (unity gain) vertical axis** determines how bands are instantiated or shaped[2]. For instance, dragging from the 0 dB line or clicking near it handles standard filter generation, where the node's initial gain sits flat at 0 dB[2].
+* **Q / Slopes:** The parameter controlling the width of a notch or bell (and the steepness/rolloff slope of a low cut filter)[5][3], which can be adjusted via the floating band controls or mouse-wheel gestures directly above the interface parameters[3].
+
+Sources:
+[1] [mixinggpt.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcTCB8DHiqAcL95lnhYEk4CpPA1teoaLFC8q5mA0S2nUMFlzyLl06I2bNacOoUbCmO1SHH0WgdhzW9xmUiw0ElPlaJhJ6IX7n4R0tKZKGK7mC6pP54Z8tlvAZ_hrVn0rNf-tX-mpRuORKAY5k5zV2krojKuX8=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHdQOVKPl0lRP4C5yQEiTSmqlJwk0QHNYwMvjIeRWXygll62K5ZnMPKEx9zqlotJSNoQIfN-f4M9AKCut_Eetp-gz_fH1i49Zj_3wP7m-mfswO6G-4aNgkRFk9nQbisMdCMUfyQ_2wlQMxn1TdUECw3UrkN9AB6Gn5yr2a3Aw==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJsx6sz2fvaTgkaQr0fx55_X9FsqpeZYdOhKbw9uN97CMlzGMqqrPEMKxmZM1FmiFWt1F2OShYIxd2_SC2AP0NJ_0CDSMLVmEGxqQJA8vbihEC6COajG2i2jm5C9tTcPNWHAYcy3SwK3au4xcp)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHcJKFlqgltlE24bULBbQ4AHqKmtGhPOXw9cPJS5WVTXTfso9Sl-wSIuEJuMBxaVP5S41VIAfqKSacq6v_OTWrGIyfb_J5fOoKg5VnfErUXlHjQwV3lK3L6OYkxpx365_eEmCVkL8l8XcvQ)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4GybZHka5G6lXVARqxrZr1ddksKE9OhJk--77q4TQb-zD8fHTDxuoTjx2zD1qSX38_azBeQVDBT672vCWmCnfquU6NW50k3ttuLAmoqabzI6gyZL78JIJtxBGCvlJ8oOxtK7a2xQd)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

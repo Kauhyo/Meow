@@ -1,0 +1,19 @@
+The search for ""Pro-Q" "Low Cut" "High Cut" "gain" "dot" "0 dB" "Q"" returned the following summary:
+These terms refer to core interface elements and parameters of **FabFilter Pro-Q** (a popular virtual equalizer plugin used in audio production and mixing)[1][2]:
+
+* **Pro-Q:** The industry-standard parametric and dynamic equalizer plugin developed by FabFilter[2].
+* **Low Cut / High Cut:** Filter shapes used to remove frequencies[3]. A **Low Cut** (often called a high-pass filter) cuts all sound below a specific cutoff frequency[1] (e.g., to clean up unwanted rumble in the low end[4]). A **High Cut** (low-pass filter) cuts all sound above a specific frequency[1].
+* **Dot:** The interactive circular node on the graphical EQ curve that represents an individual frequency band[5]. Clicking or dragging this dot allows you to select, move, or adjust the band directly on the spectrum display[5].
+* **0 dB:** The neutral baseline on the vertical gain axis[1]. At 0 dB, a filter is neither boosting nor cutting the volume of that specific frequency[3]. 
+* **Gain:** The parameter that controls how much you boost or cut the volume (in decibels) of a selected frequency band[1]. *(Note: Pure Low Cut and High Cut filters do not use a Gain parameter because they completely roll off frequencies rather than boosting/cutting them by a specific decibel amount).*
+* **Q (Bandwidth / Quality Factor):** A parameter that controls the width of an EQ band[2][6]. A higher Q value creates a narrow, surgical cut or boost, while a lower Q value creates a wide, gentle slope.
+
+Sources:
+[1] [splice.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLMau2aA924fSgAc47wKj-RmdsFjQ7-UeZBiqQT64FxAuBOmaxdbWxM68dqLREY3_MsZT7tqfozKuSG9qEeLUyOx02VkQ25nv7THOmR9oGvTZiiSP4vjkwk2tOJ7Co)
+[2] [youtips.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsxg4wbdImL7HOiK_R5ftmQP205BbOMVagTpD6in5IQ-tlxKyQ6hikWxhUWO6bRZZo6H_BcawUav7cio4Z-1xXZ15VCL-7Krr1r6c2DxUF62x8PTXEXUMh8BVTvm5Z4w7ifSbOLJ0WFw==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8GToTzI7Ax2ZV0Aj5PPryeN6oCmYwJ8QuWXXN66bPDhH52W4HNhzVI2D0quzrhHQ1rDFsuat_PfJm71azHh99aGQWkdk6AjvLXiS_htN5KQEdIrZdAeHMZLfk9__aHwzhCbMNWoRDyAmgiBM5)
+[4] [youtips.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGq-R5OMPGLhazKWN7iGLJ2deWPkgGfgHTSxtvsgjpXyJHdR1sVVoww3KDx9SRAvWcw41dDxg3c5Lm-I6lOYx1HOhsNCgUhancUyEKXLKcOi_fnlOcqQkFy467lH6tQfpYOmQ0BiZwAXyllIbr93i83yCNh6Mjg-B8EEViKYG5vkZ-XdfCJs31Flge3ZAoLAGvnsJuD)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGfIFiK7RXc_0Il5clIpnwCCMogsmWgMXRxqwmvnmfOOWUvvGgmDuIlF88yOEsb6p1bzU3XjJ_MPTykFQ3fOicYwcr7JOFIg4JniZVxQLmS3SvJQFP2Pa_bJz4YubW3HbJipc3SvnMnZ7c9)
+[6] [splice.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLMau2aA924fSgAc47wKj-RmdsFjQ7-UeZBiqQT64FxAuBOmaxdbWxM68dqLREY3_MsZT7tqfozKuSG9qEeLUyOx02VkQ25nv7THOmR9oGvTZiiSP4vjkwk2tOJ7Co)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,17 @@
+The search for ""Pro-Q" "low cut" "vertical" "drag" "dot" "moves" "Q" OR "stays"" returned the following summary:
+In FabFilter **Pro-Q** (such as Pro-Q 3 and Pro-Q 4), manipulating a filter curve depends on whether you are adjusting a standard Bell/shelf filter or a **Low Cut / High Cut** filter, and which modifier keys you use[1][2]:
+
+* **The Dot Moves Frequency:** When you drag an EQ band's dot horizontally (left or right), it changes the frequency. 
+* **Vertical Dragging & Q:** 
+  * For standard **Bell filters**, dragging **vertically** changes the **gain**[1]. 
+  * To adjust the **Q (bandwidth)** by dragging vertically, you typically hold **Ctrl** (Windows) or **Command** (macOS) while dragging up and down[3]. 
+  * Alternatively, rolling your **mouse wheel** while hovering over the dot or curve adjusts the **Q** directly (making it narrower or wider)[4].
+* **Low Cut / High Cut Behavior:** Because Low Cut and High Cut filters do not use a standard gain parameter, dragging the dot vertically typically adjusts the **slope/resonance** or behaves differently depending on the exact interaction, while rolling the mouse wheel over the dot changes the filter slope or Q depending on the setup. If you hold **Alt** while dragging, it constrains movement strictly to the horizontal axis (frequency)[1][3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYNyaSwzMYYzxvh8qVT-ebzCHsnier2KzH5Fs3umZ9oLmP00SiRlSAWIS3iV6b2F-nL0KyXD75A4hUMgYlD4UnJO_CgH3Z4KhS_kT9bhIQjW47hpTeQB6mwGxcagEQfoOlEILdx2d4GpIv)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE4mm6FGVZjY5bseAYNuSFGU2AJtYfgvRTyrTyCoLTglgmg_9QADqkfqZe4zjCp8gXx67WhoYgtdP1y2vf-7AT3Xed_ME8CRGEPdETL3G395UDxlldcafOhhFyh8m56IrCH9rrdh4wbhWsMBnb4)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG4xkrC9QdFhzze-kedhwfcX5vAV9hG2JMUJyvTCNMr-tcLaOzkdTNBtxgL5uhLq7D7hWR2SM_NtNTm_66UvpAAAJ0v9R8WVWYZjzf7sObj0F7fX2eYiW1RMi0UvlZ5bmM-lef3RXU=)
+[4] [zzounds.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9raN21P6EJ8kIBVDbr3pamWU81Rv7YVOlwkRyYCvzLm8HrkQ2GsAhSbkARRyojiZcTwfjd20sTYlVqzoRkq4n-6kts9gJzyzHhhtocbGNNzzXYK5Qo_l5frOroPkNNOZ5tAX08-h3cIVRkp7oHoGCtbErN0pk9SWfvOxyGqznmJBpUsPrr5A=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

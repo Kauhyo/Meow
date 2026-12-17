@@ -1,0 +1,12 @@
+The search for "site:fabfilter.com/help/pro-q/ "Low Cut" "High Cut" "Q" "dragging" OR "drag" OR "vertical"" returned the following summary:
+Based on the FabFilter Pro-Q help documentation regarding display interaction and workflow:
+
+* **Creating a Low Cut or High Cut filter:** You can quickly create a Low Cut or High Cut filter by double-clicking in the far left or far right areas of the EQ display[1]. 
+* **Adjusting Q/Slope via Vertical Dragging:** While normal curve dragging handles frequency (horizontally) and gain/Q (depending on modifiers), you can adjust the **Q** (or for cut filters, the resonance/behavior depending on the band type) of selected bands by holding down **Ctrl** (Command on macOS) while **dragging vertically**[2]. Additionally, holding down **Alt** while dragging allows you to constrain adjustments strictly to vertical movements (or horizontal movements)[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEVfJIn36Amlt0kmW7rDVAAGhY-KHB8fsTO9YBsmJtS75Dx7RT2TIwCFo1VJzw8zTPVf2TryO39V1c1BgJx8Srt0MyR8aayc2jIrUxq6UlyB8ylNuK1wJP7BmkBeLtYq7jCc0s0lKsDKpaW)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL-vXqB81mZY1DXpJ6Eqtci6yiMSMipRVeo7YMxt9qSpZRBxLpdIF5tlAj9RojevIcvVrSNpsy7ih7-mmAtZ5cZFyh4Xv-_CBcb6FlnIVPqqpZSPsFh4guEbY-nZSAaKJO5YF3twW_Zvo=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFL-vXqB81mZY1DXpJ6Eqtci6yiMSMipRVeo7YMxt9qSpZRBxLpdIF5tlAj9RojevIcvVrSNpsy7ih7-mmAtZ5cZFyh4Xv-_CBcb6FlnIVPqqpZSPsFh4guEbY-nZSAaKJO5YF3twW_Zvo=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

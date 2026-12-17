@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                                               
+--------                                                                                                               
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\Binaires_Compiles                   
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\MeowComp_Source                     
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\MeowShared                          
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\Binaires_Compiles\MeowComp.aaxplugin
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\Binaires_Compiles\MeowComp.vst3     
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\MeowComp_Source\PluginEditor.cpp    
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\MeowComp_Source\PluginEditor.h      
+C:\Users\brazi\Documents\vstmoijuce\_Sauvegardes\Meow_ArturiaFX_Overlay_2026-12-17\MeowShared\MeowUi.h                 
+
+

@@ -1,0 +1,24 @@
+The search for ""FabFilter Pro-Q" "Low Cut" "vertical" "frequency" "only" OR "Q" OR "slope"" returned the following summary:
+When working with a **Low Cut** (High-Pass) filter in **FabFilter Pro-Q**, the behavior of your adjustments and mouse movements depends on whether you are dragging the band point in the interactive display or tweaking its parameters via the floating band controls[1][2]. 
+
+Here is how frequency, slope, and constraining movements interact:
+
+### 1. Constraining Movement to Frequency Only
+If you want to drag an EQ band node in the graphical display and restrict your movement **strictly to the horizontal axis (frequency only)** without accidentally altering other parameters:
+* **Hold down the `Alt` key** while dragging the band[3]. 
+* This constrains adjustments to horizontal movement only (frequency)[3]. *(Conversely, holding Alt while dragging other filter types can restrict adjustments to vertical parameters like gain or Q depending on modifier combinations)[3].*
+
+### 2. Adjusting Slope vs. Q for a Low Cut Filter
+* **Q vs. Slope:** For standard Bell or Shelf shapes, vertical dragging or the mouse wheel adjusts the **Q** (bandwidth/resonance)[4]. However, when a band is set to **Low Cut** (or High Cut), the Q parameter is replaced by the **Slope** setting (measured in dB/octave, ranging from traditional steps up to steep/brickwall options)[1][2].
+* **Changing the Slope:** 
+  * You can click the slope button in the floating band controls and select or drag to choose your steepness[1].
+  * You can use the **mouse wheel** while hovering over the slope button or the filter curve to step through standard slope values[4].
+  * Hold down the **`Shift` key** while dragging or using the mouse wheel to dial in fine-tuned or fractional slope values[4].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIPCEbcCZ58p6QJ2KesozTrGIYozpjX-3PUATBm3zoBUl4XP94ZRX9eMwrazUMl2W4Cg6g4fau2obYEY1SIBc_YPZ979i5nIWGHKWVH7VxOY1HbNrlb-VUWX51QPpAwJ2WE5FXKEZjduD6EfI=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIPCEbcCZ58p6QJ2KesozTrGIYozpjX-3PUATBm3zoBUl4XP94ZRX9eMwrazUMl2W4Cg6g4fau2obYEY1SIBc_YPZ979i5nIWGHKWVH7VxOY1HbNrlb-VUWX51QPpAwJ2WE5FXKEZjduD6EfI=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH94XKpbCqF5JKxoHu4Scmtbqy4U5v7gnJ6RCafISmvmFaojTfqCJDTdEfijPm--sGrxVYFF1yBlM0Qsl4Y8D_v75B1ViPEhi7uA3dcvr-8sNDCS4he9S7aKUgaMxLwlziMdG_Hjg==)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsYmBuOTNCd45CXdiekivnEVkyquksRpZcROhjHkSdv4N_lb9MhD7pTUiCI_3eOz9tQA1-RdO6NGPkrMS5QyWw4iFLV8sMzUFxO4FqJaXasXcqSPVSC5nxyYVPmM3rh-2g07eQ8rK9aNM2)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

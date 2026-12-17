@@ -1,0 +1,16 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "mouse wheel" "band" "Q" "slope"" returned the following summary:
+Based on the FabFilter Pro-Q documentation (such as for Pro-Q 4), here is how the mouse wheel behaves for adjusting the **Q** and **slope** of an EQ band[1][2]:
+
+* **Adjusting Q:** 
+  * Moving the mouse wheel while hovering over a curve or selected band adjusts the **Q setting** (making the selected bands narrower or wider)[2]. 
+  * Holding down the **Shift** key while using the mouse wheel allows you to fine-tune the Q setting[2].
+
+* **Adjusting Slope (Low/High Cut filters):** 
+  * For low-cut and high-cut filters, moving the mouse wheel adjusts the **slope** instead, changing it between traditional, fixed slope settings[1][2].
+  * Holding down the **Shift** key (or Ctrl/Command-dragging depending on your host/Pro Tools setup) allows you to set it to any desired fractional slope value in between[1][2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHnPX_DYP2AboSZXxVtXaRIAgRiZo--H67_NdVMC6wwaMQlUI7ngCn5kBQm5i_4f3tZR40u2wrI9E4WkoAucN4NAFUxhOGJCYa7oENAenfNiT3Qk2uoOSVAWV96NDZmRJdNxq7jaU1g9AGme_0=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE6fai9Soh0kWCvhHiEl0NEWrrUQ5rdE3uZPEUyq3k2Lud4_Sni5Q4MnD4vey-qbuw_rYeXG-YP3S50YE9L3pzP5vPD71EH8ElKq76cutl3DsvWxEW3TM0zhCQaAGO9G82wxkJoOu5CRqc=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

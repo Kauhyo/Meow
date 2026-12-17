@@ -1,0 +1,19 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "Q" "Low Cut" "High Cut"" returned the following summary:
+Based on the FabFilter Pro-Q help documentation, here is how **Low Cut** and **High Cut** filters work, along with how their **Q** (or slope/bandwidth behavior) is handled:
+
+### 1. Filter Shapes & Creation
+* **Low Cut:** Cuts all sound below the filter frequency[1]. You can quickly create one by double-clicking in the far-left area of the interactive EQ display[2].
+* **High Cut:** Cuts all sound above the filter frequency[1]. You can quickly create one by double-clicking in the far-right area of the display[2].
+
+### 2. Slope and Q/Bandwidth Adjustments
+* **Slope Button:** Instead of a traditional adjustable Q knob parameter changing the resonance peak in the exact same way as a Bell filter, Low Cut and High Cut filters feature a **slope** setting located directly below the shape parameter[1]. 
+* **Steepness Options:** The slope determines the steepness of the filter cutoff, ranging traditionally from 6 dB/octave up to 96 dB/octave, and can even go up to a **Brickwall** setting[1]. You can choose any fractional slope value in between by clicking or dragging on the slope indicator, or by using the mouse wheel[1].
+* **Behavior in Solo Mode:** When you use Solo mode on a Low Cut or High Cut band, Pro-Q plays the frequencies that are *being cut away* rather than the frequencies that pass through[3]. If you drag while in solo mode on filter types without a Gain setting (like Low Cut or High Cut), it simultaneously adjusts both the **Frequency** and the filter characteristics/Q[4].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHaqL4UOWQ9QczHoGKWa0t2012c1MzfYs30JatASvYoe6YzYn7Ciu2UyhN6g27Z0GK_eTbxRmpi9zmd3Pz6bmi1EJhkTJ_GGenP5reMCT1_jt_CkSCqGu1-GGnRuEi0ZWPcq_tPo7QEwC3fVMLX)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMRevUoNjkoevC6C4ARI5y6-AMFHGw3WTmMNDFHCe3JZ1bE9CEBZms6vF4OyW66QNr5zXsP6fJIJ8WTmUfL9nLpY8CTsj12r72D5WCkRiwGzlbJ44qRZHuj0_MhzkM3UzMNzp5b8LS4SfH)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGLrCOA3hgofN9koaLeVsCvo1fCXMLJnvi5EKRT0s_PgIY3lW909K7xfzKGPisaPainxnjT8TFyaBpvS8nQQlMpIc49FeezmoNxAzru6H7PSzeBnxjEB7fVaVrYfrDLFw1vkvnuaVWD)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEA_JgdG8k3KzBDRhjiTB6TL9rCrduuXzc4nWxilcfMCBu_4IyOSd2NLrvd2hwed7Ws4cVzO2DBLYwGoIlbjrcCAn2SgqTARA6LCGgZb0DXa0NpB_ReHbpMk8PW8L6v63-ISuL_dw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

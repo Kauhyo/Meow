@@ -1,0 +1,257 @@
+Command exited with code 1.
+
+Command output:
+New-Item : Accès refusé
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'vstmoijuce' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès '_Archives' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ijuce\_Archives:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'vstmoijuce' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès '_Exports' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...oijuce\_Exports:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'vstmoijuce' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [New-Item], UnauthorizedA 
+   ccessException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès '_Sauvegardes' est refusé.
+Au caractère Ligne:2 : 1
++ New-Item -ItemType Directory -Force -Path "$root\_Archives", "$root\_ ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ce\_Sauvegardes:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:3 : 5
++ if (Test-Path "$root\cettefoiscestlabonne") { Move-Item "$root\cettef ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...foiscestlabonne:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:4 : 5
++ if (Test-Path "$root\SUITE_MEOW_MAC_VST3_AU.zip") { Move-Item "$root\ ...
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MAC_VST3_AU.zip:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:6 : 1
++ New-Item -ItemType Directory -Force -Path $v3Dst | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ce\_Sauvegardes:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès '_Sauvegardes' est refusé.
+Au caractère Ligne:6 : 1
++ New-Item -ItemType Directory -Force -Path $v3Dst | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ce\_Sauvegardes:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowEq_v3_FacadeClassique_2026-12-15' est refusé.
+Au caractère Ligne:6 : 1
++ New-Item -ItemType Directory -Force -Path $v3Dst | Out-Null
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ique_2026-12-15:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:8 : 5
++ if (Test-Path $v3Src) { Copy-Item "$v3Src\*" $v3Dst -Recurse -Force }
++     ~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...icEditor_Backup:String) [Test-Path], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowEq_v4_ProQ4_PreDynamicEQ_2026-12-16' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...icEQ_2026-12-16:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Source' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...26-12-16\Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowEq_v4_ProQ4_PreDynamicEQ_2026-12-16' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...icEQ_2026-12-16:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowShared' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...2-16\MeowShared:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowEq_v4_ProQ4_PreDynamicEQ_2026-12-16' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...icEQ_2026-12-16:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Binaires_Compiles' est refusé.
+Au caractère Ligne:10 : 1
++ New-Item -ItemType Directory -Force -Path "$v4Dst\Source", "$v4Dst\Me ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...naires_Compiles:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\Source», car il 
+n'existe pas.
+Au caractère Ligne:11 : 1
++ Copy-Item "$root\MeowEq\Source\*" "$v4Dst\Source" -Recurse -Force
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...e\MeowEq\Source:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:12 : 1
++ Copy-Item "$root\MeowEq\MeowEq.jucer" "$v4Dst\MeowEq.jucer" -Force
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...Eq\MeowEq.jucer:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowEq\MeowEq.jucer», car il 
+n'existe pas.
+Au caractère Ligne:12 : 1
++ Copy-Item "$root\MeowEq\MeowEq.jucer" "$v4Dst\MeowEq.jucer" -Force
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...Eq\MeowEq.jucer:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowShared», car il n'existe 
+pas.
+Au caractère Ligne:13 : 1
++ Copy-Item "$root\MeowShared\*" "$v4Dst\MeowShared" -Recurse -Force
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...juce\MeowShared:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:14 : 1
++ Copy-Item "$root\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\Meow ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ST3\MeowEq.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\MeowEq.vst3», car il n'existe pas.
+Au caractère Ligne:14 : 1
++ Copy-Item "$root\MeowEq\Builds\VisualStudio2026\x64\Release\VST3\Meow ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...ST3\MeowEq.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:15 : 1
++ Copy-Item "$root\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowE ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...eowEq.aaxplugin:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin», car il n'existe 
+pas.
+Au caractère Ligne:15 : 1
++ Copy-Item "$root\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowE ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...eowEq.aaxplugin:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Get-ChildItem : Accès refusé
+Au caractère Ligne:16 : 1
++ Get-ChildItem $root | Select-Object Mode, Name | Format-Table -AutoSi ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\Documents\vstmoijuce:String) [Get-ChildItem], Unauthor 
+   izedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Impossible de trouver le chemin d'accès « C:\Users\brazi\Documents\vstmoijuce », car il n'existe pas.
+Au caractère Ligne:16 : 1
++ Get-ChildItem $root | Select-Object Mode, Name | Format-Table -AutoSi ...
++ ~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\Documents\vstmoijuce:String) [Get-ChildItem], ItemNotFou 
+   ndException
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

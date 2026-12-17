@@ -1,0 +1,14 @@
+The search for ""Pro-Q 4" "Low Cut" "Q" "vertically" OR "up and down" OR "mouse wheel"" returned the following summary:
+In **FabFilter Pro-Q 4**, adjusting the **Q** (bandwidth) or the slope of a filter (such as a **Low Cut**) can be handled in a few ways using your mouse:
+
+* **Mouse Wheel:** Moving the mouse wheel while hovering over a band's curve or dot adjusts its Q value (making it narrower or wider)[1]. For **Low Cut / High Cut filters**, scrolling the mouse wheel adjusts the **slope** (steepness) through stepped values[1]. (Holding the **Shift** key while scrolling lets you dial in fine/fractional slope values[1]).
+* **Dragging Vertically:** 
+  * To adjust the Q of *all* currently selected bands simultaneously, you can hold down **Ctrl** ( **Command** on macOS) and **drag vertically** on the interface[1]. 
+  * Alternatively, clicking and dragging vertically on specific parameter controls or value displays lets you fluidly change values up and down[2][3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETl9iviTn5lUEQnio8qrKqri8cir4SZNSmCq9eJhlyFsQ-fTMjbG-pl_q9UsAtZopGBH90Hvkb9afSRF_n2uOs8FqvECHihQGvMRQNA0wF-j_MIlWqgfEBn4QOBa7IqIdW-XvC32L6ODub)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYYdFQztO64_xiYHi3t9cZmGKCjOrwOZqMfjNHWU8uNkfZS8uTv4x4eyJbXKla9v_Ij2qVIiqvqPfd5UCU2nc3sIQlBN562b9lz0XVMmu-9D_rIxg2UI7dZIPWqbjHPqEDAZK45Ck=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF7zs0g3ke5wYUDTB4SdpmmZ2_f5UnDBZPwtksY8Tc6mQv8ZyuHDR2qPrQRtItVwEcmc645qfzGVLtxeWuD81ndhrOXeuKKsVg3Om3_GE7LPdTD4Ofbfpa5kiq8mn5tHXHvn3SvGNdfgyAiwBI7KTiVubrzmpM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,13 @@
+The search for ""Pro-Q 4" "low cut" "drag" "down" OR "up" "Q" OR "slope" OR "resonance" OR "stays"" returned the following summary:
+In FabFilter Pro-Q 4, when you are working with a **Low Cut** filter (or other filter shapes) and adjusting parameters like **Q**, **slope**, or **resonance** via the floating band controls:
+
+* **Dragging up or down:** Clicking and dragging vertically on the slope button or parameter value allows you to fluidly change the slope/steepness (or fractional values)[1]. 
+* **Behavior & Muscle Memory:** Pro-Q 4 updated several workflow interactions compared to Pro-Q 3[2]. For instance, dragging up or down or using the mouse wheel on parameters follows a unified direction logic (where moving/scrolling up increases values and down decreases them)[3], and creating low-cut filters via single-clicks in the interface was fine-tuned[2]. 
+* **Resonance / Q / Slope:** While traditional Q changes the resonance peak around the cutoff frequency for specific shapes like bells or cuts, the dedicated slope parameter controls the dB/octave steepness (ranging from traditional steps up to 96 dB/oct or Brickwall) and **stays** adjustable via click-and-drag or menus[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEp_RFMZMTLZtuW2261NCv_rteKS0kmeNU7xqTCG2Ea0u4eQtyco6qHvRg78o1bBkgtluUmK_OBIevSmUKxMyrl8QQZA7_tHDUbJLFZGd8snIwkjLw7bio1_3vUE4SX4hYeHm2URzmdSHBW8V8j)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH999ChTvGoSD9MBXoeTss7r8HadKV2W5rQcLiiWQoV1N_BYvH2bNKDX0GvXgoFbjDE5xV_B7diEQD_uo4_Fj5HO03hKqnqWYBnogS6Ln03HgMFF487iVDwSK_cebqsSJ0VkG2L-V0vU_KgH1K9c6nwWkyP0tesQMgSdZbdNA==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTJpOZl1CiXS6Nv93xwajd9jjvfwlK00K03cT5CCHSA57kUxqRddSnTLHppWiC9TznJciuVw_z8WYtsvAJ6CDq2Ny20FAD2ZpwzyQpdy0KFSxNcTR1xiLQXbeFTSH5xIkr3DiIZ6sbeZAEFaBWW4nmltZVQogeeQdOm5i2)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

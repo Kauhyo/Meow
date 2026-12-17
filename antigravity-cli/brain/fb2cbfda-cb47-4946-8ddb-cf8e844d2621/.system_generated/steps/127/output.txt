@@ -1,0 +1,14 @@
+The search for ""FabFilter Pro-Q 3" OR "FabFilter Pro-Q 4" "high pass" "drag vertically" "resonance" "dot"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4), you can adjust the **resonance** (Q factor) of a High Pass (Low Cut) filter directly on the interactive display by holding down **Ctrl** (Windows) or **Command** (macOS) while **dragging vertically** on the filter's dot[1][2]. 
+
+Here is how the mouse movements map out for a High Pass filter band:
+* **Drag horizontally:** Changes the **frequency** (cutoff point) of the High Pass filter[2].
+* **Hold Ctrl / Cmd + Drag vertically:** Adjusts the **resonance (Q)**, allowing you to create a resonant peak right at the cutoff frequency[2].
+* **Hold Shift:** Fine-tunes your adjustments while dragging[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjhxRnmDbp2H_Do5E_6x14tT78p98hElqABxntqyhZfCoLjPV2MDdZCEYWTqLf9Ju2eHq707RGcKZjeXKNsyx2iCiMRV2NtdlO3Xu5zfM3Pic5I_eTJTnrTqf25ScsDl9i-UYYs5L9qR88JzM=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFINpgnvevuv9rTYHB_3_mUiNRDbWCOQ0McrBCondu23I_QLi4jkWcJiYpdYt_fMTeb9CX2pEpVZH_vvsSRouQJ1wY_fKkCsHFQv8__KnBQJnjDau2GVHe7LjRd4Zylhpee2dt2-g==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrg5d7MBt_2oDKH2p_HU0U4wvQ6Z19wMMOuSbnxZEkAakvOAmWdx-LfMew9Dqpa62gQyzaOfmyVILAFaffM7DX24xrttER6KkD9dBkRXcS8HLLkagxps7jiPJRowQhytKge-rr0A==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

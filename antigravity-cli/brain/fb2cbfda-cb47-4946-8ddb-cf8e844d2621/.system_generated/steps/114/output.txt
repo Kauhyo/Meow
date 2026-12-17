@@ -1,0 +1,13 @@
+The search for ""FabFilter Pro-Q" "Low Cut" "dot" "drag" "horizontally" "vertically" "Q" OR "snap" OR "detent"" returned the following summary:
+In FabFilter Pro-Q, when working with EQ filter bands (such as a **Low Cut**[1] or any other band type), you can use modifier keys while clicking and dragging a curve’s **dot** to lock or constrain your adjustments[1]:
+
+* **Alt + Drag:** Holding down the **Alt** key while dragging a band's dot constrains your movement to either strictly **horizontally** (adjusting frequency only) or **vertically** (adjusting gain or Q only, depending on whether you are also holding Ctrl/Command)[1].
+* **Ctrl (Cmd on macOS) + Drag Vertically:** Adjusts the **Q** (bandwidth or slope characteristics) of the selected band[2][3].
+* **Shift + Drag:** Allows for fine-tuning your adjustments[2][3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEee8nAqy3ASDjwTs_AFEdjqpSgyviU6f1VVEuaEjYn3Exf9Z_Bjueveze7S7DHphBoRcSCAezn3_SKIdORTffTxcB7eMdKdblVy-u_8Nkz29bU9AL6dbIrjMMaad4yXIUB49rrtJwhQev3)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhUyaq8qmfT08Lui9-1UcS8cOREC34KNZt9KMS1Yj2Ng1IHQP7DyjI2cvn6nlpTb7j6NqEYtYSF02ro7DAxex4M1NM1VCY2wVHmLhMGnyjGXGueURUQCiaS2slI0nPOaDnb6hGwRY=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEee8nAqy3ASDjwTs_AFEdjqpSgyviU6f1VVEuaEjYn3Exf9Z_Bjueveze7S7DHphBoRcSCAezn3_SKIdORTffTxcB7eMdKdblVy-u_8Nkz29bU9AL6dbIrjMMaad4yXIUB49rrtJwhQev3)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

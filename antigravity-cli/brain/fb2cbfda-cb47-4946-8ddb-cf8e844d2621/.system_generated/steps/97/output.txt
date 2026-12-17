@@ -1,0 +1,16 @@
+The search for ""Pro-Q" "low cut" "drag" "vertically" "resonance" OR "Q" OR "stays on 0" OR "does not move"" returned the following summary:
+In **FabFilter Pro-Q**, if you are trying to adjust the resonance (Q) of a **Low Cut** (or High Cut) filter by dragging vertically, you might notice that the Q parameter appears stuck or "stays on 0" / does not move[1]. 
+
+This happens for a specific technical reason:
+
+* **The 6 dB/octave limitation:** When a Low Cut or High Cut filter is set to a **6 dB/octave** slope, **it does not have an adjustable Q setting**[1]. Because a 6 dB/oct slope inherently lacks a resonance peak, the Q control is disabled or unresponsive, making it look like it's locked at 0 or won't budge when dragged[1].
+
+### How to fix it:
+1. **Change the Slope:** Click on the slope button for that Low Cut filter and change it to a steeper setting (such as **12 dB/oct, 24 dB/oct, or higher**)[2]. 
+2. **Adjust Q normally:** Once the slope is set to 12 dB/oct or steeper, the filter introduces a resonance peak, and dragging vertically while holding **Ctrl** (Windows) or **Command** (Mac)—or using your mouse wheel over the band—will successfully adjust the Q/resonance[2][1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFmfvlDKoSuk46bSI4B0n8nojdhSw07fsDMpzNL51fpZDl5NXzHYFKvm9Hmx96kjoKtzWwkPuSA6dwQvU8ABdPLjgkFbauAJ37Gmk-yE0vzfFhMNvqxUuxMp_ExVUNk1ROxOsJ2k_0=)
+[2] [zzounds.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfS2tgPJecRAGtzvySTaWlFt7ctKYm0nHvPBgT9vLW8NfIAfhQPr2x212ngJYcLAL2IxkYoM-wUq5Zy6TwPZ9NjzIV2-muhMDwNbvJAWbIujWcu6Wo9NLuu3AG5jVLLO-W6bW-LXpKhB_W2TISmqypcUJaa_6Nf6u0-fVL4DUrOuCbZ61xYS8=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

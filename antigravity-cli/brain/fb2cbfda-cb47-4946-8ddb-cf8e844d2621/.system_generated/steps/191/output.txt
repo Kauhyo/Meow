@@ -1,0 +1,21 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "dynamic" "ring" OR "outer ring" OR "Alt" OR "AUTO" "threshold"" returned the following summary:
+Based on FabFilter Pro-Q's help documentation regarding dynamic EQ bands, here is how the dynamic range ring, threshold, and `Alt` key shortcuts work:
+
+* **The Dynamic Range Ring (Outer Ring):** 
+  * The outer ring surrounding the Gain knob (or visible around the band controls) is the **dynamic range ring**, which sets the amount of dynamic EQing (ranging from -30 to 30 dB)[1]. 
+  * Adjusting it to a positive value enables expansion, while a negative value enables compression[1]. 
+  * You can adjust it directly by dragging the ring/indicator, or by hovering over an EQ band in the display and **holding down the `Alt` key** while using the mouse wheel[1].
+
+* **Creating Dynamic Bands with `Alt`:**
+  * You can instantly create a dynamic band (initialized with a dynamic range instead of normal gain) by **holding down the `Alt` key** while creating a band—such as `Alt` + dragging the result curve, `Alt` + double-clicking in the EQ display, or `Alt` + `Ctrl` + click (`Alt` + `Command` + click on macOS)[1].
+
+* **Threshold and AUTO Mode:**
+  * By default, dynamic bands operate in an **Auto mode** (toggled via the expand `>>` button in the dynamic controls)[1][2]. 
+  * In **AUTO mode**, the attack and release are automatically set, and the **threshold is constantly adjusting** dynamically to the level of the current band-limited input signal[1]. 
+  * When you expand the panel to manual mode, the threshold slider displays an **'A'** at its top maximum value to indicate it is in Auto mode, which you can then click and adjust manually[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFXg4jY-LcKHupGUmT6VmWJFFo1YpomKnMg8_RoxHFBP36gkOA6F4hUrZUkb1a3U7hRQpI48AgH_2rW49HCOX7Kcl0XpYY9dMtcD5BLP25vzIXTJec1yLKs2WIBMAhVMa5NYB06cH1HDw37xg==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwQ3xPM6kAsh7haAwX3ZnyPR3RttBp_gQt7EF0lb0yJdfiyvgHQyEbZveLyLxnAf-fh00A7WA_ZQ6OBeTHZ5Fm0D4lCf6jfyAPtaMjmU1e-F2UcYn8t3XD74Ba7jJmL6PbziI2GrokQAb49AqDK7zJw15aI2g=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

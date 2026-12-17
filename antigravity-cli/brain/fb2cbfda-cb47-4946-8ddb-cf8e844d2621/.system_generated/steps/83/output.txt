@@ -1,0 +1,26 @@
+The search for "site:fabfilter.com/help/pro-q/using/eqdisplay.html" returned the following summary:
+Based on the FabFilter Pro-Q help documentation regarding **Display and workflow**, here is a summary of how the interactive EQ display works and its primary shortcuts[1]:
+
+### **Interactive EQ Display & Workflow**
+* **Overall Curve:** The thick yellow curve visualizes the overall frequency response and combined dynamic behavior of the equalizer[1].
+* **Creating Bands:**
+  * **Click and Drag:** Click directly on the yellow overall curve and drag up or down to instantly create and shape a new band[1].
+  * **Click / Double-Click Background:** Hover anywhere in the display to view a subtle curve preview, then click or double-click on the background to add a band[1].
+  * **Contextual Shapes:** The type of curve created depends on where you click[1]:
+    * Double-click in the far low area for a **Notch** filter[1].
+    * Double-click in the far left or right areas for **Low Cut / High Cut** filters[1].
+    * Drag near the left or right edges for **Shelving** filters[1].
+  * **Modifiers:** 
+    * Hold **Alt** while creating a band to make it a **dynamic band**[1].
+    * Hold **Alt + Shift** to create a **spectral band**[1].
+    * Use **Ctrl-click** (Windows) or **Command-click** (macOS) if existing band selections change the single-click behavior[1].
+    * Use **EQ Sketch** to draw multiple bands with a single mouse gesture[1].
+
+* **Selecting Bands:**
+  * Click an EQ band’s dot or its surrounding colored area to select it[1].
+  * Click and drag a selection rectangle across the background to select multiple adjacent bands at once[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEB-zMzLWzIyEjmWKiTNPahWRKarelllMkLHG4JjTtYfNIc9Bq5xdmDlmIz69FrABme3xmpnwlrBApa7WtUuz9UiMpXzhU5QH9L5F4AsRmv3xvAGGd0a269LxGv6Zg1hA6dW9XUWDhJ1ubv)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,12 @@
+The search for ""FabFilter Pro-Q" "low cut" "dot" "-3 dB" OR "0 dB" "cutoff" "curve"" returned the following summary:
+When using the **Low Cut** (high-pass filter) in **FabFilter Pro-Q** (such as Pro-Q 3), users often notice a unique interface design choice regarding where the interactive dot (handle) sits relative to the filter curve[1]. 
+
+### The Dot vs. The Cutoff Frequency (-3 dB point)
+* **Where the Dot Sits:** Unlike many other EQs where the filter's control point sits directly on the -3 dB down point of the slope[1], FabFilter places the band's **dot (handle) higher up** (typically aligned near the **0 dB** line or along the upper shoulder) relative to the actual cutoff slope[1].
+* **What the Cutoff Frequency Means:** By standard acoustic and filter definition, the **cutoff frequency** ($f_c$) of a Low Cut filter is universally defined as the point of **-3 dB attenuation** (where the signal is attenuated by half its power). 
+* **Why Pro-Q Does This:** FabFilter separates the physical grab-handle from the exact mathematical -3 dB corner for UI convenience and cleaner visual workspace management[1]. This design choice means that if you look strictly at where the dot is anchored on the grid, it does not directly spell out the exact -3 dB frequency coordinate[1]. Instead, the actual -3 dB point sits further down into the slope depending on the steepness (slope order, e.g., 12 dB/oct, 24 dB/oct) you have selected.
+
+Sources:
+[1] [kvraudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxznDmnhDscG3_7tZyX00uvjZGc64jcTFCpVUY58EW0eBgD_LsbBOtC5yEHtjICw0xtMnFZ2eW59tV8yu7c1q_03NRjA18h0TCZECrmHoQAR9bM5xYjFh9au5nYg6RVT8NKPzDjsiK8ysaTA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

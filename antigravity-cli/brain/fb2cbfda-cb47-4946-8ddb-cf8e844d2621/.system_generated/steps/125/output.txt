@@ -1,0 +1,30 @@
+The search for ""Pro-Q" "low cut" "dot" "0 dB" "line" "stays" OR "always" OR "fixed" OR "locked"" returned the following summary:
+When working with **FabFilter Pro-Q** (such as Pro-Q 3 or Pro-Q 4)[1][2], a common point of confusion or workflow preference revolves around how the filter's **dot** (node) or the **low-cut filter curve** behaves relative to the **0 dB unity line**[3][4]. 
+
+Depending on whether you are looking for a fixed behavior or trying to troubleshoot how the filter anchors itself, here is what typically applies:
+
+### 1. Creating Low-Cut Filters Near the 0 dB Line
+* **The Gesture:** To create a low-cut (high-pass) filter quickly, users usually double-click or drag near the bottom-left or directly along the spectrum display[5][2]. 
+* **Behavior Changes Across Versions:** In **Pro-Q 3**, clicking very close to the 0 dB line on the left side easily yielded a low-cut filter right where you clicked[3]. In **Pro-Q 4**, FabFilter fine-tuned band creation[3]: clicking close to the unity line or corners defaults differently to accommodate shelving vs. cuts, which occasionally catches muscle memory off guard[3]. However, clicking directly and very close to the unity/0 dB line still initiates the low-cut behavior[3].
+
+### 2. Does the Low-Cut Dot Stay Fixed on the Line?
+* **Frequency vs. Gain:** Unlike a Bell or Shelf filter, a **Low Cut** (High Pass) filter cuts all frequencies *below* a certain cutoff frequency[6][7]. Its primary job is rolling off energy into the floor, meaning its "dot" represents the cutoff frequency point (typically locked at or sliding along the slope threshold rather than having an adjustable +/- gain knob). 
+* **The 0 dB Intersection:** The filter dot or the point where the curve crosses the **0 dB line** defines your corner/cutoff frequency. Once placed, that anchor point stays fixed at the frequency you set unless you actively click and drag it horizontally (to change the cutoff frequency) or adjust its slope button (from 6 dB/oct up to 96 dB/oct or Brickwall)[6].
+
+### 3. Avoiding Unwanted Overall Gain Shifts
+If your concern is that adding a low-cut filter or moving its dot causes the rest of the spectrum or your overall line to shift:
+* Pro-Q’s main yellow overall curve represents your net EQ curve[5]. 
+* A standard low-cut filter should leave everything *above* the cutoff frequency completely untouched (flat at 0 dB), provided you haven't introduced resonances or steep phase-induced bumps right at the cutoff corner (which can occasionally happen depending on whether you are in *Zero Latency* or *Natural Phase* mode)[8][9].
+
+Sources:
+[1] [musicmanta.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHN_U9hat3Ta8OOfq1aFFupMeoIg9xTFxiNIBm5gwTf7wYlO5wScp51LJKC7w_ImOBAZWFa1TsUgCBMq2AJ_wY5zcjRYLUXVcgE2H7ROaRBIoJS4CpNPtn_AwAYY6w7jWSVS-hf49ESJcezuGYZvZNYLWA9I-dFQKV84A==)
+[2] [youtips.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQH1VjjSq5GV7HeNwngpIzoiHACFO6ITkXCtYFNZndcqMQ3-16biCKIJkUGH-l-JpjtaNdGlqQelIDV5K30zza1_gq56uPdh9wf--hMJ-D1ybF8ue5luXRfdPAx_7UVi2LC_DeP0zkZRNCeS4KzRXdOpP_eZMSBw8839II4yL9OybZ6bl4y2wIng1eE9eEeSt_2tXd)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF42YiUGL8siBAekWySrshH8-PA606ENj1g3MfOxzSgDKOOBUHHy7UUkYsKyr3A7Q-yH1T_eXjJk2voQrOaS8j38vCdY0PT7oxINGnYqi73Nr6uyFXDEC7WGgidwCqRw1y0Qsu9h_iBdx4tQ6JkfSfHoGScT3PAhHNjNc_9lQ==)
+[4] [ntrack.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDH7U1uRjCZh0jGNgzap9MkwfrqXcm8ITdFemLpTzo4Pw9tkPr3-FI_FB3un4WZFOwmmXxnJqwjHSKv19mOea3yKtBHRkFM0ulNS8lArpWDxCwrQ1CVYy9OmG4zHB4ZLDqOEjcQ5-iVxYIZ87ZlA0ppc9Rn1oCNJkVKelTbA7Xro2NJXlFFElHB6lE3mE0NP5yk9MfPvRI7EnCpnAX9OUlWwKxMmvES3SwjHGm8Tg0MKZ95hnycaJ6NOgWQg==)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDFoy9mHaT6dZLySotlRdKMEwaBv1B105EavIFf8ov3NtV4R4dowIQlbus0JxMXOSCUdRBbDIg0NNceCKNzPrc5v6UJgilA03gh3ODbASrLstua8m_Z_PWk9PDWbRZUBSg_nkwNNfbjprh)
+[6] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFpW0o2Z_1qTc6-hMZNyYj8lN6Xmsc_nlmA0WeEeTQGZY-n8SrQb04uUJr8R_Re16GKgIEdZG7KW10Y1l9OeKafqU1wEPuibZUehDbyv5uxg39HBhqa8DOFL_iiXgSjqKva7evq5tcyrx-BUWJE)
+[7] [woodandfirestudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvhoO4YE5H5qu-wKpJcwmARyJf1Vtup5P-C-aascTzcEMzvYjhsog6c40rpKPZq4w3Dp0-nuTNKKLzeSd8RvpuuvCW0-DAgaSItPIIxRNKooPiaZI_ut-F-GacVYHx5Xv0QznNlSivoFJZ9ILNcg==)
+[8] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECd7aXXG9YHI1jTUoOtVGONNeAlerCKChmI5OC67c0BhW-Y9fHqxU147s_z2Yfv0Qn2Z88aPJiIZeU-RwazDbu8DoGTUdhEI7ylOdVOxYEKnfvwFxs-WoSCSThUOcDfc72ZHb0GSS_CPyNXK_pxQ0vlpZUhnaBxb6IIGM8swWCYbtzWkX2WF5Id9S91_FGmJSeMy0KmPdBdj9oLFskVFZTEQ==)
+[9] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCRFofZhtkWwRXyoiXleehBJpab8nzC2usRYEcDFJjLKc5yXlnLmov9wdvGfduwrQscVJFo3x25isJB-8lMdiaqRIvJoiP_lr85ypRPmeg7Vk5t_bdAYYqJ7F0KUPfKndv0AfRxZK5yUjQbf2b_Cs=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

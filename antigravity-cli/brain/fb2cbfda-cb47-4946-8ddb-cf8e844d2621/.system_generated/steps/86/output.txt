@@ -1,0 +1,23 @@
+The search for "site:fabfilter.com/help/pro-q "dragging vertically" OR "drag vertically" OR "Low Cut" "drag"" returned the following summary:
+In FabFilter Pro-Q, how dragging vertically behaves depends on the context of what you are interacting with (such as the interactive EQ display, knobs, or solo mode):
+
+* **Interactive EQ Display (Creating/Editing Bands):** 
+  * To add a new EQ band, you can click on the overall yellow curve and **drag it up or down**[1]. 
+  * For standard filter types like Bell or Shelving, dragging vertically adjusts parameters like Gain. For filter types that do not feature a Gain setting (such as **Low Cut**, High Cut, Notch, or Band Pass), dragging vertically or holding down **Ctrl** (Command on macOS) while dragging vertically can adjust the Q/resonance or slope characteristics depending on the exact interaction mode[2][3].
+  * Holding down **Alt** while dragging constrains movements to horizontal adjustments (frequency) or vertical adjustments[4].
+  * Holding down **Shift** while dragging allows you to **fine-tune** values[5].
+
+* **Knobs:** 
+  * Knobs use vertical drag mode by default: click on a knob and **drag up or down** to rotate and adjust the value[5]. 
+
+* **Solo Mode:** 
+  * When using the Solo feature on a band, you can **drag vertically** to adjust the solo listening level[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHYayhhbArDP_pOYczHCK0RRIvIPeyHy7GfhqZYbKuOnSKFhNHA94dH8h5vAGl_F9WJ4tazxHgIOZwrBqczTeZ-zx6RkfZqYOU2DKXOijEGHN2PZDy6GN90MtrbgHE54e3kAXdC1FsC4p-m)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPtUhw11a1cBwKEBtN1dcj66JtXmACXPczE3Ujqz3BZwo2UpuYzJSoea47tmWH0V-ubEWrpC75JZdHIIkadNV2vsoASlmTiMpA_ar1cUamagh06qKR2s-Fzy8Nvdq2EsAWv-xvmQ==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbb_lOGrybSqeG_QH0gbA0azpMVjkwl33-hRyb5cN0cAp0Xq1rEH7ca-N1Cby9JuNaIjjvza3rA1CnBJzNe5qH5HESXzF1DH4sXQnm4vRUpxSlBi13CBpMaF3VG9Y8LV5QVgYJ5IikbBtM)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE-x0ENThdYYmrQrAvch3amRf6K0xBVaNGLuv4WaAFQBQkHLwvaiQAzSupNaDNeTLd8d0BTJJWTymh4gKfUeSN7SJ2l1XiEI7mT4sXptdovRA0YtqIzJ3qp9k_N8Uiez0upJPpSFajNidXY)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHi2Nj5hnfusEYHt5T6D81dmG_afZr7E_NovTD27dI3iNzxxnZOlNS_flWAB4KMkYODGmBcQG7gpbjxDNFAE5IT55wMSY2oNy-1dZO1nrkgRxl9KzF8lVrLd_iem3XjIgQmZFp96jw=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

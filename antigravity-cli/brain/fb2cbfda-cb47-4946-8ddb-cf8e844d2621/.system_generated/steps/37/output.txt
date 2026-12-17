@@ -1,0 +1,29 @@
+Command exited with code 1.
+
+Command output:
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem 'C:\Users\brazi\Documents\JUCE 2\JUCE\modul ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...aphics\contexts:String) [Get-ChildItem], Unauthoriz 
+   edAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Get-ChildItem : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\JUCE 
+2\JUCE\modules\juce_graphics\contexts», car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Get-ChildItem 'C:\Users\brazi\Documents\JUCE 2\JUCE\modul ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...aphics\contexts:String) [Get-ChildItem], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 
+Select-String : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\JUCE 
+2\JUCE\modules\juce_graphics\contexts», car il n'existe pas.
+Au caractère Ligne:1 : 299
++ ... xts' -Name; Select-String -Path 'C:\Users\brazi\Documents\JUCE 2\JUCE ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...aphics\contexts:String) [Select-String], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 

@@ -1,0 +1,16 @@
+The search for ""Pro-Q 4" "Low Cut" "Q knob" "dot" "0 dB" OR "peak" OR "vertical"" returned the following summary:
+In FabFilter Pro-Q 4, when working with a **Low Cut** (or High Cut) filter[1]:
+
+* **The Dot:** Clicking or interacting with the band's interactive **dot** on the EQ display allows you to select, bypass (via Alt-click)[1], or change the filter shape[1]. 
+* **The Q Knob & Slopes:** The Q knob adjusts the bandwidth/resonance of the filter[2]. However, note that a Low Cut filter set to a **6 dB/octave** slope does *not* feature an adjustable Q setting[3]. Steeper slopes (like 12 dB/oct up to 96 dB/oct or Brickwall)[1] interact with the resonance/Q differently.
+* **Vertical Control:** All major knobs in Pro-Q 4 support **vertical mode**—meaning you click and drag up or down to rotate and adjust parameters precisely (holding Shift for fine-tuning)[4]. 
+* **0 dB / Peak / Cut Behavior:** Unlike Bell or Shelving filters which center around a **0 dB** gain level or boost/cut peaks[5], Low Cut filters fundamentally attenuate everything below a specified frequency threshold rather than adding gain around a 0 dB center point[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iMFUpmXWC_lhIJDiAOhgMZAZUx5_1CXulf4QmLWPNewPJT6vaYQK8i3rnsIBg2VbCkCOPjzQeZYtaZZxQEExyUGdzqUIw6r3e4iByL_o0sbJoAOyu3NzdPHUuQukva9HWVO81UjEoV-bhWM=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6iMFUpmXWC_lhIJDiAOhgMZAZUx5_1CXulf4QmLWPNewPJT6vaYQK8i3rnsIBg2VbCkCOPjzQeZYtaZZxQEExyUGdzqUIw6r3e4iByL_o0sbJoAOyu3NzdPHUuQukva9HWVO81UjEoV-bhWM=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW3-T5Tot9NmL6e-r1BKRBNGPS0G_2NHpUxskd-SvGjSNuStTLjVDVBev25vUBgm34-8Z3SvU7kedplcRmUn1FAhyv5GNyqq-JU9jI7EHKviXG5H4Lvsqa8o9-xd47fEKTAXNQkA==)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGdQzlk_2BKPyjHa-KiUaeLLYDudEZ65I7mT5266G13UjSB7ZuWCmQ64k7UH32HZM9snYbBj0bGMvOF57KOaKp9BGYwL9rI0rEDPo63mkd9O5T_MFR5gw8OCmpQXKCI-KCGMB3BVw==)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGp_Q9Dw9I4dG0-ZkfHVgvhAJn3-ZgBZyN9KUIXm7RRMKfrseQy5O-RCKwjcZbbvw2NJ3NIzBrlKhqoD8u5Uja2x5LU_dNTeQWTF1yxRAS6C6teEEY86o4u6yK_Lzcymf9F1oRiQIMLi2etLVizouP6agnOrQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

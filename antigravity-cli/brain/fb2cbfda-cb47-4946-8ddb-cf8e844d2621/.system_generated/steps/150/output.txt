@@ -1,0 +1,25 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "Low Cut" "dragging up" OR "drag up" "resonance" OR "nothing" OR "does not"" returned the following summary:
+When working with **FabFilter Pro-Q 3** or **Pro-Q 4**, behavior regarding the **Low Cut** (high-pass filter) and dragging or adjusting the interface depends on whether you are adjusting the filter's frequency/cutoff or its resonance (Q-factor). 
+
+Here is how the mechanics work regarding "dragging up" and resonance for Low Cut filters:
+
+1. **Dragging Up Changes Frequency/Placement, Not Resonance by Default:**
+   * If you click on the overall spectrum line to create a Low Cut, or drag an existing Low Cut band **horizontally** (left or right), you change its cutoff frequency[1]. 
+   * If you click and drag **vertically (up or down)** on a standard parametric bell curve, you change its gain. However, because a **Low Cut (High-Pass) filter does not have a Gain parameter**[2], dragging vertically on it typically does nothing to the gain. Instead, to change the *resonance* (Q-factor/steepness) of a Low Cut filter in Pro-Q, you must use your mouse scroll wheel over the node, or hold and drag while modifying the Q (depending on your modifier keys/preferences).
+
+2. **The "Resonance Bump" at the Cutoff:**
+   * When you drag a Low Cut filter up in terms of *steepness* (e.g., changing from a gentle 12 dB/octave slope to a steep 48 dB/octave or 96 dB/octave slope), or if you increase the Q/resonance of the filter, a natural phenomenon occurs: a **resonance peak (or bump)** forms right at the cutoff frequency[3][4]. 
+   * If a user expects a clean cutoff and drags things aggressively without realizing how high slopes affect resonance, that unintended resonance bump can boost frequencies right at the edge, causing low-end mud, unexpected clipping, or triggering downstream limiters[3][4].
+
+3. **Alternative Workflow (EQ Sketch / Double-Clicking):**
+   * In Pro-Q, double-clicking in the far-left area of the display instantly spawns a Low Cut filter[1]. 
+   * In **Pro-Q 4**, features like *EQ Sketch* allow you to draw shapes across the display to instantiate filters[1][5], but if a specific gesture or drag action feels like it "does nothing" or results in "nothing," it is usually because vertical mouse movements do not alter the gain of a cut filter (since cut filters are fixed at the baseline and only their cutoff and slope/Q can be manipulated)[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDG3_Y5wIVSJYTpYhyWRBZC8l-yWTvsUSWt1O-Eke0vzisXRTTrBa5ZN7WhvC5Mp3fgvo63KZON93uLwWhN_SZNLy7kL2wSg7ckGjhkjBYFY8EW7VWn3zwcwGtJUkIOXHXQhEfkY7EwuEk)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYxiOWVrPEe10mCQv469gw7p0pKzlT03e9yAtkivq6oVCfRjGKS4qsw_synu8Rk_6zNSS4U_RtFgwPUf-7_XhAE5ipf1yuwNoeNO6jAWd8oFP54cRsFra39jWRf3aqf1AyH_lwVO3V)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3-gGpkbvqQicDeoFZt4_D7TSLmkzD2tt0ihNMqG48z775dh1E_7WYr8A8KNskTbXsjyp4J_pxnVjCaeQkyhTIfH3Io_hwH9UNiDpzn9U1oQXdzSgPOJn-RhdLbPc-CBgD9yVX9eWbsqWXslpSSVB6uCa5oo3adVU4KnOaERCAeVOOUh0PWmcl3sJO2auGPcXL1_9z6GXKWtndyo9XTXjDSg==)
+[4] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3-gGpkbvqQicDeoFZt4_D7TSLmkzD2tt0ihNMqG48z775dh1E_7WYr8A8KNskTbXsjyp4J_pxnVjCaeQkyhTIfH3Io_hwH9UNiDpzn9U1oQXdzSgPOJn-RhdLbPc-CBgD9yVX9eWbsqWXslpSSVB6uCa5oo3adVU4KnOaERCAeVOOUh0PWmcl3sJO2auGPcXL1_9z6GXKWtndyo9XTXjDSg==)
+[5] [mixinggpt.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdgxTglPVWNcd6tlFwh4CEJG5QTqbjDP8v-jx5L8n93R-NGkZ04eVsasH7mTy1MmFpojP4qb2Qxaaen9kMBFEuoPccfUooTqmG3Tf8GEVIgLB-t9XiMdd9xU14lH8qL49HlnPWx2bs2GARRpN2v3iiNMUB73c=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

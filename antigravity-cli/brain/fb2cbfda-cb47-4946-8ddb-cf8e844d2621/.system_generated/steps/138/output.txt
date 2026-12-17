@@ -1,0 +1,34 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "Low Cut" "Q" "48 dB" OR "24 dB" "Butterworth" "Chebyshev" OR "resonance"" returned the following summary:
+When configuring a **Low Cut** (High-Pass) filter in FabFilter **Pro-Q 3** or **Pro-Q 4**[1], you have deep control over the filter's slope (ranging from standard options like **24 dB/oct** or **48 dB/oct** all the way up to 96 dB/oct and **Brickwall**)[2]. 
+
+Here is how these concepts and technical terms relate to Pro-Q's filter architecture:
+
+### 1. Filter Slopes (24 dB, 48 dB, etc.)
+The slope determines how aggressively frequencies below your cutoff frequency are attenuated[3][4]. 
+* **24 dB/octave:** A standard, musical steepness (equivalent to a 4-pole filter)[3] that rolls off low-end rumble while maintaining a natural phase response and minimal artifacts.
+* **48 dB/octave:** An 8-pole steepness used when you need to carve out the sub-frequency range more aggressively[5] (e.g., completely isolating a vocal or instrument from sub-bass mud).
+
+### 2. Underlying Math / Filter Types (Butterworth vs. Chebyshev / Elliptic)
+* **Butterworth Response:** Pro-Q’s standard high-pass/low-cut filters are implemented using high-order Butterworth (or Butterworth-derived) topologies. A classic Butterworth filter is designed to have a maximally flat passband (no ripple)[6] and introduces a standard **-3 dB attenuation** right at the chosen cutoff frequency[4].
+* **Brickwall / Elliptic Filters:** Pro-Q features a **Brickwall** slope option for Low/High Cut filters[7][2]. Under the hood, this is a very high-order *elliptic* (or Cauer-style) filter[7][8]. It achieves an almost vertical cutoff slope[8] by introducing a tiny amount of passband ripple (around 0.05 dB)[7] to maximize stopband rejection.
+
+### 3. The Resonance / Peak Trade-off
+When you push a Low Cut filter to steeper settings (like **48 dB/oct**, **96 dB/oct**, or **Brickwall**), you inherently run into physical and mathematical side effects near the crossover/cutoff frequency:
+* **Resonance Bump:** Extremely steep slopes often cause a small frequency build-up or "resonance bump" right at the corner frequency[9][10]. This can inadvertently boost peaks, cause clipping[10], or introduce unwanted low-end weight/distortion on a master bus or heavy bass track[9].
+* **Phase Distortion & Ringing:** In Zero Latency or Natural Phase modes, sharp slopes create phase rotation. If you switch Pro-Q into **Linear Phase** mode to fix phase shifts, ultra-steep cuts (like 48 dB, 96 dB, or Brickwall) will produce **pre-ringing**—a smeared, transient echo preceding audio hits[7]. 
+
+**Practical Tip:** Use gentle slopes (12 dB or 24 dB) when you want a transparent, musical roll-off[4]. Reserve 48 dB, 96 dB, or Brickwall slopes for surgical cleanup tasks (like removing heavy sub-sonic rumble or isolating tight frequency bounds), keeping an eye on your meter for potential resonance peaks or low-end clipping[10].
+
+Sources:
+[1] [groove3.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHQAwYt2UvZ0cAIRW7vg6easjX3LcuREZaD7dwZLFzNfa233vQ4AhpAQt0RwNloZgk1WnCq8GsvbJqg83ucCfRZM3KnQpJRCHZh9IRNsc2X52oQ0dVspLx3g3oJi5-P6eeD8F3PQ_VC2enZ3ljvaK0t)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGeSqMfBWSvfOU9z0MUKsrkU0YOkps-vD1Be601mYTbMLzV1yRVA1hhOx3HnGCiuivCEh89bKe8ezgRNbfwHMMZUUDOPePqSb1WQmVwGrOEAQU4F-bRO2FFqa7n282QlMmPcTnP5JGr62rThTJ_)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEiAza31GCqwj8JTiqps--BhyU0tZ3ZFQKmlUqQ_DghswO7bTsMStlpBBeHFH8aUcXHraaJCEQ1TjoOJIhA_Y5UcEAhB_Tvdl-32TzY9_xEuGTHWN70lXtgnT6mqcdotwRaPsm0dVNopH9Wz_2x0TnFqmx7BsQKX0V-L-x9SZd5)
+[4] [sonalix.co](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG_cFeQG4GnLYi2eibQb6urJ3y3WSb23sRVS2R42wWvG9VWRN9cXFgrzVIiUHUBBMwtIaiYfBHvv_o6YFU_CZxh7s-vfGOtTIMqd3dyrZSnyc8nwEpRwJ9eAuXpImM-c21H4jI6AAMfHft9Cw==)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPC4N5Ffbf-kq-rDt2LDVeG8p_vm7_ZSRQjQ2XJ9qVzPWnEKfa6NLsphhqWJJu7sbpx6LNHxIchUf5HG4jL_mHcUR_3K1caaXop2zpU0Y9cyMgjR5znYOllHkjT_NmygZiEEXFwKydZrEQtOTi-kNkh3IKLBXMGK7jm_iU-xzT)
+[6] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCxmBXokzgl-G6hGdHFi24zxi4satwQEqQ2WOZRlGyKxKD8WmrG6478ktMP_bfe2LmvkWqUBLvZ8VWS8BwrP8WRDG6NoVfmhqAjdZ1TZBkwPXnKB1eb87XzXUAyAZxrLM=)
+[7] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHSNadfADRescyjrUxDbG3Bo8f9wE7ekmKenpEPeQ6xmF0l6Tv8e6rGo_oA-o7rzORJ_KcrRqjqAIdcREQIkrT5OO8Dg5BpgtBSXniFjLpa66eRCRQ_QH3JBxk6RjXhlYgCAclM1tv33tD5PODqhT_BnLr17wPamls7_BPEPw-18z4=)
+[8] [audiosex.pro](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQERnI5xuvgSlEHdp74QqvPjdDzq7v-bGYSny7ScVIyN6Ugu89-0lg8TjLw6DRHsa92j7hzUPe70lx5lO41OnTSfRzwUQ9zgL-WCEBlurjTK3FVC8AWSeFZVmJnOldLZp9TmzyLNP5-bTsLRD2B0M35mxIQBCK4kI2u23PXG8wEJGA==)
+[9] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMhxEjgW4TK4IoZZRv1s1ZE5oq8IOPW0oFA5PaaACWdx1RX6z1gs-EXaARnmlT0eAr224ib5uxz7i9cUYJQwecEK79jXQshLu7-cwHwIro0eweVsDlrn4GaabGk3lVL8ckEi2ZToAebfMG4eLWFG5l6B_Uuu373rouO_64KocKCClVr9MJuhyfZ9CAsiBcGpyYCH0qe8iaW9c_GjWUhHq96A==)
+[10] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG5cQPxbR7NUWyILQzh-8b3SvFqZDz7wRx6CHR_g0GAV5u_cHFcBeS_x0R6Uu_7tqYsd1v00SAI2wBmJHQLmbk30cazOYHYVt3On9uiC6vofEI4us3Q4ERbCs3SykkCosOtYW1HzCXeTnlpmO-FkDg5KVmg-ykCq6uEUwr06Gb4ESK8eJ4fQWmHrGO16-rW2wt__J5Iu8UGGJhHz2Z8kg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

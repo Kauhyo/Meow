@@ -1,0 +1,18 @@
+The search for ""FabFilter Pro-Q 4" "Low Cut" "High Cut" "gain" "0 dB" "vertical drag" OR "drag up"" returned the following summary:
+In FabFilter Pro-Q (including Pro-Q 4), **Low Cut** and **High Cut** filter types do not feature a **gain** parameter (their gain is inherently fixed at **0 dB** because they completely attenuate frequencies beyond their cutoff point rather than boosting or cutting them like a Bell or Shelf filter)[1][2]. 
+
+If you are trying to create or manipulate a Low Cut or High Cut filter using mouse gestures in the interactive EQ display:
+
+* **Creating the filter:** You can double-click in the far left area (for a Low Cut) or far right area (for a High Cut) of the display[3]. Alternatively, clicking and dragging vertically or horizontally on the overall curve preview can generate filters depending on your gesture[3], or you can use the new **EQ Sketch** feature to draw curves freely[4].
+* **Dragging behavior:** Because Low Cut and High Cut filters have no gain parameter, dragging their band dot vertically does not change a gain value (unlike Bell bands). Instead, dragging them moves their **frequency** cutoff point[5]. 
+* **Adjusting Slopes:** To change the steepness (slope) of a Low Cut or High Cut filter rather than its frequency, you can use the mouse wheel over the band or its slope button, or hold **Shift** while dragging vertically[1][6].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHx5BFj3QGoFA_3gRnfwcAJgo4yXQJqw_ebZ81fJBwwXPX6008cQxkdZyaU-oHSz24orXxlhObwbM1CUz1kKQTg9LPWJ1-qd-kAgbZ3-GO3p292x0NnW4LwuFBOJdE2KwGd9WpyYcsk1WebJNdPn6fOg-f7nHI=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHr7AF8MrepSZCKOobyC6FVRdCbQ4CPAn9w6Xu7DY4ht1j6M4R9D3obs9dn4sM3RWoxEkQyW7BkaGwNEgw5tIG8g7YItFofliih_dfT_BXI-D2n-oKVKj6odjH-5VTGTd7qPb-Xk5g=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFrNaTOKSA4bsoH1-Y9JcMFzKsraRIsGWiVUtt2JIJ8AbmiPazmZs9BqEZLHFmQmvXUy4gYUvpq69nwKto5rGge7Mgyz8EgQDwdGcIBpN9njhHf_8kig6L9JvGxBkkldUdw-WvJBDw4tBOq)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHyN-KCyUWbfKJ69Tz-qCNrH-uqynddW-aZFXSD4SZ_cbsofv0cY9dJp2somUicIxBgxZ3cjX2tlyYGACljRrTg3RQToGykAOrG65rrleQK4vjnWqNivzxeLp2gtOvgaKWMmrKcbP7f-fIkZ4Wdm0CN6sm5Gv8KTkus1my9kjmRCUsFMtxco0uY0v5rgA==)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFTL6gbPuhRlGCxvNy-emN1Klcdh7NTOxDNTgrxZt-1iHfaBRp1nIhiIOZuFdn3SrbYytbihGjfVXa4LHagHGVY9Y5l4P35s1DLO7q1Wr-e1o1p6RDnW2MW7pIAMUcXWjt-3RrXTw==)
+[6] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoctcdRpwVvZtIWUM448jdkJWyPH2bAMq3IGEvEWGtldHyr5ZEECnh8ZyyP9TGJwf9OpyMrJb8pfsgOwGUWNtI1da5I6GZJAyGq4s60DsBwLj4CwdZxnHLwEYgWQuDJnaXh-cw9muFhO41)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

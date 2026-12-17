@@ -1,0 +1,23 @@
+The search for "site:fabfilter.com/help/pro-q/using/eqdisplay.html "Editing EQ bands" OR "drag" OR "Low Cut" OR "mouse wheel"" returned the following summary:
+Based on the official FabFilter Pro-Q help documentation regarding the interactive **EQ Display and workflow** (`eqdisplay.html`), here is how band creation, editing, and shortcuts work[1]:
+
+### **Editing & Creating EQ Bands**
+* **Creating a New Band:** 
+  * Click on the yellow overall curve and drag it up or down[1]. A preview of the curve type will appear as you start dragging[1].
+  * Alternatively, hover anywhere in the display to see a subtle curve preview, then click or double-click on the background to add it[1].
+  * **Low Cut / High Cut Filters:** To create a Low Cut or High Cut filter quickly, double-click in the far left or far right areas of the display[1]. 
+  * **Notch Filter:** Double-click in the far low area of the display[1].
+  * **Shelving Filter:** Drag the yellow curve at the far left or right end of the display[1].
+* **Selecting Bands:** Click an EQ band's dot or its surrounding colored area. You can also click and drag on the display background to select multiple adjacent bands using a selection rectangle[1].
+* **Dynamic Bands:** Hold down the **Alt** key while creating a band to initialize it as a dynamic band (or Alt+Shift for a spectral band)[1].
+
+### **Using the Mouse Wheel & Slopes**
+* You can use the **mouse wheel** over parameters (such as the filter slope or band controls) to cycle through values[2]. 
+* Holding down the **Shift** key while dragging or using the mouse wheel allows for precise **fine-tuning** of parameter values[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHqTdGrWGWQMl8PudI1J2j5xRBGM60RnyLyoH_rKcwGNqEAN9MiuT6krhY1JpZEyST1LlR1A2qyjxysCqNN_cVHJG28yLxa9iYtPHBy7PBqv0uVGHVO7l_iJuGBsRi7qwMcgMxZokRu1zi)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGGrpGaw4xyvUrDuMp4NDbTsDA_60IY_Lu7l95bvFPcme96ldQKNtswh7kXzUZ7Ysqxpx-GEX1Lsvg4NdxPKXpsO-rgGh0YVnlJ2UK5gByTFUucJ_ntDf_OKkVbiBQDljOyVTBzqJ8E2bWhXXGh)
+[3] [bax-shop.nl](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9jJlC_xAwoZx2jO72KUe7sW7JBA9YuREkLjsrkXDNzMLCjbiooNVxnCChsPFi8QHOQYSmde9uv3AvFyfJk476VKl1CGchIf3I7sAS9lrCChC_L_0UhNA48WRZlo8HHkMZ03tUdRKGDmYPCPeK0pzgbrp0By6jPyeiUhF8KuCfqJC8)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

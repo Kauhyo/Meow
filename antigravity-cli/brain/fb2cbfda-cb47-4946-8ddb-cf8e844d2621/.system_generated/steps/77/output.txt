@@ -1,0 +1,17 @@
+The search for "site:fabfilter.com/help/pro-q "Low Cut" "High Cut" "Q" OR "vertical" OR "drag"" returned the following summary:
+Based on the FabFilter Pro-Q help documentation, here are the relevant details regarding **Low Cut**, **High Cut**, **Q**, and mouse interaction shortcuts (such as vertical dragging):
+
+* **Adjusting Q:** 
+  * You can adjust the **Q** (bandwidth or resonance) by holding down **Ctrl** (Command on macOS) while **dragging vertically** on an EQ band in the display[1]. 
+  * Alternatively, holding down **Alt** while dragging allows you to constrain adjustments to specific axes (vertical adjustments control gain or Q, depending on whether Ctrl/Command is held)[1].
+* **Low Cut / High Cut Specifics:**
+  * The **6 dB/octave** variant of the Low Cut and High Cut filters does not feature an adjustable Q setting[1]. 
+  * For other slopes (ranging up to high steepness values and Brickwall), the slope and filter characteristics can be modified directly via the band controls or interface shortcuts[2].
+  * Quick creation: Double-clicking in the far left or far right areas of the EQ display automatically creates a Low Cut or High Cut filter[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGY87eiUqYEQaNIUaNHnaYSbIb3_ljFJ46_Z131RAy6h9ILZrR_PelaFZIDeibmdXkkgOjIkhjNJwulDBMR9xwP0aFNY5o6va0KvPtKudEFF91hrBAZLqls6hyiWc3Py69um4sizg==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHFS2Ccww5q8JO-7yhNnTcHQnpeIe3ahhwUenPgHU43Y_rh-zWVKrXYoWpQuWy-5SolI_HZAF1hGFTQoVw-Mr0KFLvhoUIfFg97TxeOQ50TWyvlCuZJD5DM8TUHq_Ta9BR8Qr7BvfG1PCFhXnQ=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF56lWWBcg2l6Mc490-QCJ4LvILcBrJcGaNDB7VibXHwi5P-aaiwXPymhDqAtvhBY43Y4_e51f-58xG0wK3kaK8ptmvYjiPQNTnf1L6waBqFyhhyvkHub1TVAdigvso-NnXzqHguZSCB0g=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,16 @@
+Command exited with code 0.
+
+Command output:
+=== DOCUMENTS (MEOW-related) ===
+
+=== MUSIC/projet ===
+Mode   LastWriteTime       Name              
+----   -------------       ----              
+d----- 07/12/2026 13:41:29 JUCE 2            
+d----- 07/12/2026 13:37:52 juce-9.0.6-windows
+d----- 16/12/2026 16:05:28 MEOW Audio        
+d----- 07/12/2026 10:45:47 plug maison meow  
+d----- 11/12/2026 23:29:42 vstmoijuce        
+d----- 11/12/2026 23:57:08 test mix          
+
+

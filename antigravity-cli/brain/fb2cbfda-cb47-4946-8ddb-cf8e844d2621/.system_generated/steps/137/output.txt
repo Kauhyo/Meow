@@ -1,0 +1,19 @@
+The search for ""Dan Worrall" OR "FabFilter" "Pro-Q 4" "Low Cut" "Q" "dot" OR "resonance" OR "drag"" returned the following summary:
+This combination of keywords references the interactive control mechanics and workflow shortcuts in **FabFilter Pro-Q** (including features carried into or expanded upon in **Pro-Q 4**)[1][2], often analyzed or demonstrated in tutorial breakdown style by audio educator **Dan Worrall**[3][4]. 
+
+Key operational behaviors tied to these terms include:
+
+* **Low Cut & Filter Shaping:** Double-clicking in the far left or right areas of the interactive display instantly creates a **Low Cut** or High Cut filter[2]. 
+* **The Dot & Dragging:** Clicking and dragging an EQ band's **dot** allows you to seamlessly alter its frequency and gain[2][5]. Dragging vertically while holding modifier keys or using specific mouse gestures adjusts parameters like the **Q factor** (bandwidth/resonance) or filter slope[6][5].
+* **Q & Resonance Control:** Changing the **Q** parameter adjusts the resonance peak or bandwidth around the cutoff/center frequency[7]. In Pro-Q, you can quickly modify Q using the mouse wheel over a curve dot or via the floating band controls[6][5].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFP4I3FBfdluOQsc0cfvq_oOxDkfWfpkSCtZZQEQu8qvaBykq0z0iSOr3_xBXKwePq7seo_lra8xsF9eTU3bg0x9OerQvMSIjFPQJarLbw3onctFHo_MV3xd8R57ZA8c0JoZQspRNnDJZdYYkRP2xhpRnJaew==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHMkqHmKHA5_YRzbCaVkQdUJnqePLohIevywXcaVYuAEJkwfLJXH5otflxOQohiZUsnhAOj1Suxu5DQfPBcUmOSUQhH0bA1eOaMKOp0vEDP-7nWhnoeU9WwOyTc7k2Z9jSMQaU6IZ3bP-E=)
+[3] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyr_TfwDrJuhbxVoBZQ4IcVszqYZXx_3oX5jujo84gL2E5AvXdJhHyQy34COZCU0joKBMqn8-h-D_JzRJxrH32aTsy6ocSik9Hri9oxcQ6fmJC2n7PbxCtRI210dZsF7s=)
+[4] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEcHo2EeFvCs0TEjqGBNanhDKdURVKCgztU_Xf0O8JG_ngSzrwfcxOiZkd7VNDjSPBXOrEDYXFQLqRpmBCGPbL8e_HriwlRa4Pq4XVfy-mgJ-MaF-bvuzrZ4jcf2IjasWY=)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEBpYWiBn-QGnopp61DP4ue4eXY0I8nzJJ5SO-9OttbZzirMBu05T7Uly738bj7y1XDtIJldeI1NiDIQHRKDDIkm3QmCCVB2eTNiarRdEHv4ZSSdGMVYli2iugXE8x8-k2SEDQ41A==)
+[6] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKssBrNTP3-DHUPZmf8mbFAQTDWpp37NW5u4vGo0oX_PBQOyDunHHCLz9seYVqsTkeDB6Hgf6ScWd3TRTgllshVAUIThzQVZ0cvKIM-ReRb80bMI5WND9ercFU546L3nHBBvWPtViBd-PIYKw=)
+[7] [stealifysounds.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHCWGApnerfK6M2weTuxbjLf9vifs_D9WJaSvqHWMf_MSITSeDWMfE9NmFYvwxk3guTS_DQu87YxyaygzRcXl8hiaopwewBADmIeFOTcumge17ci88Bf_YCf-IaJmVSTFNPOzF3I7VJpcHMnu-XslzpcM2Gzg2QremQJ4Q23h5GTgShY_uUrYaCcAhK8Ikmeiit)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

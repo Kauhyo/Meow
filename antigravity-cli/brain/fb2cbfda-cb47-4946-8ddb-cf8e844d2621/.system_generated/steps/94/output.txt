@@ -1,0 +1,10 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "drag" "dot" "Q" OR "Gain" OR "Frequency"" returned the following summary:
+Based on FabFilter Pro-Q's documentation regarding interactive display controls and workflow:
+
+* **Adjusting Frequency and Gain:** You can click and drag a selected EQ band's dot to simultaneously adjust the **frequency** (dragging horizontally) and **gain** (dragging vertically) of all selected bands[1]. 
+* **Adjusting Q:** While dragging a curve dot (or simply hovering the mouse pointer above it), you can use the **mouse wheel** to adjust the **Q** setting (making the selected bands narrower or wider)[1]. Alternatively, you can hold down **Ctrl** (or **Command** on macOS) while dragging vertically to adjust the Q[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3MG7BLkCycfz1YnoasqxUCm193phsOIJld0XebVe3J8RgOPa2oUdOGvkDwiede8bHLCEcPtZTxmJkr5QXmTcO7tNbH_n6Tojo5iebeG0-xPHJIzE64ZZtK_fMrC8p3Cmltf2nlQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,21 @@
+The search for ""FabFilter Pro-Q" "low cut" drag "up and down" OR "vertically" "Q" OR "resonance" OR "doesn't move" OR "moves"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4), **Low Cut** (and High Cut) filters behave differently than standard Bell or Shelf bands because they **do not have a Gain parameter**[1]. 
+
+Here is why your drag behavior might feel like it "doesn't move" vertically or how the **Q (resonance)** is controlled:
+
+### 1. Why vertical dragging doesn't change Gain
+For a standard Bell or Shelf EQ, dragging **up and down** vertically adjusts the **Gain**[2]. However, because Low Cut filters cut frequencies entirely rather than boosting or cutting by a specific decibel amount at a center point, they have no gain value. Dragging a Low Cut node up and down on the main display normally **does nothing vertically** on its own because there is no gain parameter to alter—it only moves horizontally (left/right) to change the cutoff frequency.
+
+### 2. How to adjust the Q (Resonance) of a Low Cut
+If you want to change the **Q / resonance** (the peak or slope behavior right at the cutoff frequency) of a Low Cut filter, dragging up and down won't work by default unless you use the correct modifier key:
+
+* **Hold `Ctrl` (Windows) or `Cmd` (macOS)** while clicking and dragging **vertically (up and down)** on the Low Cut node[2]. This modifier maps the vertical mouse movement to adjust the **Q / resonance** instead of gain[2]. 
+* Alternatively, you can hover your mouse over the filter node and use your **mouse scroll wheel** to adjust the Q[3].
+* *Note:* The standard 6 dB/octave Low Cut filter slope does not have an adjustable Q setting[2]. You must use a steeper slope (like 12 dB, 18 dB, 24 dB/octave, etc.) for the Q/resonance parameter to become active.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGR-Qvo16C3x9aHA4g_6lOOZLWNEf0VlQGzbQRs0kXh2wer7F6sS_dedNPPN2KJ_69KuF8vkvLIhu2zQU_zK0HpY-xgZN2o6grEYf07WQD561byVVLJ396BsTF41GPNRcYysmtFmcQ=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEf-3fQODkDIvV2mHGYEr2xzxOo8hkQW6rdMi81rlIiYU1wfvsi8lWXWMCpMt5uKiU-ZGi46MZz2jww-xO_wXw1-ECAFwvcqB3feFS1lmRvgKHsrBciHWA0KIrtL0TE6EyMV46GJA==)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFtPRcVj0FKBvyRFZmorCUCF48jayJ8hS1lZ-tq_fJWLFfqy6JYCbPeVr6pJ459AkYT-QwvUw9fSp_Ummxmy0AVYepa07yv8USYctuJ5-HNm2OjJqDn1VUpPPjmvs8vG-oxm7wo3iaIX_KNkmxkmFUktCVcco8pJkuUpwCllmM4TAi9-WUf3eHQhKvWKFRcJM4_h0NevRYCb2OR0m7WAg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

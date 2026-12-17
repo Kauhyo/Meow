@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+Select-String : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\JUCE 
+2\JUCE\modules\juce_graphics\contexts\juce_LowLevelGraphicsContext.h», car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Select-String -Path 'C:\Users\brazi\Documents\JUCE 2\JUCE ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...aphicsContext.h:String) [Select-String], ItemNotFound 
+   Exception
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.SelectStringCommand
+ 

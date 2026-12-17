@@ -1,0 +1,23 @@
+The search for ""Pro-Q 4" "dragging" "low cut" "up" "down" "Q" OR "slope" OR "frequency"" returned the following summary:
+It looks like you are referencing how interacting with filter bands (specifically a **Low Cut** filter, its **frequency**, **Q**, or **slope**) works via dragging or scrolling in **FabFilter Pro-Q 4**. 
+
+Depending on what you are trying to do or troubleshoot regarding mouse dragging and adjustments in Pro-Q 4, here is how the controls behave:
+
+### 1. Creating a Low Cut Filter
+* **Double-clicking:** Double-clicking in the far-left area of the interactive EQ display instantly creates a **Low Cut** filter[1].
+* **Dragging from the curve:** You can click and drag on the main spectrum display or curve. Depending on where you position/drag your mouse, Pro-Q 4 intelligently infers the filter type (such as a Low Cut when interacting near the low end/far left)[1]. Alternatively, the new **EQ Sketch** feature lets you draw freehand curves across the display to instantiate filters dynamically[2].
+
+### 2. Adjusting Slope, Frequency, and Q via Dragging
+* **Slope Adjustments:** In the floating band controls panel at the bottom of the display, you can click and drag up or down directly on the slope parameter to increase or decrease the steepness (from 0 dB/oct up to 96 dB/oct or Brickwall)[3][4]. 
+* **Scroll Wheel Behavior (Pro-Q 4 Change):** Note that Pro-Q 4 updated the scroll-wheel direction for slopes compared to Pro-Q 3[4]. Scrolling *up* increases the slope value (making it steeper), while scrolling *down* decreases it, matching the consistent convention used for other parameters in the plugin[4]. 
+* **Precise Control:** Holding down the **Shift** key while dragging or scrolling allows for fine-tuning without rigid increments[4]. 
+
+If you are experiencing a specific issue with dragging a low-cut filter node (e.g., changing frequency vs. adjusting Q/slope), providing more details on what your mouse is interacting with can help pinpoint the exact setting or shortcut you need!
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF53e4LfcV5Em47JoJ6yjZZVfALmh47eiaogXT6uvXhQTA3JE8opB19G0ML8T7EkY8RlutIQr8znFe270f46YP8VyDylIHyVJCF4WnVbjpt9f5UpKYT_4QubZbzQXKjx4Z-udX9EuydsUU=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQETqL_iN_2pba6etLlJ-UEiEpkQHN738Ioxi0zxi1wqDUZvBSU6EBdTpJWqSaIT4HHQwZI0RpO5ulv7TtAFU54p7SimhNHgd1tNcMXqZxxwlZ5628SKNEYJDifJuewrJ5RJyCeGKev2p8sQXleItYHdFkg_DRiv8qrMLpk_jXgUU7tpe10-P6ObetON)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFyl4rEvKeEpz_a99ji2HZw2GgnrTU0bW4VypZfzKIzdAJhlTqii_8Q4tYPWYeVHyFx9ci3pVw49RAjT6jjNvsA5hV9wSrnd1UIK3FtR21UOD_puKMtaedSgeQzrt4dWTdtlnYEdPYII98X7PE=)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEb6WRNpa794J4QOaKssFmJ5KDSz4YOEV6NGMD7jcEctpsRws2eOSDEuihYY0XbcyoKOmza1OD2uq_nxnNh1kzPneUXufZFBH68GZh_erCBUYiV5HV0ayOXJ9qpVHeRE6iM-30PNj9S32nLeHsGCiVMHY_428IAWGYLbLo=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

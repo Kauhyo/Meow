@@ -1,0 +1,16 @@
+The search for ""Pro-Q" "low cut" "high cut" "dot" "drag up" OR "drag down" "Q" OR "slope" OR "0 dB"" returned the following summary:
+Based on the features and workflow of the FabFilter Pro-Q equalizer plugin, here is how these terms connect:
+
+* **Creating Low Cut or High Cut Filters:** You can quickly add a Low Cut or High Cut filter by double-clicking in the far-left or far-right areas of the interactive EQ display, or by clicking the overall yellow curve and dragging[1]. 
+* **The Band Dot and Floating Controls:** Clicking an EQ band's **dot** brings up its floating parameters (such as shape, frequency, gain, Q, and slope) right below it[2]. 
+* **Adjusting Q or Slope:** 
+  * **Q (Bandwidth):** Controls the width of a Bell curve or resonance around a filter cut. You can adjust it by holding down modifier keys while dragging, using the mouse wheel, or tweaking the parameter controls.
+  * **Slope:** Determines the steepness of filters like Low Cut and High Cut (measured in dB/octave, ranging from gentle slopes up to 96 dB/oct or Brickwall)[2]. You can click and **drag up or down** on the slope indicator (or use the slope menu/mouse wheel) to change its steepness[2][3].
+* **0 dB:** Represents unity gain (no boost or attenuation) on the vertical gain axis. When a band is sitting flat at 0 dB, it has no effect on the volume of that frequency unless modified or engaged as a dynamic/active filter.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYbLB6MbopvhWNAY8k9V3gcOAaI37ZGNHnSZ2VL6q3PBiz3gUxadf-98kyPPwhy_BeAqXf9j4SzI4Y9xwemTUttZNKJGsTepQPVCT8x4SXfdh-Gr1L3MCEZ240PN_cPHH64n5ih1I-dgRJ)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYK2bf1gLffDn4H4JWRFHCe_IBlZ-rUOfs9TRWyTbuhxz6DEVYcNnREC4TwupscBsg78ku7PdRr1s9sx_V4W5dGCGLKaWyQdC8h5Xnhu3nLz8ffDucso6nQoU5KJo6DHOHWn9HPZmT7vei3Y4P)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHUnV0gEEJn32c3YmyDdWnWDZT1HnHGScv3mJgSuFl-JFRlA6_Ine1rztEO1fYnSZSE9_WH1kQYIxFu4Bt-ZiPHHFDsPGJ8s7Lwk3RfAG9FZvuW0fyAuZrzo1JvD1A06_iW1xw2wRVpzeStYb6DCFlJDIVwPKK-70gqaRCV)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

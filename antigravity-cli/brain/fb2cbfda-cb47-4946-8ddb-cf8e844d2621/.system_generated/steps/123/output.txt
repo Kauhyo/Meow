@@ -1,0 +1,14 @@
+The search for ""FabFilter Pro-Q" "High Pass" OR "Low Cut" "drag up" OR "drag down" "resonance" OR "Q" OR "slope"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4), when you select a **High Pass** (referred to as a **Low Cut**) filter band, you can control its steepness/slope and resonance behavior using the floating **Band Controls** at the bottom of the interface[1][2]:
+
+* **Changing the Slope / Resonance:** 
+  * You can **click and drag up or down** on the slope indicator/button in the band controls to adjust the steepness of the filter (ranging from standard fixed values like 6 dB/oct, 12 dB/oct, up to 96 dB/oct, or even *Brickwall*), as well as fractional slope settings[1][3][4].
+  * *Note on resonance:* While standard high-pass filters in Pro-Q maintain a clean Butterworth-style response by default, certain filter shapes or older workflows allowed specific resonance peaks to form at the cutoff frequency depending on the slope and configuration. Dragging parameters or using the mouse-wheel over the slope/Q controls dynamically changes how aggressive or resonant the cut behaves at its corner frequency.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTur8_X2OnDI0wEzt7FtiwY-4VkbXl9JFZn9bjBpDlgwbn7gUWheSkRW-D5LC6RhH6G7c4q5VZouqVGp-E2nOPnCakJdJMGt1R8V3fyXAkVvjyQfrDhZHGFXEYPxz2oqTxPlJQQWY5ZkfToOw=)
+[2] [woodandfirestudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz--cvMVxEALNwMclh1pn5K_MXnTxagleLoOQrVC6Zxv7q1zRSqOpeSyNmoYYOizVVvsiuM_kNfwq-kFkJqw4XUuXoxF4c-KEq-CLs4ly8ObE2KeZPo1kNs7CMxsd4472Hd7h5AF9gtEUOQMzf)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6jr015tThuBfbJ8aBSz15K5XMDzRvi9XKBFnimOqRZPxl6U1XNmr2uQtUdJs_x9DfnFiVU0SDnt9F6ahsEYFHxns6Vm5v_8EHM4b0W8dUmaFYOYK9znndgr_-Gx8mSKwmfIxiknuKJMUmfhoOmIhXdDpNSv2rjdbpsA8=)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaZhrgm_ETVf_XRpdPTqGe_VknY45S6xUOrxoDlFWg6VSti_AdMKYH48_ernxLxJWQnjY9dkF4WhR0tWE3yIujZGal-Om3bluJhjfJf7XTT7ipZ-0Uvze8YYmzH-H24ceZvttLxpV9nHMln3zhBcjSqZYxUZ6CrRO3H_5Nv5IaawAVAPGYtCDlvwG8g58-wXVi)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

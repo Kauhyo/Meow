@@ -1,0 +1,27 @@
+The search for ""FabFilter Pro-Q 4" OR "Pro-Q 3" low cut high cut drag vertically Q resonance curve behavior" returned the following summary:
+In **FabFilter Pro-Q 3** and **Pro-Q 4**, manipulating **Low Cut (High-Pass)** and **High Cut (Low-Pass)** filters using mouse gestures behaves according to specific rules depending on whether you are adjusting **Gain/Resonance (Q)** or the filter's steepness. 
+
+The standard mouse behaviors for adjusting the Q (resonance curve behavior) of a Low Cut or High Cut filter by dragging vertically include:
+
+### 1. Default Drag Behavior on the Node
+* **Horizontal Dragging:** Moves the filter frequency left or right (changing the cutoff frequency).
+* **Vertical Dragging (Standard):** For standard Bell and Shelf filters, dragging vertically adjusts **Gain**[1]. However, because **Low Cut and High Cut filters do not have a Gain parameter**, dragging a cut filter node vertically *alone* typically alters both frequency and Q simultaneously depending on how you pull it, or changes nothing if restricted, but primarily...
+
+### 2. Adjusting Q (Resonance) via Vertical Dragging
+To directly adjust the **Q (resonance / bandwidth peak)** of a Low Cut or High Cut filter using a vertical drag modifier:
+* **Hold `Ctrl` (Windows) or `Command` (macOS)** and **drag vertically** on the filter node[2]. 
+* Moving the mouse **up** increases the Q (creating a resonant peak right at the cutoff corner), and moving it **down** widens/lowers the Q (making the corner smooth and gradual).
+
+### 3. Alternative Ways to Control Cut Slopes & Resonance
+If you are looking to change the steepness of the Low Cut/High Cut rather than just the resonance peak:
+* **Slope Button / Menu:** In the floating band controls at the bottom, you can change the slope (e.g., from 6 dB/oct up to 96 dB/oct or Brickwall)[3]. 
+* **Mouse Wheel:** Hovering over the slope button or the band control and scrolling the mouse wheel cycles through the preset slope values[3]. 
+* **Fine-Tuning:** Holding down the **`Shift`** key while dragging vertically or using the mouse wheel allows you to fine-tune fractional values smoothly[4][3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG8Mlw_oDSPXilNdzJfDTqk-313b07nl6ChOd_x3Xmj2hIyXdxx7ETRQ-jhXcLA4SQ1Pcl1On72u6Y3N83PngJQXtaTM7i1iTdB9cHdUzDEB7P-I6odQF9DFm_l6pkvkZT5qzB_38Ou)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHg6bhojKayL64LU_Yc1d1ySOc3JIQYq_l-Rmy3LGfIhAbJOqP2ncZ7k5a71dVg0t6olVpfX0fB9adyl3HHm0tJ2FgfDa_ZTRkWwR2vjHGf1yPCNZS846DA1sfHRv8eYzQl8qfrBg9Jgh4r)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF9p9ziFySaZUOGDYgAOMhRiaEl1MGYBgwpI3qo5eGazp0liOqTGAhGPJCLeIwx3MPIG-xvA1fMsDKBoWlOu46QUquTHJX1AdZWTrIKADCv2YAv5cPg8LHrFPCqsMp36kqq1hJD_nA4-hvoYhLs)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGZ88UzahTkVSKboCqFNpUTV7OguI9XPyydp2jI74xBOsR1E7uPdn3XRe5gVt7_Oqau7BaSiniCyl8ucnekM5U7k6t2O7lLTEKV-XLyoydFA3FsMQUr0rr7VcDsVkY6_w0nURg7jio=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

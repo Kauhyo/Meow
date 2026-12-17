@@ -1,0 +1,37 @@
+Command exited with code 1.
+
+Command output:
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 208
++ ... } catch {}; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Bu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...ST3\MeowOtt.dll:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\MeowOtt.dll», car il n'existe pas.
+Au caractère Ligne:1 : 208
++ ... } catch {}; Copy-Item "C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Bu ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...ST3\MeowOtt.dll:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Get-Item : Accès refusé
+Au caractère Ligne:1 : 458
++ ... t3" -Force; Get-Item "C:\Program Files\Common Files\VST3\MeowOtt.vst3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...in\MeowOtt.vst3:String) [Get-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.GetItemCommand
+ 
+Get-Item : Impossible de trouver le chemin d'accès «C:\Program Files\Common 
+Files\VST3\MeowOtt.vst3\Contents\x86_64-win\MeowOtt.vst3», car il n'existe pas.
+Au caractère Ligne:1 : 458
++ ... t3" -Force; Get-Item "C:\Program Files\Common Files\VST3\MeowOtt.vst3 ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Program File...in\MeowOtt.vst3:String) [Get-Item], ItemNotFoundExcep 
+   tion
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.GetItemCommand
+ 

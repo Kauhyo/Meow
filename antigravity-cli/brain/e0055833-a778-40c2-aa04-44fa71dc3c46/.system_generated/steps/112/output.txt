@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                Length
+--------                                                                ------
+C:\Users\brazi\Documents\vstmoijuce\MeowOtt\installer_meow_ott_vst3.bat    592
+
+

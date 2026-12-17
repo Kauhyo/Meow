@@ -1,0 +1,9 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                           MB LastWriteTime      
+--------                                                                           -- -------------      
+C:\Program Files\Common Files\VST3\MeowOtt.vst3\Contents\x86_64-win\MeowOtt.vst3 7,13 17/12/2026 15:43:23
+
+

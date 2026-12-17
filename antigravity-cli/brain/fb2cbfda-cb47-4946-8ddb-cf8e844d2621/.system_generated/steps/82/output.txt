@@ -1,0 +1,14 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "high pass" OR "low cut" "drag" "vertical" OR "horizontal" "Q"" returned the following summary:
+In FabFilter **Pro-Q 3** and **Pro-Q 4**, when working with a **High-Pass** (or Low-Cut) filter, you can control the filter parameters directly in the interactive EQ display using modifier keys while dragging[1][2]:
+
+* **Adjusting Q / Resonance:** 
+  * Hold down **Ctrl** (Windows) or **Command** (macOS) while **dragging vertically** to change the Q (resonance peak/tightness) of the filter curve[3][2].
+* **Constraining Axis (Horizontal / Vertical):** 
+  * Hold down **Alt** while dragging to constrain your mouse movement strictly to **horizontal adjustments** (changing only the cutoff frequency) or **vertical adjustments** (changing Q or gain depending on modifier keys)[1][2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGFo66axYEE_tMBdbvxBey5qAsAjL6s-pauCwSw12ECJo-aaw2wiHP4Pln-31qWM9cdX7qJTlzrSCBuuzk98k6cqRlsIxoyG-IXqm4BVasDQsUCpQu1yK5oBPLx0W5XHPxuYBTwtLTH)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFitERk-yhrVhODywbSklW2arYcD3rW2aYDo7AsYGErq2miazH-JyNeuDEVo_tnkIxOcaIvqVcK_0nB3_T4eExK-lRW41rfxACWsL-0XkFJLQP-S2yWF3t1HLaGFWsjBzGQSfUC93ohTRX5)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGjXwQW_C_gVN5qxjNnFKwVXM4rkgGaSGYLmD6N6pxxbH3mhb3geFArfVODbiD2Q4UUr9k_F41sLYSyNYhUdRUv4j3VR9MHjUQeTKrzxUF_d1b8Bh2SV7g_9EasQzBEpn0MxMRZvro=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

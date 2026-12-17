@@ -1,0 +1,24 @@
+The search for ""Low Cut" "dot" "0 dB" "Pro-Q 3" OR "Pro-Q 4" "resonance" OR "Q"" returned the following summary:
+In FabFilter **Pro-Q 3** and **Pro-Q 4**, the relationship between a **Low Cut** (High-Pass) filter, its **dot/node**, the **0 dB line**, and **resonance (Q/slope)** involves specific behaviors:
+
+### 1. The Low Cut Dot and the 0 dB Line
+* **Placement:** When you create a Low Cut filter (typically by double-clicking in the far-left low-frequency area or dragging a band off the left side)[1], the filter's anchor **dot** sits right on or near the **0 dB line** horizontally because a cut filter attenuates frequencies rather than boosting or cutting gain at a specific point[2]. 
+* **The 0 dB Baseline:** The dot represents the cutoff frequency point. For standard filter shapes (like Bell or Shelving), moving the dot up and down alters the *Gain* in dB[3][4]. However, for a Low Cut filter, the gain parameter is locked at **0 dB** because it is strictly a subtractive filter (it rolls off frequencies rather than adding gain at the cutoff)[2]. 
+
+### 2. Resonance, Q, and Slopes (0 dB/oct to 96 dB/oct+)
+Unlike a standard Bell filter where the "Q" knob controls the physical bandwidth width (narrow vs. wide)[3], shaping a Low Cut filter in Pro-Q involves **Slope** (measured in dB per octave)[5]:
+* **Slopes:** Pro-Q allows you to adjust the steepness of the Low Cut filter slope starting all the way down from **0 dB/oct** (effectively bypassing or flattening the cut effect) up to **96 dB/oct**, or even **Brickwall** mode[6][5].
+* **Resonance Peak:** When you use steeper slopes (such as 24 dB/oct, 48 dB/oct, or higher) on a Low Cut filter, a **resonance bump** (or peak) can naturally form right at the cutoff frequency corner[7]. 
+* **Adjusting Q/Resonance on Cuts:** In Pro-Q 3 and Pro-Q 4, certain slope configurations or filter types let you push or control the resonance behavior near the cutoff point. (Note: The basic 6 dB/octave cut variant does not feature an adjustable resonance/Q, but steeper slopes and specific filter models interact dynamically with the corner frequency)[8].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH8447LFDmvx2vNqLr_8OZXN8zg3JE3enkZlaN_FMAmgMbcDlF36dAt_L9iC6Bscdif_0Z99GLkqaox-GI_o4ljs_1JTHw9r6jY-fz22egduJ9Evgo_wNGFHmm0Np54dYgclmyaLxFPcN65)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFhUlF-UWAXAas-Ee5x5Yfy_2PXjGbyLxqkBe-OVttXpESL5827hWYivDUN0hUZxYANUcNLYeFmOqO1QKaypsijgJwkRoqaaRAh98SyTSHSksGzJ7u73LBsTFXh_y3lV-Jqyb1H7UDx2EJXXOoVe9yCfGsH7WU=)
+[3] [unison.audio](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH7FEmPcZKJPM1iU6U81GytUAgBdJqYwDElAtkRJYXNfJRHVglo_8IN3RBdg_SXLOOLURpGJlbCpqcE4BWf4AIuD5A9OIJohN94mSbVMw=)
+[4] [splice.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHz3x_7uW5d1j8-NGo4slO56l_G99pHKxfmEU6fQm02b4v_J46YqYYXp-BVIjVJU_WUg2FMHh_JN6P70leqaj6St-6SWrALrR-jFprAucFfKG2vhpQyq8pSSmFIx7TN)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrID7yxmjzITnZSxH03Rz9FDIYsflNzB0yUxVirdnwrV7bKsoVXmHviptauwu-xSqDGkl7KMn35fBs3iRdlcqREKCfZ7Wcw2ssX0rPeo7D1zZhuDrBZl6yUFecGLb_f6yt26DrezYdty5wWklW)
+[6] [audiofanzine.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvCJwM7A7TrS4pDOvCc9RiHPD9WqLdMRpy0h0T1FJxlXGHFxtqnXV0JkETKdDP6orR4pwW41q4yBQptmypeegqKEKHJN68IE1abarDfN7e9F2x8akZvcsyZmi6V_MbMzaLL3LqQLw7eQN_Mo25kyagqIwOReJ2qWRcxulPdxFRhTV5f2yo-isMoCv-IVsW2cPWvvySYBXqZO3qbkhClJ4VPT9lfqlJNpT6XhAy3E0d)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGHYoXtFYWmFH3IKMKnJED7PziYIeA7pcYlUguY03wNws7bsBBAUFiMZwSkL94dUTAUwZDCUO8XiANJC9BQwU5Q6Y9H0s-QfAEqiER1FsP3dmbbk6O4mCk_0KpI-nvPlsfH-efAmsfI7TpZBmQIw8m-n2tllea3QNzYmLn4ZS-M8kYpi35xvXTjTlNaeZDzEQgDbXQkamEo2QcWa4FpL1ZyAw==)
+[8] [amazonaws.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH7LsZC3gUjmdNdsrKHE3EfgXMLJIGslndu8dKNpwQRz1l_Ovd2MV1xqYyQR0Ce-w4hO6rXIIvYnnHNBolWZt1GKgvlc61mYAdw2KXApRL6-IBQFyzM4MXedTJm_pArNcsTJeb0p2qjpWERse0fIwOKdPLAIg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

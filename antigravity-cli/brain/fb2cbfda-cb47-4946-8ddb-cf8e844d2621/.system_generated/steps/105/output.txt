@@ -1,0 +1,16 @@
+The search for ""Pro-Q 4" "Low Cut" "High Cut" "gain knob" OR "Q knob" OR "slope" "drag"" returned the following summary:
+In **FabFilter Pro-Q 4**, when you are working with filter types like **Low Cut** or **High Cut**, you can precisely control and modify parameters using several dedicated tools in the floating band controls or directly on the interactive EQ display[1][2][3]:
+
+* **Gain Knob & Q Knob:** While standard Low Cut and High Cut filters primarily rely on *Frequency* and *Slope* rather than a traditional boost/cut gain knob, selecting other filter shapes (like Bell or Shelves) brings up the Gain and Q knobs[4][3]. In Pro-Q 4, you can adjust these by clicking and dragging vertically on the knobs, using the mouse wheel, or holding `Shift` while dragging for fine-tuning[5]. For Low/High Cuts specifically, the **Q knob/parameter** or mouse wheel can sometimes adjust resonance depending on the chosen slope behavior.
+* **Slope & Drag:** The **slope button** (located right beneath the shape parameter for Low/High Cuts) determines the steepness of the filter, ranging from traditional values up to 96 dB/oct or **Brickwall**, as well as continuous **fractional slopes** in between[3]. 
+  * **To drag:** You can click the slope button and drag up or down to fluidly adjust the steepness or choose fractional values[3]. 
+  * Holding the `Shift` key while dragging or using the mouse wheel allows for precise, stepless adjustments[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEreyN5U_bmDmUQfLiH9SrcR9_cWTsNT7_hrmu62EX5UH1tg0Eq7OTBPZxw_TGP6SCt47Fi90RiHpiO2JmQvPeG39Gc6j3yQvVO2do68AP_mn9ebnQZUTrteB0udUheZ_RqXLdqQeGzJJVIBg8P)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtqWNXbCYWIE4qwwpfIGPUf1gXSPEDROWalNSsfQhVkW-_tLLEjAzXQYHHJGguvRpXZsH7zvIuhfY9-SytheFzS7Ea1EuHLwgeBPCb9fX1V2OMYxfdaOhxEEy50j9a0b1Dg5r_b52V9iiQ)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFspfKuk7Tg3ZjxB93fKfYyziscsdx8AMONo8kNs46nq4Jdy6mRoj-eoGM2SrmDUlqy6MmdMZW-x3BhJH1rB1zkUragYnvZwQxvnUyymfOHdh5r3Cw9zmUAlAQ5KgKJywXXlF-bg6uZIenMKuQCEsYE6vjXGE4=)
+[4] [splice.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMkT4UixzwEWskP6ptJbTXvQCLGtA-F-Ki-TiLvKTpcx2Jm_aUQ2OnORu3PRIP-GcdB3rB-OCJKQ9P7ftknO5xBVMYBx0lvnaQYjdgllx3ksYV1L6h1o0RAPxHLKc_)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFx6R-D8tWvY-TP5UnsyPbYoNF2Nki-zbSU5XKsQMwaPtO4ZxQhNcSITC0tDoX4qaBZcQ0uJFUSDhzi7caqygs0lBTyNrN8xt5g7H3JVUk6-jgRiPgKXZ84mJimGSZcA7F931mWbKY=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

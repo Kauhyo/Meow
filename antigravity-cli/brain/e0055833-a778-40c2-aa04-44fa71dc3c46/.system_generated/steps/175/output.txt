@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+hint: It took 2.46 seconds to refresh the index after reset.  You can use
+hint: '--no-refresh' to avoid this.
+Unstaged changes after reset:
+M	antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript/00000002.jsonl
+M	antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+M	antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript.jsonl
+M	antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript_full.jsonl
+M	antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/messages/read.json
+M	config/GEMINI.md
+M	config/skills/juce-meow-build/SKILL.md
+M	config/skills/meow-design-system/SKILL.md
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript/00000002.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript_full.jsonl
+ M antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/messages/read.json
+ M config/GEMINI.md
+ M config/skills/juce-meow-build/SKILL.md
+ M config/skills/meow-design-system/SKILL.md
+?? antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/messages/d3f672a9-6b2b-4307-850e-3bcc60bbddc3.json
+?? antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/steps/153/
+?? antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/
+?? antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/
+?? antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/

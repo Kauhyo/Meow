@@ -1,0 +1,14 @@
+The search for ""Pro-Q 4" "Low Cut" "High Cut" "filter curve" "dot" "Q" "resonance" "dB"" returned the following summary:
+In FabFilter Pro-Q 4, configuring a **Low Cut** or **High Cut** filter curve involves adjusting several key parameters directly on the interactive EQ display or via the floating band controls[1][2]:
+
+* **The Dot (Node):** Clicking on the overall yellow filter curve or double-clicking in the far-left (for Low Cut) or far-right (for High Cut) areas of the display creates a filter node[1]. Clicking the node’s **dot** selects it, bringing up its specific controls[1][2].
+* **Filter Curve & Slope (dB/oct):** A Low Cut filter attenuates everything *below* a set frequency, while a High Cut attenuates everything *above* it[2]. In Pro-Q 4, you can adjust the steepness of the slope—ranging from traditional settings (e.g., 6 dB, 12 dB, 24 dB, up to 96 dB per octave) to fractional slope values or a specialized **Brickwall** mode[2][3]. 
+* **Q and Resonance:** For cut filters, the **Q** parameter controls the amount of **resonance** (or peak) right at the cutoff frequency[4]. Raising the Q factor creates a localized boost or bump in **dB** right before the frequencies drop off completely, which can be used for creative shaping or emphasizing the fundamental/harmonic of a sound[4].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE67Tc6I_0UntMGNNGUAe8c-2ezTuyAHkgjBpAqqp_rtT-1IeglmKircTzKwT5kS-5I3IaTkY_6OT6aRQidsAv62th_9mmLymAz7vtPbfYGP-I_IyhdMBo2Z_3PmlxUrOsWkN5fdJFYyXM=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFFE5Z1WtxecUWxRFcOB30d9F_zjDsB5zsXoMxCaedvdz1PtoEqeJ8KlL-bzt_3ZpivPI9cZ9Lv1yq9vVQ26Jwby9FN5jKBSZ3Dbxe2KVz51O1o9sYs7wUds9WmnpPdBUsht8OCm5CetMgP_wo=)
+[3] [thesoundboard.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQExckpFfZAhs7cn5XUiAy4CfjYBcyClMRV2fiRHyR0t1b8-cZ-6ICH_ob3B6O5-Ux8gFzK-lQYZ77Jli4SKOY1tGw1yZLrpPh0VXk136kKiYCG670-y4vemOQ71ndAT93iIx1I=)
+[4] [swarmaudiodsp.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH5LNTeB8cvjHr3Lzlv4ZWfKt6X42p2oKAdy4QZt6c3ab2SHsjfuFNJGgfmNn70HuDweeelPCIkYRn_olR2L2r_Zd26nf8sJbrtXG9SaAeRIIUjxGs8m-4Tzzq3T9ub)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

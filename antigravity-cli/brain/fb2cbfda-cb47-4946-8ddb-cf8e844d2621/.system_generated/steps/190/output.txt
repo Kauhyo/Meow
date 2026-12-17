@@ -1,0 +1,17 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "dynamic EQ" OR "Dynamic Range" OR "Threshold" OR "Attack" OR "Release"" returned the following summary:
+Based on FabFilter Pro-Q's official help documentation regarding its **Dynamic EQ** and **Spectral Dynamics** features:
+
+* **Dynamic Range & Activation:** You can make any Bell, Shelving, or Flat Tilt band dynamic by adjusting the dynamic range ring around the Gain knob (or dragging the dynamic range indicator)[1]. Choosing a positive value enables expansion, while a negative value enables compression[1]. 
+* **Auto Mode vs. Customized Mode:** By default, dynamic EQ bands operate in an intelligent **Auto mode** where the behavior is program-dependent based on the processed audio and frequency range[1][2]. 
+* **Attack, Release, & Threshold:** 
+  * In **Auto mode**, the **Attack**, **Release**, and **Threshold** are automatically set and constantly adjusted to match the level of the band-limited input signal[1]. 
+  * By clicking the expand (**>>**) button on the dynamic band controls, you can toggle out of Auto mode to customize and adjust these parameters manually as desired[1][3]. *(Note: Manual controls for attack and release were introduced/expanded in newer versions like Pro-Q 4, whereas earlier versions like Pro-Q 3 relied entirely on highly optimized, program-dependent auto settings[2][4][5]).*
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXIAd9Kysiga-L94apeodBnYvNzJlhMlOlQidyQiSbwANGSZG0AszRG8jOo2X8Fo91HEga9N2LLLXjT2LeugH2lHto2FbFOMALyiC5hahN6tDCb5M78xbsNtYI7W7JEBZOOwu1EIJriNDDiQ==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGpCYp2n3pBWD-JiNd0MEKL-Aw3bGSyUpAOgCMxPTBymcbp8uZfdGVjun3c1DCKYQ7DHxyCAKYrugfZy_1_tI2263UG85LCxvgNLunPLBEHQmGIu__pSljEWMgionA6-degyAQlvhmn)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF1qZ3L3EzENbnsLoF2DNxxXe8MgUDYPghdOkZ08Sxop9jswjcPo5kTvwhGGaDh2sOy0rP9lVztrrfJBKxtP3V9_5EH_-oxtzRdubJf9KdP_F558HPvSL384LAinjNt5MrdomCUuJ-AH_5Si6OvV08SZPs=)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhWmj6A71dFk_1eJlXfqqCKQBykxF-e-8N0FWd8HcxJhqc3GbEiceHZggH_iqS7GupDqjXKrCaywIIFAWMkpg9MMLLjLI4NDectBQaUiK_e7zVagU8s0abWFzhSsoyCFGkviRB4k7pVYhpe8tibkX0EnGEJUvTI8rihT9Tf7oCp0FVcsuNN1u1A03NuoKh06YX7nx4jVGgvOXXQd4c0jFGcm0=)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFQYLufgLF4YvqyMhezB50u4Ck-4blbLd_K8oJm2BikpoyMXqFiRJ-OewsFqeai9OXOMWJBcFiJQ0eEIoiBp8lzF9fnEt5xsfn2JLnP29VlracFVpQCIzFn4Gms227pmzVgv1zlF4BeREEOn37fHZq2QA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

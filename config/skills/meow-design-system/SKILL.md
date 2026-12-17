@@ -53,7 +53,12 @@ Toute la suite de plugins **MEOW** partage un langage visuel matériel studio co
   - Double-clic sur tout potard = retour valeur par défaut ; molette supportée ; points interactifs sur écran avec clic droit contextuel.
 - **Presets obligatoires** : tout plugin traitant l'audio doit intégrer `MeowPresetManager` + `MeowPresetBar` + `MeowPresetBrowserOverlay` avec des presets `FACTORY` musicaux et sauvegarde `.xml` réelle dans `Documents\MEOW Audio\Presets\<NomPlugin>\`.
 
-## 5. Checklist avant livraison
+## 5. Variante validée : Overlay Haute Lisibilité « Arturia FX Clarity » (opt-in)
+Validée sur **MEOW COMP v4** (`2026-12-17`) et archivée dans `vstmoijuce/_Sauvegardes/Meow_ArturiaFX_Overlay_2026-12-17/` (prête à être déployée sur demande via `MeowShared/MeowUi.h`) :
+- Activer `meowLaf.setArturiaStyle (true)` sur le `MeowLookAndFeel` du plugin : pilules de valeurs encastrées (`readoutBg`), labels `11–12 px` bold (`drawArturiaKnobLabel`), arcs de course `3.2–3.8 px`, graduations et corps de potards haute visibilité.
+- Utiliser `MeowDraw::drawArturiaChassis`, `MeowDraw::drawTopBarBackdrop`, `MeowDraw::drawModuleCard (g, bounds, title, subtitle, accentRole)`, `MeowSegmentedSwitch` et `MeowCharacterTileGrid`.
+
+## 6. Checklist avant livraison
 - [ ] Fond Pantone Gunpowder profond (pas de gris clair délavé).
 - [ ] Aucun texte tronqué, aucun chevauchement de labels, alignement symétrique.
 - [ ] Tous les boutons ont des noms immédiatement compréhensibles.

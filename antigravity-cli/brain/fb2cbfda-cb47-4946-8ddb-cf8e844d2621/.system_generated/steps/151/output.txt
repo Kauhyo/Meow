@@ -1,0 +1,16 @@
+The search for ""For filter types that do not have a Gain setting" site:fabfilter.com" returned the following summary:
+Based on the FabFilter Pro-Q documentation (such as in Pro-Q 3 and Pro-Q 4 under the **Solo** help section), this phrase refers to specific filter shapes like **Low Cut, High Cut, Notch, and Band Pass**[1]. 
+
+In FabFilter Pro-Q, here is how this context applies when using **Solo mode**:
+
+> *"For filter types that do not have a Gain setting (Low- and High Cut, Notch, Band Pass), dragging in solo mode has the same effect as dragging the normal, changing both Frequency and Q."*[1]
+
+### Summary of what this means:
+* **Filter Types with Gain:** Bell, Shelving, and Flat Tilt filters feature a Gain setting[2]. When you hold and drag the Solo button on these types, you adjust parameters like Q or listening levels differently.
+* **Filter Types without Gain:** Low Cut, High Cut, Notch, and Band Pass filters do not have a Gain parameter[1]. Because of this, dragging while in Solo mode adjusts both their **Frequency** and **Q (bandwidth)** simultaneously, exactly like standard dragging outside of solo mode[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFDBPtWh-_TJqX0qH_tmleWP_IGZ_aZ2khjmbN17Py0OeOna_bPlb7fdoygEt-IoYJcHCveNJ4VJztLsCIeT-QK5oEudf8KyCWZB5km6IsqcIDLnTDWFMusqUL3f9elCLPlqqkg)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEDSkF3xjL1kSmeCnhR7jDxBK3-8EON_C2j7DMHVUa62c4dtCLw-BgBIf8gGCef4G6OlcEz5nZgDW3gKwRRLFHK1kom6UjITgJSh-E1jwZyA0A636zBybj7cltoVVtYQqN3ZfpqY1Y)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

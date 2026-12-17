@@ -1,0 +1,10 @@
+Command exited with code 1.
+
+Command output:
+
+   Id ProcessName         CPU WorkingSet64
+   -- -----------         --- ------------
+ 6532 link        1034,921875   1581064192
+15716 MSBuild        1,046875     66449408
+
+

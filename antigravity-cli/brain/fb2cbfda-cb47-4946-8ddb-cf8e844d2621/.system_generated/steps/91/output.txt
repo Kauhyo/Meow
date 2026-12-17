@@ -1,0 +1,19 @@
+The search for ""FabFilter Pro-Q 3" OR "FabFilter Pro-Q 4" "low cut" "drag" "up" "down" "resonance" OR "Q"" returned the following summary:
+In **FabFilter Pro-Q 3** and **Pro-Q 4**, dragging up and down on a low-cut (high-pass) filter handles different parameters depending on what part of the interface or modifier keys you use:
+
+1. **Adjusting Q / Resonance (Mouse Wheel or Modifiers):** 
+   * To change the **Q (resonance)** or bandwidth of a low-cut filter directly on the display, you typically use your **mouse wheel** while hovering over the band dot or curve[1][2]. 
+   * Scrolling up or down adjusts the resonance peak that forms at the cutoff frequency. *(Note: Depending on whether the band is boosting or cutting, scrolling up changes the width/resonance behavior[1]).*
+   * Alternatively, you can click and drag on the specific **Q parameter knob** in the bottom floating band control panel[3][4], where dragging **up or down** increases or decreases the Q value.
+
+2. **Creating or Moving a Low Cut:**
+   * Dragging **up or down** on the main EQ response curve initializes or moves a band[5], but for a low-cut filter specifically, horizontal dragging moves the frequency (cutoff point), while double-clicking in the far-left area of the display instantly creates a low-cut filter[5].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH-5LAMv3xV3KDwqdYexlzY9cjxDbPsngxY1M-rjhvk6qv85PBH8AffOGCi7p3prq8MmnJPAiXzoijBZvO2D2aKVWNHzlv12ASTKToMNhzGz2_tk01cTdpvkoqZPqbH0T7B4ZuZ4Q==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPMC77AVYe9kY8oa-MxEzcqxB3BvGVscjAa0vKzdt12D3oNY7EgDq-9c9voGSSJNE6T4lqgcujUYaUQGec0RVNAZyAP09NvzBdPfXkLzbIZGFbM27SVyG_OArYO-RpfKsck_v2lmD336098vMP8EF2cV9_xH0lmpsp6tYE0mR-CSw0FKf8NCldnDT_ToZ1sgYUitnyNItZtYIJGprUYiw=)
+[3] [mixacademia.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG2RVo0XHDDqRNYKOY6mrcX2DHnyipUNEtTTuXUQJr2-Tn6dt8PAdomM5WgwFCcGnzePtAG9Bn65K0SfIhbXRBVGx91tpt2CIyP2MsngrJpcaIR9CgT28rKATn9embEWXYOu5ivPw73JilLgKxdpTc5VOtUs7gnema7pow=)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEDd-PLxk3RQmyK1oXc3GqDq6usJiIUVGuTcBev3sq_SDlMwZAPuSJY5VUBlHl8bEtv5QtzDZm_1hyw1kXfWgdL-baYYYDS7jN9CH1DxdHKXmejDpqxEg2hCt26zqnylq0psUzRtnl3fYyk8Wo=)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGbuonEiUvQ5nhO5U_Hb4P4n9Fu02X89Yzg79jMMdUk0h_Xo5J_Rcb1eKevJVBfEVhdti3P-iDOv4FHYkqfslCqw7cn17k6Rjv-5m41kLdXDHieEqSrm_zbV5X48vsxX2SE-16IhGwvDEM=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

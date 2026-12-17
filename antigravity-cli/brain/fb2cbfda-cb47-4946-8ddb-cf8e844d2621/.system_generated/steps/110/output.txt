@@ -1,0 +1,14 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "Q" "dragging" "Gain" "Ctrl"" returned the following summary:
+According to FabFilter Pro-Q's help documentation (under *Display and workflow* and *Solo*), holding down the **Ctrl** key (Command on macOS) while dragging affects parameters in the interactive EQ display in the following ways[1]:
+
+* **Adjusting Q (Band Width):** Alternatively, you can adjust the Q (bandwidth) of selected bands by holding down **Ctrl** (Command on macOS) while **dragging vertically** on the display/band[1]. 
+* **Constraining Axis:** When holding down the **Alt** key while dragging, movements are constrained to horizontal (frequency) or vertical adjustments. The vertical axis will control **Gain** or **Q** depending on whether the **Ctrl** (Command) key is used[2].
+* **Solo Mode Q Adjustment:** When using solo mode with Bell or Shelving bands, holding down **Ctrl** (Cmd on macOS) while dragging changes the **Q**, which alters the frequency range you hear[3].
+* **Mouse Wheel Adjustments:** Moving the mouse wheel while holding down **Ctrl** (Command on macOS) adjusts the **Gain** of the band[1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxhw1eZhcArTBqaX-5DP7pHr4ToySlnCP6M158P-_75FN5sI6hd8hZkZdd5DQ5WLn5kEWzzZLuuhzSnFtUDDpxzk34pvm9m1iquoU2okyDoEs0fPbyYCTDQmhI0BZDVXRN-RHe4edq9f4=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHxhw1eZhcArTBqaX-5DP7pHr4ToySlnCP6M158P-_75FN5sI6hd8hZkZdd5DQ5WLn5kEWzzZLuuhzSnFtUDDpxzk34pvm9m1iquoU2okyDoEs0fPbyYCTDQmhI0BZDVXRN-RHe4edq9f4=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG7TV9A264-2WO9_lLMI_sJiQ62zrOty3dUmZXVN4sgvN5b834nUOj80DEcsRAIntGkroEr_m9B7jtG9hXi-BibaGZtFYWOduw5kss_nnKbDkpS8vO5IEQGLI04sFiN6inAzAc0)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

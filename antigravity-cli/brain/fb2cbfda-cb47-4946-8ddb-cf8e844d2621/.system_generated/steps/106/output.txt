@@ -1,0 +1,15 @@
+The search for ""Pro-Q 4" "Low Cut" "Q" "resonance" "drag" "dot"" returned the following summary:
+In **FabFilter Pro-Q** (including Pro-Q 4), when you select a **Low Cut** (High-Pass) or High Cut filter type, the behavior of the node's interactive controls changes compared to a standard Bell shape[1]:
+
+* **Left and Right Drag:** Changes the **cutoff frequency** of the filter[1].
+* **Up and Down Drag:** Adjusts the **Q (resonance)** of the filter[1] (for slopes steeper than 6 dB/octave). 
+  * Dragging the dot upward introduces a **resonant peak** (a bump or boost) right at the cutoff corner frequency[1]. 
+  * Dragging it downward flattens out the resonance.
+
+Alternatively, you can adjust the Q/resonance by hovering over the band's dot and scrolling with your mouse wheel, or by holding `Ctrl` (`Cmd` on macOS) while dragging vertically[1][2].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE2NAhTfO1G6Hx5k5NiUocl4QihDSaFlo7W2KWzen2Dd2RW9r-TjMjtg8FkgBtb_fdB3zhlvhBCRQpM-1W4mym-fMOpCmb4_opoFcJ3lWCTD1i-UkpJ4WWwKx2oVWE_)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHPwL8SepBrujSlDJUofD59YBgjt6HPlppFMYpeYxxVfMEF6BfzN885x2mk7e1vr70h5lBr4-OT_l7dg-vMh8fb4SWOuCoGIIio5nX2LqYjvP1obu9snhaJVU8WqZkxLTFiM9j-L1Q=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

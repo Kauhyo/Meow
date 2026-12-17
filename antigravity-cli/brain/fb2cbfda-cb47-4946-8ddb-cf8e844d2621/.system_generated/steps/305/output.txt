@@ -1,0 +1,7 @@
+Duration: 22s
+Command exited with code 0.
+
+Command output:
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginProcessor.cpp

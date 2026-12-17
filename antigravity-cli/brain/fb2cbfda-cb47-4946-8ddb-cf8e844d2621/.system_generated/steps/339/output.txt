@@ -1,0 +1,21 @@
+Duration: 3m2s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  MeowEq_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\Shared Code\MeowEq.lib
+=== BUILD AAX : MeowEq ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowEq_AAX.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxdll
+          1 fichier(s) copié(s).
+  Create Package Directories
+  Set Folder Icon
+                       C:\Users\brazi\Documents\vstmoijuce\MeowEq\Builds\VisualStudio2026\x64\Release\AAX\MeowEq.aaxplugin
+[OK] MeowEq.aaxplugin (9.15 MB, 12/16/2026 19:49:57)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

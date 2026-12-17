@@ -1,0 +1,60 @@
+Duration: 29s
+Command exited with code 0.
+
+Command output:
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  Elapsed Time before Code Generation:  0.000 sec
+  Code Generation Summary
+  	Total Function Count: 2854
+  	Elapsed Time: 9.651 sec
+  	Total Compilation Time: 26.465 sec
+  	Average time per function: 0.009 sec
+  	Anomalistic Compile Times: 11
+  		?paint@MeowEqCrtScreen@@UEAAXAEAVGraphics@juce@@@Z: 3.459 sec, 18702 instrs
+  		?updateCurveCacheIfNeeded@MeowEqCrtScreen@@AEAAXAEBV?$Rectangle@M@juce@@@Z: 1.806 sec, 14951 instrs
+  		?mouseDown@MeowEqCrtScreen@@UEAAXAEBVMouseEvent@juce@@@Z: 0.480 sec, 4394 instrs
+  		??0MeowEqMainView@@QEAA@AEAVMeowEqAudioProcessor@@@Z: 0.434 sec, 3976 instrs
+  		?mouseDrag@MeowEqCrtScreen@@UEAAXAEBVMouseEvent@juce@@@Z: 0.431 sec, 4221 instrs
+  		?paint@MeowFloatingBandBar@@UEAAXAEAVGraphics@juce@@@Z: 0.317 sec, 4107 instrs
+  		?resized@MeowFloatingBandBar@@UEAAXXZ: 0.304 sec, 2142 instrs
+  		?drawRotarySlider@MeowLookAndFeel@@UEAAXAEAVGraphics@juce@@HHHHMMMAEAVSlider@3@@Z: 0.287 sec, 6443 instrs
+  		?mouseDoubleClick@MeowEqCrtScreen@@UEAAXAEBVMouseEvent@juce@@@Z: 0.269 sec, 3012 instrs
+  		?refreshList@MeowPresetManager@@QEAAXXZ: 0.213 sec, 1593 instrs
+  		?paintButton@MeowPushButton@@UEAAXAEAVGraphics@juce@@_N1@Z: 0.209 sec, 2236 instrs
+  	Serialized Initializer Count: 250
+  	Serialized Initializer Time: 0.303 sec
+  RdrReadProc Caching Stats
+  	Functions Cached: 13
+  	Retrieved Count: 796
+  	Abandoned Retrieval Count: 0
+  	Abandoned Caching Count: 0
+  	Wasted Caching Attempts: 0
+  	Functions Retrieved at Least Once: 13
+  	Functions Cached and Never Retrieved: 0
+  	Most Hits:
+  		??$jmax@M@juce@@YAMMM@Z: 172
+  		??0?$Point@M@juce@@QEAA@MM@Z: 126
+  		??0?$Rectangle@M@juce@@QEAA@MMMM@Z: 106
+  		?_Allocate@_Default_allocate_traits@std@@SAPEAX_K@Z: 75
+  		??1File@juce@@QEAA@XZ: 58
+  		??$jlimit@H@juce@@YAHHHH@Z: 53
+  		??$roundToInt@M@juce@@YAHM@Z: 52
+  		??0?$Point@H@juce@@QEAA@HH@Z: 39
+  		??0?$Rectangle@H@juce@@QEAA@HHHH@Z: 38
+  		?load@?$_Atomic_storage@M$03@std@@QEBAMW4memory_order@2@@Z: 29
+  		?getX@?$Rectangle@M@juce@@QEBAMXZ: 25
+  	Least Hits:
+  		?_Empty@?$_Func_class@X$$V@std@@IEBA_NXZ: 6
+  		??$jlimit@M@juce@@YAMMMM@Z: 17
+  		?getX@?$Rectangle@M@juce@@QEBAMXZ: 25
+  		?load@?$_Atomic_storage@M$03@std@@QEBAMW4memory_order@2@@Z: 29
+  		??0?$Rectangle@H@juce@@QEAA@HHHH@Z: 38
+  		??0?$Point@H@juce@@QEAA@HH@Z: 39
+  		??$roundToInt@M@juce@@YAHM@Z: 52
+  		??$jlimit@H@juce@@YAHHHH@Z: 53
+  		??1File@juce@@QEAA@XZ: 58
+  		?_Allocate@_Default_allocate_traits@std@@SAPEAX_K@Z: 75
+  		??0?$Rectangle@M@juce@@QEAA@MMMM@Z: 106
+  Elapsed Time after Code Generation:   0.000 sec

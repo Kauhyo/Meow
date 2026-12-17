@@ -1,0 +1,24 @@
+The search for ""FabFilter Pro-Q" "Low Cut" "Q = 1" OR "Q 1.0" OR "0.71" "Butterworth" OR "flat"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3), the relationship between standard filter mathematics and the interface's **Q parameter** for a Low Cut (High Pass) or High Cut filter involves a specific scaling choice[1][2]:
+
+### 1. The Core Mapping ($\text{Q} = 1$)
+* **Standard Butterworth Q ($0.7071$ or $\frac{\sqrt{2}}{2}$):** In traditional filter theory and many engineering plugins, a standard Butterworth filter has a Q value of approximately **0.707**[2]. This value is chosen because it yields a maximally flat amplitude response in the passband without peaking or excessive ripple before the cutoff[2].
+* **FabFilter’s Scaled Q ($\text{Q} = 1$):** FabFilter maps this standard Butterworth response ($\approx 0.7071$) to a clean **Q value of 1.0** in the user interface[1][2]. Their reasoning is that having a default/flat response mapped to an integer like `1` is more intuitive for users than dealing with decimal fractions like `0.71`[1].
+
+### 2. The Conversion Formula
+If you need to translate between a standard engineering/textbook Butterworth Q and FabFilter Pro-Q's interface value, the mathematical relationship is[1]:
+
+$$\text{Pro-Q Value} = \frac{\text{Butterworth Q}}{\sqrt{0.5}} \approx \frac{\text{Butterworth Q}}{0.7071}$$
+
+Alternatively, to find the true Butterworth Q from a FabFilter Pro-Q value:
+
+$$\text{Butterworth Q} = \text{Pro-Q Value} \times \sqrt{0.5}$$
+
+* **When Pro-Q displays `Q = 1.0`:** The underlying filter behavior is a standard **Butterworth ($0.7071$)** alignment[1][2], meaning the frequency response at the cutoff is down by $-3\text{ dB}$ and remains maximally flat. 
+* **When Pro-Q displays `Q = 0.71`:** Scaling down further creates a wider, more gradual rolloff with more rounding before the cutoff frequency.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQECV1SXs4WpNldz4wtqaVgYIv-WL7fgXvBxc9YsSo-lYE5X-WmZvJcZElaEmnKXVcKYbnbrkxNvXRhy1BLGVTqK8lapTEL3mi6iad3lAeQKtlpsxIg6EBZtfPsKdqakoGUocO4sLXTx9fOht9pFBZ3IgaPgz64g3hh_lX7jh9LOr8ak8PktUHPOoklM3nXsNj1dLfEwCMP1)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGBYvR_rROe3hkCBSPLDtLR1DOHG1vnPhDkjY7KP1sLUAIS-RxK19i35R7oYO39fjqwc9_RV4DabrW3wDV1etMmewlwY0z0Nrmo3USpmNns61SBmnKCczajbssKXIxxgonNKlRsk83StFgmsrOWWbGO7tWDgF9lsqyJFOa2_nJqA2w2n_DLFOrwqvp_kyA=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

@@ -1,0 +1,6 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "dynamic" "display" "curve" OR "dotted" OR "meter" OR "range" "Pro-Q 4"" returned the following summary:
+[Display and workflow – FabFilter Pro-Q 4 Help](https://www.fabfilter.com/help_pages/pro-q/display-and-workflow.html)  
+[Dynamic EQ – FabFilter Pro-Q 4 Help](https://www.fabfilter.com/help_pages/pro-q/dynamic-eq.html)  
+[Band controls – FabFilter Pro-Q 4 Help](https://www.fabfilter.com/help_pages/pro-q/band-controls.html)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

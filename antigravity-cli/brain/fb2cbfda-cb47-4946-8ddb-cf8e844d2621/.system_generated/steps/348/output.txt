@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                                                           MB LastWriteTime    
+--------                                                                                           -- -------------    
+C:\Program Files\Common Files\VST3\MeowEq.vst3\Contents\x86_64-win\MeowEq.vst3                   9,18 16/12/2026 19:...
+C:\Program Files\Common Files\VST3\MeowEq.vst3\Contents\Resources\moduleinfo.json                   0 16/12/2026 19:...
+C:\Program Files\Common Files\Avid\Audio\Plug-Ins\MeowEq.aaxplugin\Contents\x64\MeowEq.aaxplugin 9,15 16/12/2026 19:...
+
+

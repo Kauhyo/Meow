@@ -1,0 +1,14 @@
+The search for ""Pro-Q 3" "Low Cut" "drag vertically" OR "drag up" "dot" "Q" OR "0 dB"" returned the following summary:
+In FabFilter Pro-Q 3, adjusting the **Q factor** (bandwidth/resonance) of an EQ band—such as a Low Cut filter or a standard Bell curve—using mouse drags and modifier keys follows specific behaviors:
+
+* **Adjusting Q via Vertical Dragging:** By holding down **Ctrl** (Windows) or **Command** (macOS) while clicking and **dragging vertically** (up or down) on an EQ band's dot in the interface, you can directly narrow or widen the Q factor[1]. 
+* **Behavior at 0 dB / Filters:** For filter types like Low Cut / High Cut, standard dragging changes the cutoff frequency and slope/Q depending on how it's handled, but keep in mind that the basic 6 dB/octave Low Cut filter variant does *not* feature an adjustable Q setting[2]. Steeper low-cut slopes (like 12 dB/octave and above) allow Q adjustments to introduce a resonance peak near the cutoff frequency[3]. 
+* **Alternative Q Adjustments:** Instead of vertical dragging with modifier keys, you can also adjust the Q by hovering over the band's dot or its parameter control and rolling your **mouse wheel**[4].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEOG5AQryNIlPu6O10eIsHztuhZz271jGNHLPsZc9bsE1jOph1YLdUkNlXeakeCT6jVNVGp_TetEAuWTLW9i9Z2XM1TicD0SXOEN9L3VxmWiUDnQBN_ZjIREfQ6CRZE1RzpbNVfZPo=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFC9Emq7qjftRhoHngRWn_m5Zpf2OMWiEdNuTONzFJMKKwtNWI0jPTmLfk_qZ1t8C_yEJuyQgVK1Gp_lBdxab_vBI5sypE9Zdku9r9NJLxFSbYcRdUgVBzfqDlVSXAH0EY_Daex0jI=)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH0OMwkZYiUhtDSULtd_X1Un2cAYcMEoAebgM_HR-HdMTGNKlP0Y9WDuZV6NnsvnhSU7rjFzju8ikeEs9TxlpNsAb_emd_j_Kzoqdpw1CY-K5hhyZmZdheRBnye2wF07lRMTgjVzb9xUT5uIF8PwziN2vE-fY0FFtUWu7rY2Sp27VqMTpsRUQqFDl2g9_Keg8pS9Sor2zAR5lm48P8Iw0BkSw==)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFiDA-nD9vLbVVkwZPJvhDLgodVC-Euy8Jm0qSyi3W9rPGeyU5iD8XbxF-hHem3mWB9xLoSAiv_K25Tw94PnaLZyJoT5ZZg9Cnds9LqVZ0akAWHvew7X9S_st5IuuihDKyQj35V9jsxZR5I)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

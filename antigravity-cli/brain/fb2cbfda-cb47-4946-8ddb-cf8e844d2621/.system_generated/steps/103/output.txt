@@ -1,0 +1,19 @@
+The search for ""FabFilter Pro-Q" "low cut" "dot" "0 dB" OR "stays at 0" OR "moves up" OR "resonance"" returned the following summary:
+When working with a **Low Cut** (high-pass) filter[1] in **FabFilter Pro-Q** (such as Pro-Q 3 or Pro-Q 4)[2][3], the behavior of the filter's **dot** (node), the **0 dB** line, and its **resonance**[4] interacts in a specific way:
+
+* **The Dot Stays at 0 dB (Unity Line):** Unlike a Bell or Shelf filter, a standard Low Cut filter does not introduce positive or negative overall gain to the frequencies it *lets through*. Because it sits at the bottom edge of the frequency spectrum cutting everything below the cutoff frequency[1], its node remains locked to the **0 dB** (unity) line horizontally along the frequency spectrum. You cannot "boost" the gain of a low cut filter because its purpose is strictly attenuation.
+* **Adjusting Resonance (Q) by Dragging Up/Down:** Even though the dot stays anchored at 0 dB regarding gain, dragging the low-cut dot **up or down** changes its **Q (resonance)**[5] (provided the slope allows it, such as a 12 dB/oct filter)[6]. 
+  * Dragging the node **up** increases the resonance[5] (creating a resonant peak or "bump" right at the cutoff frequency corner)[7].
+  * Dragging the node **down** widens or flattens out the resonance behavior. 
+  *(Note: Steeper slopes like 24 dB, 48 dB, or Brickwall handle resonance differently, and some fixed slopes don't feature a movable resonance peak via the node itself unless adjusted via the band controls or mouse wheel).*
+
+Sources:
+[1] [woodandfirestudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFvr3EbsRwizH6ZWlPnFuObTfRgn74KyxujRJGvDeLOYa727vBGdyfQWkzkb4RbqK1kjsw70BphnFGxm4FSojwPyztM1urVcx4L1UN5iUqhZViMQMDGsQh7-c4svow6G_L_tKbcoo4EYAo1l6gW)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9O9VFWd99J7tarsDvZYpTTif8SvjWAL_ckTGaX0kEJUBl1wrVKMoD5If-3CYrpibsv83YlXDps58YdG0jeUdKpu2k-5-wNY0w41iuyYhx2xRypdJ1l6__F4hWqtVO0fLbAnFqF1M=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4rrH_NM-ZtyvYEa20i6pzajXWnn2K1Ve1PGhywM0SSVDsHTywaq7P2tbmMKPJYsUmLNMQpPPNbAAhOOnKt7Bcr4nPL-38q5CObGD8ZV6_j0e8vyMGiO3FoYEcxQv1uVU0DS90Ut62cuMYn1qfxwMs8WGl4EU=)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIEJtFAKDdKlZNxaFqQYwCud2vAfqRI-U-5SezBiXPYUNjLY8sXLTB0-u1jdC8grqnnAd3D64AjhQEpg40TKZC2lzn9qodSUcqkveVv-ZcyzNQlv4t7n53OfqmRH6zMRJU2XPKEu0g8JJgqI8=)
+[5] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE3jtzpYroZV15F31i_tUOfW0K1s69H3Ee6lBEZpDmJZR8LUcvjgj_20TTSfJzjX_yMEv_QU3Sfx80cqPmfLTuA7q1YiwggDKm5ygAgoxiCF2N9oEWbbK1n0iGMe6tA)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE9Zd49gZDHBDorKq9v7H6H07u4tM0QIHX4jaT9Ifb3-fCEyscg0w-ExhvfD7HLjR4-Ye_JzikDHEeMByFwp3JlCh8REMul2ls_eWQ_-GFiFAtuC_f7f67EQicn88xE)
+[7] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEEnrrFs_jTJg9xEKlRhGh_j8mQvV0kQHpniMNLqD6YuuHOADVMXRLGSCGVOQQoNbKbCSGEzKph6V5XKN1UFBfhM4uMapCYIBO2ceWT8_csgT9s-PFIaD066dsv9cGphyMGT08PiQprwFsb8clww9OdNgvOLd-xxfM9slOMZQibgyYLUTpIzQupwq3yoOBd0KyA0J4P2WI-KVfj3X-Fez9K)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

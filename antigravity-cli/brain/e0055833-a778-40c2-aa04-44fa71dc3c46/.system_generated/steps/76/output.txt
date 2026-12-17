@@ -1,0 +1,169 @@
+Command exited with code 1.
+
+Command output:
+New-Item : Accès refusé
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Meow_ArturiaFX_Overlay_2026-12-17' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowShared' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...2-17\MeowShared:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Meow_ArturiaFX_Overlay_2026-12-17' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'MeowComp_Source' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...MeowComp_Source:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : Accès refusé
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Meow_ArturiaFX_Overlay_2026-12-17' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...rlay_2026-12-17:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+New-Item : L'accès au chemin d'accès 'Binaires_Compiles' est refusé.
+Au caractère Ligne:1 : 318
++ ... 026-12-17"; New-Item -ItemType Directory -Force -Path "$dst\MeowShare ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...naires_Compiles:String) [New-Item], UnauthorizedAcc 
+   essException
+    + FullyQualifiedErrorId : CreateDirectoryUnauthorizedAccessError,Microsoft.PowerShell.Commands.NewItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 440
++ ... | Out-Null; Copy-Item "$root\MeowShared\MeowUi.h" "$dst\MeowShared\Me ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...Shared\MeowUi.h:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowShared\MeowUi.h», car il 
+n'existe pas.
+Au caractère Ligne:1 : 440
++ ... | Out-Null; Copy-Item "$root\MeowShared\MeowUi.h" "$dst\MeowShared\Me ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...Shared\MeowUi.h:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 513
++ ... .h" -Force; Copy-Item "$root\MeowComp\Source\PluginEditor.h", "$root\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...\PluginEditor.h:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.h
+», car il n'existe pas.
+Au caractère Ligne:1 : 513
++ ... .h" -Force; Copy-Item "$root\MeowComp\Source\PluginEditor.h", "$root\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...\PluginEditor.h:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 513
++ ... .h" -Force; Copy-Item "$root\MeowComp\Source\PluginEditor.h", "$root\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...luginEditor.cpp:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Source\PluginEditor.cpp», car il n'existe pas.
+Au caractère Ligne:1 : 513
++ ... .h" -Force; Copy-Item "$root\MeowComp\Source\PluginEditor.h", "$root\ ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...luginEditor.cpp:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 635
++ ... ce" -Force; Copy-Item "$root\MeowComp\Builds\VisualStudio2026\x64\Rel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...3\MeowComp.vst3:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\VST3\MeowComp.vst3», car il n'existe 
+pas.
+Au caractère Ligne:1 : 635
++ ... ce" -Force; Copy-Item "$root\MeowComp\Builds\VisualStudio2026\x64\Rel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...3\MeowComp.vst3:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Accès refusé
+Au caractère Ligne:1 : 773
++ ... rse -Force; Copy-Item "$root\MeowComp\Builds\VisualStudio2026\x64\Rel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\...wComp.aaxplugin:String) [Copy-Item], UnauthorizedAc 
+   cessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Copy-Item : Impossible de trouver le chemin d'accès «
+C:\Users\brazi\Documents\vstmoijuce\MeowComp\Builds\VisualStudio2026\x64\Release\AAX\MeowComp.aaxplugin», car il 
+n'existe pas.
+Au caractère Ligne:1 : 773
++ ... rse -Force; Copy-Item "$root\MeowComp\Builds\VisualStudio2026\x64\Rel ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : ObjectNotFound: (C:\Users\brazi\...wComp.aaxplugin:String) [Copy-Item], ItemNotFoundExce 
+   ption
+    + FullyQualifiedErrorId : PathNotFound,Microsoft.PowerShell.Commands.CopyItemCommand
+ 
+Get-ChildItem : Accès refusé
+Au caractère Ligne:1 : 920
++ ... plugin" -Recurse -Force; Get-ChildItem $dst -Recurse -Depth 1 | Selec ...
++                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [Get-ChildItem], UnauthorizedAccessException
+    + FullyQualifiedErrorId : System.UnauthorizedAccessException,Microsoft.PowerShell.Commands.GetChildItemCommand
+ 

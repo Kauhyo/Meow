@@ -1,0 +1,15 @@
+The search for "site:fabfilter.com/help/pro-q "Low Cut" "0 dB" OR "resonance" OR "position" OR "dot"" returned the following summary:
+Based on the FabFilter Pro-Q help documentation regarding band controls, filter shapes, and display workflows:
+
+* **Low Cut Filter Shape:** The **Low Cut** filter shape is designed to cut all sound below a specified filter frequency[1]. 
+* **Slope Range (0 dB/oct):** The slope button allows you to adjust the steepness of any curve shape[1]. For **Low Cut** (along with High Cut and Band Pass filters), the slope can go all the way down to **0 dB/oct** (and up to 96 dB/oct or Brickwall)[2]. At 0 dB/oct, the filter effectively applies no cut or attenuation.
+* **Bypassing via the Dot:** You can quickly bypass an individual EQ band (such as a Low Cut) by **Alt-clicking its dot** directly in the interactive EQ display[3]. When bypassed, the band dims and the dot/button state changes[3].
+* **Creating a Low Cut:** You can create a Low Cut filter by double-clicking in the far-left area of the display background[4], or by dragging from the bottom/left boundaries depending on your workflow settings. Clicking an EQ band's dot or its surrounding colored area selects it to reveal its floating band controls[4][1].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwMxNZVgHEk002uOt2pEQOVd2cCrX1VvfaE1EvizKvu_yATM3e9foTK4i5_phixXELjty2xu94PhN_xS8FZ4w5l3wNPb-dqx-RM8oYMBABqBEKP0XG1tXVoA4MXp-YKPS0T6qru67aSfMk08zl)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFaukXU6q_RJxQPIbvI_Rrjgc20Dw4T5ojM1N2ZP3bfOMSkb8V6b8mFpy2msepiLG47pZeN9dtx0Djb_5QxDGN3X8NxB8hEYkjO-96VGuIuFobvTWbGamiSjbyQKFduCO-BQHAjrPhdO88q4t-qTN2A1LN1MVA=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwMxNZVgHEk002uOt2pEQOVd2cCrX1VvfaE1EvizKvu_yATM3e9foTK4i5_phixXELjty2xu94PhN_xS8FZ4w5l3wNPb-dqx-RM8oYMBABqBEKP0XG1tXVoA4MXp-YKPS0T6qru67aSfMk08zl)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHW-o0Jn2CsHOs9NCDc7624JS8MIG_acVQQtSfvJnBh3ipEHBhAOrnFQG7rM6TO4xZdDBTwO1RCvDJspK7JxP0VOVoZrJMrZspINA8xHtzYBg5DaGwRLST6qd9l4wQsCnYCTx0iGpfoHh6z)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

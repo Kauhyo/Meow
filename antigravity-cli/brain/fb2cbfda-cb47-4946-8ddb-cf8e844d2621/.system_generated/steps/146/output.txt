@@ -1,0 +1,14 @@
+The search for "site:fabfilter.com/help/pro-q/using/eqcontrols.html "Low Cut" "Q" OR "Slope" OR "Gain"" returned the following summary:
+Based on the FabFilter Pro-Q documentation regarding band controls and filter parameters:
+
+* **Low Cut:** Cuts all sound below the filter frequency[1].
+* **Slope:** Sets the steepness of the filter curve. For Low Cut (and High Cut) filters, the slope can range from 0 dB/oct up to 96 dB/oct or even "Brickwall," and can be adjusted to any fractional value in between[1]. (Note: The 6 dB/octave variant does not feature an adjustable Q[2]).
+* **Gain:** The gain parameter sets the level in dB. **If the Low Cut or High Cut filter shape is selected, the gain parameter is not used[3].**
+* **Q:** Sets the bandwidth/resonance of the filter, allowing you to widen or narrow the peak around the cutoff frequency (depending on the chosen slope)[3][2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQELrOXf5RrN-dm3Dd_SIGSXgbZ6q6umeHHGFf0IvNZpx_CgYCIOF-SkkSXPafuBCApZoDQXtTX3WCnhvwws2r9Hzy7PQKrWVqgi8gu_SzSNmvwSKbvFcwuseDcUX6M5MUrptQiby_AMdNC0P-4=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF4RpLVUU1AkN2fB-RSeMt4pb-WubBWTbR36kEh7uMGZCnN8bafgEo3BFGmPJqN8EEMJ9xeSjpn2CZZIZ4eeZDlnkjENqsetWHNOj8L100jLUqXYEc7_p6LU8WX918K-vAH1XAvXjSlML7TK6DBOOPilaRyLQ==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFHioHHkuq0LPOQBSvJB1scWXp5BteupWBW8H1kqxfn4uosQ71ML37nsJMXBSUk_gk9GUodu1m9M2990cHRlBrEayrZSafQ9CxMDaQ3gqyUc8EkJbRga_0eAkdvh5qwQZb7PZSg4w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

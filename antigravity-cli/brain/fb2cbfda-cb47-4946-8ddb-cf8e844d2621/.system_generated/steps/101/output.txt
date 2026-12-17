@@ -1,0 +1,15 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "low cut" "high cut" "dragging vertically" "Q" OR "slope" OR "0 dB"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4)[1][2], when working with EQ bands like **Low Cut** or **High Cut**[1]:
+
+* **Dragging Vertically:** Holding down **Ctrl** (Windows) or **Command** (macOS) while dragging vertically on a standard Bell or Shelf band adjusts its **Q factor** (bandwidth)[2][3]. However, for Low Cut and High Cut filters, the steepness of the curve is controlled by its **slope** (measured in dB/octave, e.g., 12 dB/oct, 24 dB/oct, up to 96 dB/oct or Brickwall) rather than a traditional Q parameter[1]. 
+* **Changing Slopes:** To change the slope of a Low Cut or High Cut filter, you typically use the **slope button** in the floating band controls[1] or scroll with the **mouse wheel** over the slope parameter/band control (holding **Shift** lets you choose fine/fractional slope values)[1][2]. 
+* **The "0 dB" and Cut Filters:** Low Cut and High Cut filters attenuate frequencies past the cutoff point rather than applying a standard gain boost/cut around a 0 dB center point[4][5]. If you are looking at the overall spectrum analyzer or a Bell filter, dragging vertically normally adjusts **gain** (relative to the 0 dB baseline), but cut filters do not feature a standard gain parameter[4].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHNVAddyP1OiCfI4MNe4aZfDIDQPzvEUfOFSD55KgEYRiRiW2lxKs5Z9YuXRXP2kCxMkkdL0YPqECok494MlAcdeNpM9YSDLkBi3fz_07x35vIEwNoEpZAWnA753xKYC_R0lO23JeXBksxOMxc=)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG-aDepqjN29UsNu_T81Bdme4Wtcu2uQiH4edibTfyGYwstPmIV7OOdED1inEwfudCsqGw6fb3KerVsTK_UGeXRm1T2u94StIFt8uUV4HMVfnHGtL9LE58jlbhKqgiz8mkVqVsvd5xW9-w=)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGVP9Qyjgg70T-RMFsmn0ghwr1fyQUCtHciS83Z-q8WMPoAzfYQUS-Bc5r6iAVwMqk2IJDCiJLUgPzNjhO3dZDQsR4ZNyikHSTDMVcig9unjbtGhffvvdct6vw7dDZ2Ka06YjOARNXM8Pl_)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHXL3SObaksb1Uxv8_Wkwuv_AQLHPal3d4lE6WkE8ejPhtIQ4TwtBooFH18aPjhtIMJjIajkDliU6eWiwmtuQKkEQmnXyBuUKtJDgoabvAmrDqLwcK0Lfjtk7-BnpE_l_59F9LoE14=)
+[5] [woodandfirestudio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGYocavUPXf3OCmwwzKB8dDLotQlevBxZEIXIArWUs3MNbeJDHZFbPTi0_3XAkyzYdxczG-k6vV72OqnwBlkHd02fjNOVXEJnE2NqH3uf_ljaPFsbdHMyNQd1BvdcwbOtHVLwSLKQIverpqYu8D)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

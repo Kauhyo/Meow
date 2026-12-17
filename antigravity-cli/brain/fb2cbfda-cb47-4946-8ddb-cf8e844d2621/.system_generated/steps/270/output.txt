@@ -1,0 +1,10 @@
+Duration: 15s
+Command exited with code 1.
+
+Command output:
+
+   Id ProcessName     CPU WorkingSet64
+   -- -----------     --- ------------
+16576 powershell  2,03125     86900736
+
+

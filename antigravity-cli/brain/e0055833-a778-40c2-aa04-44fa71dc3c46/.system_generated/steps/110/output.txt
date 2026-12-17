@@ -1,0 +1,12 @@
+Command exited with code 0.
+
+Command output:
+Exception lors de l'appel de «WriteAllText» avec «3» argument(s): «L'accès au chemin d'accès 
+'C:\Users\brazi\Documents\vstmoijuce\MeowOtt\installer_meow_ott_vst3.bat' est refusé.»
+Au caractère Ligne:1 : 928
++ ... , "pause"); [System.IO.File]::WriteAllText($batPath, ($lines -join "` ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : UnauthorizedAccessException
+ 
+BAT OK

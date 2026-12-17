@@ -1,0 +1,23 @@
+The search for ""Pro-Q 4" "Low Cut" "High Cut" "gain" "vertical" "dragging" "Q"" returned the following summary:
+In **FabFilter Pro-Q 4** (as well as previous versions like Pro-Q 3), how these terms interact depends on whether you are working with a standard Bell curve or a **Low Cut / High Cut** filter, and how you use your mouse to manipulate them in the interactive EQ display[1][2]:
+
+### 1. Low Cut and High Cut Filters vs. Gain
+* **No Gain Parameter:** Unlike Bell or Shelf shapes, **Low Cut** and **High Cut** filters do not have a "Gain" parameter because they are designed to completely attenuate frequencies below or above a certain cutoff point rather than boost or cut a specific decibel amount[2][3]. 
+* **Vertical Dragging Behavior:** 
+  * For a **Bell shape**, dragging **vertically** (up and down) adjusts the **Gain** (boost or cut in dB), while dragging horizontally adjusts the frequency[1][3][4].
+  * For a **Low Cut or High Cut filter**, vertical dragging behaves differently. Depending on where you grab the handle or how the filter is selected, vertical movement often adjusts the **slope steepness** (e.g., changing from 12 dB/oct to 24 dB/oct, 48 dB/oct, or Brickwall) or controls resonance/Q depending on the modifier keys used. 
+
+### 2. Adjusting "Q" (Bandwidth/Resonance)
+* **Q on Cuts:** For Low Cut and High Cut filters, the **Q** parameter controls the amount of **resonance** (a peak or bump) right at the cutoff frequency edge[5]. 
+* **How to adjust Q by dragging:** 
+  * You can select the band and use the dedicated **Q knob** in the floating band control panel at the bottom[2][3].
+  * Directly in the graph, you can hold **Ctrl + Shift** (or use your mouse scroll wheel while hovering over the band node) to narrow or widen the Q/resonance of the filter curve[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFfSDIPiHqMU5o7EtO8I29L5FTWiuJ6vhJuXqTUfkfDZsxodOgmExmVRyMuegQRJxDkZv5eRt4SfEqe_imkkJgPJJpr3_LDNmNGQeyGL2gsKMI-ydno4sUjFRVl5ZKRWYDHLweZFPFP-txX)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHTdWJjOVPUAy4SU3ynW8lDkncNhu8QRrEItSwt-9u3kM9r-Nnn6PFkt4GFG-ptIpcImk3tJgSGoecYrBoROL4IcymGYw0Nt-sZZWgskP_1q5b2k94CNW0bcc0ULO-Tka3Yyhqi43UXZ53aqR8j)
+[3] [zzounds.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEY23nM1NxCq2qoKbzDm6tWJKfh_hVMR_q7QVfUA9f67T8ZblaUhPc8kaFwtf_HoVos2Fb7ajMPq_HbkhC1U6TvR4DTCD0Fo21y9x6O6cMrc0mLoIuCBXVWfN9GhzIvgS5WhFo0Uc1v2eBt_e-m-nl0NsPDrWAYKNRLUBLpEo7MAj7h5_B4OcE=)
+[4] [splice.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIkMZGgC2ZD7E4KyCDUInAhiqajAR_egPTRldKZ9Ijhx3BhrK-eHaTyUvjJseDNdwGOI61eHWkmrq9ZH-tLre21on6mpkm4AESuZtu_szdKZ5DwrmBZodHXB8NY4Ua)
+[5] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHhL0Tex-dC_slY3s0zUxrUXa0ycV29BcE6iLltewMD8juYsxAoglpuHqxiaFEWyD1uknUQJniwa1oT5GI0D0_Ox8hJ0a_7QdpuhygpksoMiE5Wbf3dtWLqERqMnelD0J1cEdGml6gPjh0vwzqgUYxBnl_G6hC5hev4w5Qw0SqHSuVurodk_0s3HH-ScDwO0g33Wq0eheoXFrRQjqaICw==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

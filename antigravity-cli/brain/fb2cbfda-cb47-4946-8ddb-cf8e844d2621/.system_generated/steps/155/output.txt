@@ -1,0 +1,24 @@
+The search for ""Pro-Q 3" "dragging" "low cut" "up" "down" "Q" OR "slope" OR "frequency"" returned the following summary:
+In FabFilter Pro-Q 3, dragging behavior related to a **Low Cut** (or High Cut) filter depends on where you click and what modifier keys you hold down. 
+
+### 1. Adjusting Frequency and Q (Resonance)
+* **Dragging the node (dot):** Dragging a Low Cut filter node horizontally changes its **frequency**[1]. 
+* **Adjusting Q / Resonance by dragging:** 
+  * On a Low Cut filter, dragging vertically or using the mouse wheel adjusts the **Q (resonance peak)** right at the cutoff point[2][3]. 
+  * Alternatively, holding **Ctrl** (Windows) or **Command** (macOS) while dragging vertically adjusts the Q/bandwidth[4][1].
+  * *Note:* If you are in **Solo mode** on a Low Cut filter, dragging vertically/horizontally adjusts both frequency and Q simultaneously[3].
+
+### 2. Changing the Slope
+While the slope (steepness in dB/octave, ranging from 6 dB/oct up to 96 dB/oct or Brickwall) is typically changed via the dropdown menu in the bottom floating band controls[5][6], you can also adjust it directly using shortcuts:
+* **Mouse Wheel:** Hovering your mouse wheel directly over the Low Cut node (or over the slope parameter value at the bottom) and scrolling will cycle through the stepped slope values[4][2].
+* **Modifier + Scroll:** Holding **Ctrl** (Windows) or **Command** (macOS) while using the mouse wheel over the filter node adjusts the slope[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEuo-AUzzaONxc05QQ8iJhyFy6s6BJh9m6XZFtW08jGwTJG0FD_abd2Z8yI8vI_UN_KM4LyZ2Wm-xTxxOWJdSPmHIeM5dNpLOSIq90JAOY2u6kVP81v6uj4aepDnkEBtEyvVsePID8=)
+[2] [cockos.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFCxUKlmSSh4IgYBGei_OIXAQSPrqTkEd-4DM3UOI1i3GpvgSsuxwZdskQE53U4kCUnWjYxmcP-CZTaqaoVnLTk_inxBVcrUXt9GEw6axiAEcPoItTaA5gIisCNWiZOZnklLbKAHSY0LG1VHQ==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHakmbf_cpmIWf0Gg9L_UHd1VFzEgWsbxTUoJZwW-4gRBdtJFXOmET5oX1nfiS_c6vCHRwi7PdwMO4TgchTJ-aGdA_Pnj2dvBt3yIr55vkR450dFRiLtXxRAjeEUTs5WknXngCjbiLX)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEMu-oIpH5V2QMQNtFRSt6Tm2JdqfjfjS1DQ7UHvKpg63clLkZBSOthqivHdyqOyKf7p4vwahp0UYHjAqpwvfSiXs78K0Oz0BzRwjz3fDSZmGCku1AkxZVkn3_KDNiK7p3z36Vuy5pa2wXE)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxcNledVsu9y7vCFNWSf6DKHHAxymzfzUcvUBezM6Vl5wh3AcBc6r4FiRZ0mTzmnfc2-RUda5qxyyAhQHZcmRDqtq9T5cFCuSfchNjjGBm0ajgiHSyPPHIJRw-RPPeMi0Fs3qsLNo=)
+[6] [onetribe-studio.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH117d89KCHldq8BsUEFrxpNFg3qKmPq8oKK4p71lplrvRVB2fGEXwM6MPb1FN5kCTM4OV4QaBgY5G9rvnvVtsa78w4NeBqJmq2Gdh2xWrfPb2UB42CEhfykHNhH0BWSBf7Gn-1MCuTZM_ViuZP69KVO6i0)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

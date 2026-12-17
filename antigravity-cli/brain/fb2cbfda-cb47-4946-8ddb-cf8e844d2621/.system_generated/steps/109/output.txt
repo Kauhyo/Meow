@@ -1,0 +1,9 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "dragging" "Low Cut" OR "Notch" OR "Band Pass"" returned the following summary:
+Based on the FabFilter Pro-Q help documentation, for filter types that do not have a Gain setting (such as **Low Cut**, **High Cut**, **Notch**, and **Band Pass**), dragging in solo mode has the same effect as regular dragging, simultaneously changing both **Frequency and Q**[1][2][3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE5NDqoUJ-_bA1DIqRywKDgTSEuweorAGmQcvYY8UPLNCtTDQyDc02680RlvjywPdZBP2z_Xxn3xPgPAuG-n1-dm3tr4BmssGECzqiZhHZR9ljqHT_oYN4tI1-b_0mMQy7wZAbqgg==)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEwlBsW35kmX3ZZSP9iPyHcw3m6KZgdXB24EB8700VqeG2hrY10JvnWt-u0WgzaBsOWK4StyGMd-JZlNqpPJfeemEmb6KKQZJozKMHbkRWTwL1Aeo4M8_qASUbYRZdC2n1ThM5NrsPu)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGwvthCR5V-upf2EaX8MeMPWO9OJruuVmbMPF_z8LvF-HDqaPTFZ3UDCzcDz8FvbvLIrwUqupG_Av08LKQgnHa1TV36B_9dVJsj57ZFE1OuzOr5sRJKD3yoY7Ir5smkQpHBr6Mvfqvwgz2ylTXg6V-SI2gmpaA=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

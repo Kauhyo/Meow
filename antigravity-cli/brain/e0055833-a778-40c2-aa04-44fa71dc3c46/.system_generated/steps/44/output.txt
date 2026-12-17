@@ -1,0 +1,10 @@
+Command exited with code 0.
+
+Command output:
+
+Name             Length
+----             ------
+PluginEditor.cpp  51405
+PluginEditor.h     6802
+
+

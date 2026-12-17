@@ -1,0 +1,21 @@
+The search for ""Pro-Q 4" OR "Pro-Q 3" "low cut" "dot" "drag" "up" "Q" OR "resonance" OR "only moves horizontally" OR "moves up and down"" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4)[1], the behavior of a filter's dot/node when you click, drag, or adjust it depends heavily on the **filter type** (such as a Low Cut vs. a Bell curve)[2]:
+
+### 1. For a 12 dB/octave Low Cut (High-Pass) Filter:
+* **Dragging Left / Right:** Moves the cutoff frequency horizontally[2].
+* **Dragging Up / Down:** Adjusts the **Q (resonance)** of the filter[2]. Dragging *up* increases the Q, creating a resonant peak (bump) right at the cutoff frequency[3][2]. 
+
+### 2. Why might it feel like it "only moves horizontally" or behaves differently?
+* **Other Filter Slopes:** If you are using a **6 dB/octave** Low Cut or a **Notch** filter, these specific filter types **do not have an adjustable Q setting**[2][4]. For them, dragging vertically does nothing or is locked, meaning the node **only moves horizontally** (frequency changes only)[2].
+* **Modifier Keys:** 
+  * If you hold **Ctrl** (Windows) or **Cmd** (macOS) while dragging a dot, it can change how the parameters react (e.g., locking axes or fine-tuning Q)[2][5].
+  * Alternatively, you can use your mouse scroll wheel directly over the dot or filter band to adjust the Q/resonance value without altering the frequency[2].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH68XXG_aewoI8MFU0AwzD_4CesFGHNhaXXyhV_BA0LRTWeeYS4qSL7u4eel_eBuxrz4RAvxwo4_zIBAMS55pI15-odb8mzT2iC-i-zOF9yjjSiA8mGZx7NxDeyqN6dCN5CwTkSKMZCa7gHeUPkuHYygK33EHt4KeS0Y4A=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHKk9Y1h0SOwDYbMVbCuj9UdULiredEezetYjcVcDsLfs15M4_4YAQGYpqFsrAqILzrYd1FkzdlEPC_tY0_FuXwRyE16JjHA1fzK0t9L2OAJvKz7RKkxOtKDKC_X_U=)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE8IsPFfulmtAP2xC83uwEq1VYOCwtELdAPyhCB7ZfwJBgh6UkXXGuk0Y7kNnyP_LEDlBN1vodqguzF7CnBBe2YE2sFGlfeufjBzyJ7I1thRC6s0mqYlRVmLmA4LbsMR0uw62sSuHtfLo2b1QQXyV7TyDMeA0wkihpL6a-_6rYwRQMYagNiELen9K-YTXRpCaja4oXvYa_z34hnqwokbzniJg==)
+[4] [amazonaws.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEK9yPbbjPfpPQ_jPUn7DQu-QnVY_bZrT-YjEaE1CdyF4Tb_vijj_dBGmzV1lbsifJFu6i102pl-O6214kM_h7PGirrx7cJyFk_yhf9zkglqGFJYKV9j42r43FNNBdnIczxsTxyp0uR2rYsz1EE6v611-ga)
+[5] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH_TIR9gRD3vsDMTXjEgXNEFNBO753XWX3FnO9F-Qmr0WwgJmKyyFi0HloSlA4dj7Yol-dPFg7RJEM9cevGTdq_IF575Dv-xqMv5lNBBw5mpGZXZpmqY0CaRCZQ1kfDjf-rMNX0G428)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

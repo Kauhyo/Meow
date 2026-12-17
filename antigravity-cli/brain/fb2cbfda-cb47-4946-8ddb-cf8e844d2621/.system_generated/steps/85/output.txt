@@ -1,0 +1,19 @@
+The search for ""fabfilter" "pro-q" "low cut" "drag" "vertically" "Q" OR "slope" OR "0 dB" site:reddit.com OR site:fabfilter.com/forum" returned the following summary:
+In FabFilter Pro-Q (such as Pro-Q 3 and Pro-Q 4), adjusting a **Low Cut** (High-Pass) or **High Cut** (Low-Pass) filter relies on specific mouse and modifier key behaviors within the interactive display[1]:
+
+* **Adjusting Q / Slope via Dragging Vertically:** 
+  By default, dragging a standard EQ node vertically changes its *Gain*[2]. However, because Low Cut and High Cut filters are locked at **0 dB** gain[3], dragging them vertically doesn't change a gain value. Instead, holding down **Ctrl** (Windows) or **Command** (macOS) while dragging vertically allows you to adjust the **Q factor** (or bandwidth/steepness behavior) of selected bands[4]. Alternatively, you can hover over the node and use your mouse scroll wheel to adjust the Q/slope[5][2].
+* **Changing Slopes:** 
+  To change the steepness of a Low Cut filter (e.g., changing from 12 dB/oct to 24 dB/oct, 48 dB/oct, etc.), you typically click the slope icon in the small controller pop-up menu that appears when you select the band, or use shortcuts like **Alt + Shift + click** on the filter point to cycle through slope options[5][1]. 
+* **Minimum Slope & 0 dB:** 
+  Low Cut, High Cut, and Band Pass filters in Pro-Q can scale down to **0 dB/oct** (effectively bypassing or flattening that filter's action), whereas Bell and Notch filters have a minimum slope limit of 12 dB/oct[6].
+
+Sources:
+[1] [scribd.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEhPYmfyoEEpy61HsS4P9JzAWbnQoBGsVNcssiCtk9mo9uOZCfH6Hy8fyFhof2Dicypr-pVSs44o-terbl34NZXzR7AXOB2dJZfaU0THtY5uasNxJ1GS7D-H7YAWbMTcwdK34fvqFHiTyBz)
+[2] [tabdsp.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGj3IqyvJsp0_EfsAegrhXnlWNBl4hexw8gpa0TaDWU0bd5_-5Vi_d3BWecyyOdkjS_z2ZEs9PUKUzvGsuLuM4T-9kqWXEmliKyEg-zwg6NPgVvO3uuTazDf788dF3hvVzCv_MroUGuH5k=)
+[3] [ntrack.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEt317Ol0Gc0oWm3cWoP6buCNUZTv3GDHZ1IHMntVsu4ktymNKBx_EMmPfwtXfeaJGSWeAyekVzpoJlgfugOOvbH1bMYMNoLDg_Fm6xQNVPaXDjV52lziMpiZF8wcytq0l5i76KmIAmZ8pmDgThhwyFEGFq82xt7xAqxzOVtFFoQh_NXzW-S7n8y2S2RsnIzMFEPnv2WeaKIZJYWh36c7zPLCutEZCC8LKQ6upI9Ns7Mwmx1PImKfK9D1CpoA==)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFq3MYf4NbvePyWGlTOU-PKPN-uXz0G1oNweT_gqWTj_Pbb5LyuSfmVzaxCrDt_S-U2efqvvS8W_PHNA15GeVYsy3m-v7ReYbNQM4QoeufUKORXOAmQX6Bgk2Dk0LopbRBmZn9_K-h83jUT)
+[5] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGaM3R6vEOHlJ1_5R5Xexp5QUvf1fhX5M36Gmndo3JaTdlOVUI4ZRLV-Rg3lb-tlcctFrbroO9Z87XtpxXuyWLiaAMB2L1w0C3xRZCtnX0RSw-nKqHOXyuzdMqCW8qXh2da9-Eesa7zmAj31ANHwoQscviKq6ftAw-vAVymKY9eo8if-Ud8GSv4hygfiuME0nR_dVpp_rr_9Pxa81PIsfw=)
+[6] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGDzqaz3AoHhABhNGl8ngTeFRhxVyhr2Gbi3Z2FCg45A0VWvWppsWe5xf17JMGLIDkyNpgTG3C2CFdZrlq7PFk6RL1kkYyBVnI3I47ZWnVCPxY3ellMlW6CiqaL7RpJ_BjDzFO4S_IQVmRrLVGm)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

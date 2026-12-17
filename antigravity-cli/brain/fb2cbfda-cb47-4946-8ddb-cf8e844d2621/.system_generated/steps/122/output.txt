@@ -1,0 +1,17 @@
+The search for ""FabFilter Pro-Q 4" "Low Cut" "dragging" OR "drag" "dot" "Q" OR "slope"" returned the following summary:
+In FabFilter Pro-Q 4, adjusting a **Low Cut** (or High Cut) filter's slope and Q parameters via the interactive display and band controls involves specific shortcuts and workflows:
+
+* **Changing the Slope via the Dot / Shortcuts:** 
+  * You can change the filter slope directly by holding **Alt + Shift** and clicking the dot of the EQ band[1]. 
+  * Alternatively, selecting the band brings up the floating **Band Controls** panel at the bottom of the display[2]. From there, you can click and drag vertically on the slope parameter/button to adjust it continuously (including fractional slopes like 3.5 dB/oct), or use the mouse wheel[2][3][4].
+* **Creating a Low Cut:** 
+  * Clicking near the bottom corners or dragging from the unity/display line allows you to quickly instantiate and position a Low Cut filter curve[1][5].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF0PtQZIYWfdafVq2ApQJgV8kydde3uNGUz8c3DMxToKyqtiszo0WiN_F8vwKxCF6OiSKDQdgaWEH-26kYa6F3AaJYSswasLCLzjxbcWlsOWJ5pW5rc3aLNIdQRwHV7IPYWTx2dRRRKFOIU)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHuH8ASTfN9y3_Lm0DHMdHxK3ybCIsbJ_-EG90RxrDTVaCiKhrevOHRfWAFaBwM8_wwDp9A_SlUqiarMJzl6Bcr2aqM9O7s-Vmx1ncb5yZtPQLfvsfnMKM6GyFGUY4BbhU6mJ6vo34URWhhA_AZ)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFdDjVbLvcxwVgqeTp9f1HWAH5di814jNIjEScICf85wKNGH1UIBLwNysRBB06kGBk2spFiqfh2FiTEQQNENOHQi0Ah7Hj3VbAgNpBL1FeJdpNakRTGJsQL_rrVVNKU2TZu0jCsf43AOd09Cda7gUO7aoHhLWr54qO-JkMV)
+[4] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFImnltK__owOpkrkaarlAZYSGBK0i2lSnl_-Ms3bRRBR4P1nWfD2oK6hr3MSVCTth6UxX9wMy3h8prsE0BGmEjqWnR_pg_CZ5ZxYYIOlF97J2digw3oOHgNFZZZAxOlfs74YOZf09HkNvyg7EfFKn_MXu96IacZ1qrhDQEOOJ9IG4vaiifw-FLO28WA7uwmirriA==)
+[5] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHHQWbzo-M-VmwUleNzuBtJPjMHh9elivbRHSxmyWZ6RrYSlyza-kK3FIcSwzxz8dH8-51y4amX8GQOm1FWbhi1TdvoDDNznG5iQ3l1JHX5Wavf8bU-2fJluCeshJGUiGyAieUXXaBmrHzBoMWV58-C45PIF5Rgf08V5YoS6w==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

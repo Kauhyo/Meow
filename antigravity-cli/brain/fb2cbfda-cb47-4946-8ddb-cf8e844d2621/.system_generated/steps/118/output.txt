@@ -1,0 +1,14 @@
+The search for ""Pro-Q 3" OR "Pro-Q 4" "high pass" OR "low cut" "Q" "48 dB" OR "24 dB" "resonance" "peak" "curve"" returned the following summary:
+When working with **FabFilter Pro-Q 3** or **Pro-Q 4**, configuring a **High Pass Filter** (referred to as **Low Cut** in the plugin interface) involves specific curve behaviors regarding slope, resonance, and peak generation[1][2]:
+
+* **Filter Slope & Steepness:** You can change the steepness of a High Pass/Low Cut filter from traditional fixed values (like **24 dB/oct** or **48 dB/oct**) up to 96 dB/oct or even Brickwall[1][3]. Slopes can also be adjusted smoothly to fractional values[1].
+* **The Resonance Peak:** As you increase the steepness of a high-pass filter (especially moving from gentle slopes like 12 dB up to **24 dB**, **48 dB**, or higher), native analog-modeled filter designs often introduce a small **resonance peak** (or bump) right at the cutoff frequency corner. 
+* **Pro-Q's Behavior:** Unlike some standard EQ plugins that automatically hard-code a resonance spike when pushing steep cuts, Pro-Q's filter curves are designed to remain clean and mathematically precise. However, depending on the chosen slope and phase mode (Zero Latency, Natural Phase, or Linear Phase), tighter slopes near the cutoff point can still concentrate energy or create minor transient overshoots/bumps depending on the source material. 
+* **Controlling the Curve:** If a resonance bump appears near your cutoff frequency when using a steep **24 dB** or **48 dB** curve, you can fine-tune the exact cutoff frequency, or use a separate Bell band with a wide Q to gently counteract any unwanted buildup right above your low-cut threshold.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3DmiRCYlVFXRU8pDFMJbzPiWvSliEnfRfhimmXkbCVA4a2cEMx-tuhSaNnf15PtGGUhcc0VJq0QkZvBNLb4RCmiFAkUHWoIDzPqwuhgORtdxWq9xoJwgb5tIpWcWOOjOWBhfDIb0B4oKQGJsN)
+[2] [projethomestudio.fr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEYWS8IMHM6knihXwAOWYQ_Po8mt-gS8twa4-M29CLgt42cjYEJ-Wo4PqZ-j4F8qMbSBA9HdRuRjCVoWmdDfhdW6_oGuQJs_OmlyD8WDwFuk-B8mHJrsYYzCCNm7WsJnoqxJZItgmciDs4mDRaDhQ==)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGzSTxWSmOKXmk5AMO4rO8gc07091c3ckUdbzj1MLflmMYtTES1J73uzZJo2ffAmJSrjy8kVRNhNAIbOkULrQXjS5GzDPAiKQQq9vqalflRcTozUJqBYzHym9YATHkFW8yEvm7Tk6Fq)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

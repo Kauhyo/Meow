@@ -1,0 +1,14 @@
+The search for "site:fabfilter.com/help/pro-q "Mouse wheel" "Low Cut" OR "slope" OR "Q"" returned the following summary:
+According to the FabFilter Pro-Q help documentation:
+
+* **For Low Cut / High Cut filters:** When using the mouse wheel over the EQ display or the slope control, the mouse wheel adjusts the **slope** (filter steepness) rather than the Q or gain, stepping through fixed slope values (such as 12 dB/oct, 24 dB/oct, up to Brickwall)[1][2]. 
+* **Modifiers:** 
+  * Holding down the **Shift** key while using the mouse wheel allows you to set the slope to any desired fractional value[1][2] or fine-tune other parameters[3].
+  * Adjusting **Q** specifically can be done by holding down **Ctrl** (Windows) or **Command** (macOS) while dragging vertically[2], or using dedicated modifier combinations over parameters.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHD6yzqnW0P4pihuWOgSwZ3037Wo0risXv0k88BSO0k94DP4vCyUVJTvEtZ720nd9fPKyv5_2g3RPyKw4UzxHuKeF_3jO3Qvcy4S8pg6c6LqLgC5wWRSG8LCmRvlyFRp4J1VFPYGfLRkTJtNREf)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHmEVbdLM7ZBEplFSuL5AD3ZHOnnNBbPAlTtXFUu-hXPwHbFchBXjtviyICTaqD9Zgg7TFCUMpeY2E_fmc7duXPYooDstuNDCaEVhI2mGDkEmhU5S8BMJFQiiWaEHxcz8UYTf0-bKwzMxmT)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHAjkOW_ba-k0Wc_SxqXRArBef8fs5KhdLQ-9AF0R8DL2XauuR6_zoAQw1Vl44HKPBEegIcuP-aH1HOX-t1W1r1SkA7zeBeNsrnphPZrksUHEzcqnZZBwVC6CfCXNpPC9pwfslb7Wk=)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

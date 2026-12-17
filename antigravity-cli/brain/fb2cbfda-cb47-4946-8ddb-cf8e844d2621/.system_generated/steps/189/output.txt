@@ -1,0 +1,14 @@
+Command exited with code 0.
+
+Command output:
+=== DOCUMENTS/vstmoijuce ===
+=== MUSIC ===
+
+Mode   LastWriteTime       Name                  
+----   -------------       ----                  
+d----- 25/11/2026 09:39:41 Celemony              
+d----- 15/12/2026 10:57:42 pro tools             
+d----- 11/12/2026 23:57:05 projet                
+-a---- 16/12/2026 16:04:27 mapping à la merde.wav
+
+

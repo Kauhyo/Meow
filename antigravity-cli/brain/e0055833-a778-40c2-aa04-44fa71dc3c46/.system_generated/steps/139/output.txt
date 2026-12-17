@@ -1,0 +1,23 @@
+Duration: 2m23s
+Command exited with code 0.
+
+Command output:
+=== BUILD SHARED CODE : MeowOtt ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+  PluginEditor.cpp
+  PluginProcessor.cpp
+  MeowOtt_SharedCode.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\Shared Code\MeowOtt.lib
+=== BUILD VST3 : MeowOtt ===
+Version MSBuild 18.12.3-1.26559.12+8df097b6f pour .NET Framework
+
+     Création de la bibliothèque C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\MeowOtt.lib et de l'objet C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\MeowOtt.exp
+  Génération de code en cours
+  Fin de la génération du code
+  MeowOtt_VST3.vcxproj -> C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\MeowOtt.dll
+  Le processus ne peut pas accéder au fichier car ce fichier est utilisé par un autre processus.
+          0 fichier(s) copié(s).
+  Fichier supprimé - C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\MeowOtt.vst3\Contents\Resources\moduleinfo.json
+  "running "C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\Win32\Release\VST3 Manifest Helper\juce_vst3_helper.exe" > "C:\Users\brazi\Documents\vstmoijuce\MeowOtt\Builds\VisualStudio2026\x64\Release\VST3\\MeowOtt.vst3\Contents\Resources\moduleinfo.json""
+[OK] MeowOtt.vst3 (7.11 MB, 12/17/2026 15:26:00)
+=== TOUS LES BUILDS MEOW SONT TERMINES AVEC SUCCES ===

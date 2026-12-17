@@ -1,0 +1,20 @@
+Command exited with code 0.
+
+Command output:
+
+Mode   LastWriteTime       Name                         
+----   -------------       ----                         
+d----- 08/12/2026 09:05:30 cettefoiscestlabonne         
+d----- 10/12/2026 15:42:16 MeowClipper                  
+d----- 09/12/2026 13:24:52 MeowComp                     
+d----- 10/12/2026 15:45:07 MeowDeEsser                  
+d----- 09/12/2026 13:24:21 MeowEq                       
+d----- 10/12/2026 15:48:14 MeowGate                     
+d----- 10/12/2026 14:41:47 MeowLimiter                  
+d----- 09/12/2026 21:25:26 MeowShared                   
+d----- 08/12/2026 09:40:11 MeowSpectrum                 
+-a---- 11/12/2026 09:18:36 installer_suite_meow_aax.bat 
+-a---- 10/12/2026 16:18:51 installer_suite_meow_vst3.bat
+-a---- 11/12/2026 15:39:52 SUITE_MEOW_MAC_VST3_AU.zip   
+
+

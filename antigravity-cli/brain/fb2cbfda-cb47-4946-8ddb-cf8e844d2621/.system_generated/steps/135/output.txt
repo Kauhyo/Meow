@@ -1,0 +1,18 @@
+The search for ""FabFilter Pro-Q" "Low Cut" "vertical" "moves" "Q" OR "stays on 0 dB" OR "resonance"" returned the following summary:
+When working with a **Low Cut** (High-Pass) filter in FabFilter Pro-Q, understanding how the interface responds to mouse movements helps clarify how parameters like Q, slope, and gain behave:
+
+1. **Gain Stays on 0 dB:** 
+   Unlike a Bell or Shelf filter, a standard Low Cut filter has a fixed goal: cutting frequencies completely below a certain threshold rather than boosting or cutting a specific band of frequencies by a variable amount of decibels. Because of this, its baseline gain **stays locked on 0 dB** at the cutoff frequency point, and you cannot pull a Low Cut node vertically to add overall gain.
+
+2. **Vertical Movement and Q / Resonance:**
+   * **For Bell/Shelf filters:** Dragging vertically changes the **Gain**, while holding `Ctrl` (Windows) or `Command` (macOS) while dragging vertically changes the **Q (resonance/bandwidth)**[1].
+   * **For Low Cut filters:** Dragging vertically on a Low Cut node itself doesn't change a traditional "gain" parameter because there isn't one. However, moving the mouse or using shortcuts alters the filter characteristics:
+     * **Mouse Wheel:** Rolling the mouse wheel over a Low Cut filter (or its slope control) adjusts the **Slope** (e.g., 12 dB/oct, 24 dB/oct, up to 96 dB/oct or Brickwall)[2][1]. 
+     * **Q/Resonance Interaction:** Depending on the slope and filter design, steep low cuts can naturally create a small **resonance bump** right at the cutoff frequency[3]. In Pro-Q, certain filter types or custom configurations let you adjust the Q/resonance behavior to introduce a peak right at the cutoff edge.
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEyjJ6Ze-x5DFV4Kbh5ESp7w9N6xgiRG3mGRMbduJTgk0uGcsNEfv2xktPyzOpYKOBSlXR69AQO6C4jrApCln9jSnGvM8C5ZK9r5ACd8TPpIrSY08ah5MNUikwARi0xte3rE0qS1ueR3SJV)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGJhQzHGnf_80FvYbiQS_hHUAiMgLY3XheXWdNk2eXtkP2YzL0iK5PpnQplwxKJtYpbcvBU1WGKIYlO7yGIuKHksGEEaxiEcSXpHQFfjWmIfuulHFV0SDdryhPmCOiwAP4XbtglDbpwGAayA83d)
+[3] [reddit.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9FFPD3OZpNBGci4sClWzobZAec8VfNNmzyhCosvzCE2xkFZLctK3Ij9tJc480FyvHsnmsHiPbPCYZDdtWzb05bjCPuc10FS7IE1wRDX5LqIkHWgif-r1SqpbzHp2sJycDaH8EoV2j_JoiaE4wSxSzREl1SE4WifvsklmS8nmJ-pjEEzMrvbDFBpf9zEkB-NUdfHlu8XvfQ0omgd7kyilAlg==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

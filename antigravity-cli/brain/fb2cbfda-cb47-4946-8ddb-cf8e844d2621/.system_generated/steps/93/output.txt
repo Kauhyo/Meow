@@ -1,0 +1,12 @@
+The search for "site:fabfilter.com/help/pro-q/using/ "Low Cut" "vertically" OR "horizontally" OR "slope" OR "0 dB" OR "resonance"" returned the following summary:
+Based on the FabFilter Pro-Q documentation (under *Display and workflow*), here is how the controls and shortcuts relate to your query:
+
+* **Horizontal / Vertical Constraints:** When editing EQ bands in the interactive display, you can **hold down the Alt key while dragging** to constrain your movements to **horizontal adjustments** (frequency) or **vertical adjustments** (gain or Q, depending on whether the Ctrl/Command key is held)[1].
+* **Low Cut Filter & Slope:** When a Low Cut (or High Cut) filter is selected, the slope parameter sets the steepness of the filter[2]. You can quickly change the slope using the mouse wheel while hovering over the curve or slope control, or hold down `Alt + Shift` and click the band's dot to cycle through slope options[3].
+
+Sources:
+[1] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQroP42zOaVZZ9lIFu_vBglnwHyOYnNz0MYFevcYXczuV0Y_1lBMeoIqkNVwHGkZC6RXaufxeDbtldYrdIYDVkwJ1SK_sVKHIj3YoerftPr3UH6rJatvh3roBV2S01-trySnWqKvC371ul)
+[2] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEqARhNh6NSS6m9VsC9vrciH9vzUx7c68Tt3KHC3l686ggHoSDkizkCsy8eR9EHSM8r_Q8b7x-NgF7N3YIMBs3Ypid7GRSR29cOwoZWD8YFGZ0QUvWk28quKtHVieNo5xpjvlLcEbCO0sIKK5AT)
+[3] [fabfilter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEQroP42zOaVZZ9lIFu_vBglnwHyOYnNz0MYFevcYXczuV0Y_1lBMeoIqkNVwHGkZC6RXaufxeDbtldYrdIYDVkwJ1SK_sVKHIj3YoerftPr3UH6rJatvh3roBV2S01-trySnWqKvC371ul)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.
