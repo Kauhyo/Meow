@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+[OK] MeowClipper.vst3 (8.96 MB, 12/11/2026 11:38:02)
+[OK] MeowComp.vst3 (9.01 MB, 12/18/2026 10:57:12)
+[OK] MeowDeEsser.vst3 (8.95 MB, 12/11/2026 11:40:29)
+[OK] MeowEq.vst3 (9.19 MB, 12/18/2026 10:54:53)
+[OK] MeowGate.vst3 (7.19 MB, 12/10/2026 17:18:52)
+[OK] MeowLimiter.vst3 (9 MB, 12/18/2026 10:59:32)
+[OK] MeowOtt.vst3 (7.13 MB, 12/17/2026 15:43:23)
+[OK] MeowSpectrum.vst3 (8.82 MB, 12/11/2026 11:33:28)

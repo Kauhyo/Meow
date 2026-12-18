@@ -1,5 +1,5 @@
 param(
-    [string[]]$Plugins = @("MeowEq", "MeowComp", "MeowSpectrum", "MeowLimiter", "MeowClipper", "MeowDeEsser", "MeowGate"),
+    [string[]]$Plugins = @("MeowEq", "MeowComp", "MeowSpectrum", "MeowLimiter", "MeowClipper", "MeowDeEsser", "MeowGate", "MeowLoudness"),
     [switch]$Resave,
     [switch]$IncludeStandalone,
     [switch]$IncludeAAX,

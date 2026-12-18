@@ -1,0 +1,499 @@
+Duration: 16s
+Command exited with code 0.
+
+Command output:
+1. Enregistrement des nouveaux souvenirs, rÃ¨gles et conversations locales...
+warning: in the working copy of 'antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript/00000002.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/chunks/transcript_full/00000009.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/logs/transcript_full.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config/GEMINI.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config/skills/juce-meow-build/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'config/skills/meow-design-system/SKILL.md', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/steps/153/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000001.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000002.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000003.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000001.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000002.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000003.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000004.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000005.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000006.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000007.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000008.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000009.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000010.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/transcript.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/transcript_full.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/102/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/104/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/110/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/112/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/114/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/116/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/137/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/139/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/144/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/146/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/154/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/156/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/168/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/173/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/175/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/3/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/32/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/34/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/42/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/44/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/5/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/6/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/60/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/62/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/67/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/69/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/76/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/78/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/scratch/MeowComp_v3_Backup/PluginEditor.cpp', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/scratch/MeowComp_v3_Backup/PluginEditor.h', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript_full/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript_full/00000001.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/transcript.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/transcript_full.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/steps/3/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/steps/5/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000001.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000002.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000003.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000004.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000005.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000006.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000007.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000000.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000001.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000002.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000003.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000004.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000005.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000006.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000007.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000008.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000009.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000010.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000011.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000012.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000013.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000014.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000015.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000016.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000017.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000018.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000019.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000020.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/transcript.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/transcript_full.jsonl', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/101/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/103/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/105/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/106/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/107/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/109/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/110/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/111/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/113/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/114/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/115/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/117/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/118/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/119/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/122/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/123/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/125/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/126/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/127/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/129/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/130/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/131/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/133/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/134/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/135/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/137/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/138/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/139/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/141/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/142/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/143/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/145/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/146/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/147/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/149/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/150/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/151/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/153/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/154/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/155/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/157/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/158/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/159/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/179/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/181/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/189/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/190/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/191/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/193/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/194/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/196/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/198/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/201/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/203/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/262/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/264/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/268/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/270/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/274/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/276/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/281/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/292/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/296/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/3/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/305/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/309/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/320/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/325/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/331/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/335/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/339/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/348/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/35/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/37/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/5/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/6/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/63/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/65/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/73/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/74/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/75/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/77/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/78/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/79/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/81/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/82/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/83/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/85/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/86/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/87/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/89/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/90/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/91/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/93/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/94/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/95/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/97/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/98/output.txt', LF will be replaced by CRLF the next time Git touches it
+warning: in the working copy of 'antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/99/output.txt', LF will be replaced by CRLF the next time Git touches it
+[main a5843ed] Sync mÃ©moire Antigravity (2026-12-17 17:46)
+ 299 files changed, 146546 insertions(+), 3 deletions(-)
+ create mode 100644 antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/messages/d3f672a9-6b2b-4307-850e-3bcc60bbddc3.json
+ create mode 100644 antigravity-cli/brain/df0db36b-3bdd-40c3-8488-e2acf50baf90/.system_generated/steps/153/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000001.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000002.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript/00000003.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000001.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000002.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000003.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000004.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000005.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000006.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000007.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000008.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/chunks/transcript_full/00000010.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/transcript.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/logs/transcript_full.jsonl
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/messages/08e16866-9398-45ce-bce7-31c1b7c163b4.json
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/messages/657435cf-12ab-4ba2-b597-e371444997cb.json
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/messages/84253754-a283-4416-8968-1de237b95992.json
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/messages/a4dcb47d-15a9-4a29-85da-a19e79d1c2ce.json
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/messages/read.json
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/101/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/102/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/104/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/108/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/110/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/112/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/114/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/116/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/118/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/126/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/127/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/128/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/130/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/131/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/132/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/134/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/136/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/137/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/139/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/143/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/144/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/146/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/154/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/156/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/158/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/165/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/167/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/168/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/173/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/175/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/3/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/32/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/34/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/40/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/42/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/44/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/46/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/47/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/5/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/51/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/53/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/54/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/55/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/57/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/59/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/6/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/60/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/62/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/66/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/67/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/69/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/71/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/75/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/76/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/78/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/82/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/83/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/84/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/85/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/87/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/90/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/91/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/92/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/94/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/95/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/96/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/98/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/.system_generated/steps/99/output.txt
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/scratch/MeowComp_v3_Backup/PluginEditor.cpp
+ create mode 100644 antigravity-cli/brain/e0055833-a778-40c2-aa04-44fa71dc3c46/scratch/MeowComp_v3_Backup/PluginEditor.h
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript_full/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/chunks/transcript_full/00000001.jsonl
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/transcript.jsonl
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/logs/transcript_full.jsonl
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/steps/3/output.txt
+ create mode 100644 antigravity-cli/brain/f63a92c0-9f4a-4540-bb5d-f1b4225175df/.system_generated/steps/5/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000001.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000002.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000003.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000004.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000005.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000006.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript/00000007.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000000.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000001.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000002.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000003.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000004.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000005.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000006.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000007.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000008.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000009.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000010.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000011.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000012.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000013.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000014.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000015.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000016.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000017.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000018.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000019.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/chunks/transcript_full/00000020.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/transcript.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/logs/transcript_full.jsonl
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/0c6cd791-f622-4689-a4de-cb003a722b7f.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/5885285c-a503-43d2-a7f1-ce71d81d2c3d.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/611b0d81-0ab9-45c8-b749-f918712fe3ed.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/70a0b30c-0d4a-4f0c-947c-10c914e77a13.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/8acd976b-11ac-4e88-a6af-4c1a3d223f6d.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/9e919b94-0a1f-4fa9-8dec-a2eb119eaa60.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/a03cec4b-1b9f-486a-952f-893808fe83fb.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/a8840622-8cd7-4acf-a861-1df93b322b41.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/b8dd3939-6d2e-4d47-baf0-bee93d2c052c.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/e5417be1-2f71-48fd-83c5-8f312b65667c.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/ee096aaf-8f9d-499c-a263-1040fca027dd.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/f19e7267-fc8f-40e1-84cb-efa5e1d8f4a8.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/fb8fbe87-ed6b-4022-a591-716d6eb1a1e9.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/ff3d4062-9380-4ab1-a30c-c48c96c416b5.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/messages/read.json
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/101/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/103/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/105/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/106/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/107/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/109/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/110/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/111/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/113/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/114/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/115/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/117/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/118/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/119/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/122/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/123/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/125/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/126/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/127/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/129/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/130/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/131/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/133/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/134/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/135/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/137/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/138/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/139/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/141/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/142/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/143/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/145/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/146/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/147/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/149/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/150/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/151/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/153/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/154/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/155/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/157/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/158/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/159/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/163/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/164/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/166/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/167/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/174/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/176/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/178/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/179/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/181/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/185/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/189/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/190/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/191/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/193/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/194/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/196/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/198/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/200/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/201/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/203/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/205/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/206/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/207/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/209/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/210/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/214/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/218/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/220/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/221/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/223/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/250/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/254/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/256/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/258/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/260/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/261/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/262/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/264/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/268/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/270/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/274/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/276/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/278/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/281/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/290/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/292/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/296/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/298/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/3/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/305/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/309/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/317/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/318/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/320/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/325/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/327/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/331/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/335/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/339/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/346/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/347/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/348/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/349/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/35/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/37/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/42/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/43/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/47/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/48/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/49/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/5/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/51/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/52/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/54/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/56/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/6/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/62/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/63/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/65/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/69/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/73/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/74/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/75/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/77/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/78/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/79/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/81/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/82/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/83/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/85/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/86/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/87/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/89/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/90/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/91/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/93/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/94/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/95/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/97/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/98/output.txt
+ create mode 100644 antigravity-cli/brain/fb2cbfda-cb47-4946-8ddb-cf8e844d2621/.system_generated/steps/99/output.txt
+2. RÃ©cupÃ©ration des changements distants (git pull)...
+From https://github.com/Kauhyo/Meow
+ * branch            main       -> FETCH_HEAD
+Current branch main is up to date.
+3. Envoi vers GitHub (git push)...
+To https://github.com/Kauhyo/Meow.git
+   a1e2ff1..a5843ed  main -> main
+branch 'main' set up to track 'origin/main'.
+Synchronisation terminÃ©e avec succÃ¨s !

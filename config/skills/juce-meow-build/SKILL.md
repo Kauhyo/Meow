@@ -30,6 +30,7 @@ Toujours utiliser `pluginManufacturer="MEOW"` et `pluginManufacturerCode="Meow"`
 | `MeowClipper` | `MEOW CLIPPER` | `Mcl1` | Actif |
 | `MeowDeEsser` | `MEOW DE-ESSER` | `Mds1` | Actif |
 | `MeowGate` | `MEOW GATE` | `Mgt1` | Actif |
+| `MeowLoudness` | `MEOW LOUDNESS METER` | `Mld1` | Actif |
 | `MeowOtt` | `MEOW OTT` | `Mot1` | Test (2-knob OTT) |
 | *(Futurs plugins)* | `MEOW REVERB`, `MEOW DELAY`, `MEOW DRIVE`, `MEOW TRANSIENT`, `MEOW WIDTH`… | `Mrv1`, `Mdl1`, `Mdr1`, `Mtr1`, `Mwd1`… | Réservés |
 

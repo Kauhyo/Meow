@@ -1,0 +1,75 @@
+Command exited with code 0.
+
+Command output:
+Exception lors de l'appel de «WriteAllText» avec «3» argument(s): «L'accès au chemin d'accès 
+'C:\Users\brazi\Documents\vstmoijuce\installer_suite_meow_vst3.bat' est refusé.»
+Au caractère Ligne:91 : 1
++ [System.IO.File]::WriteAllText("C:\Users\brazi\Documents\vstmoijuce\i ...
++ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: (:) [], MethodInvocationException
+    + FullyQualifiedErrorId : UnauthorizedAccessException
+ 
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowClipper.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowClipper.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...n\MeowComp.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowComp.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowDeEsser.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowDeEsser.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...win\MeowEq.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowEq.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...n\MeowGate.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowGate.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...eowLimiter.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowLimiter.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...in\MeowOtt.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowOtt.vst3
+Test-Path : Accès refusé
+Au caractère Ligne:94 : 9
++     if (Test-Path $bin) {
++         ~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Program File...owSpectrum.vst3:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+[MISSING] MeowSpectrum.vst3
