@@ -1,0 +1,56 @@
+The search for "deepseek harness windows install cli" returned the following summary:
+To install and run **DeepSeek Harness (`dsh`)** via the CLI on Windows, you can use Node.js and npm[1][2]. 
+
+### Prerequisites
+* **Node.js**: Version 22.19+ or Node.js 24+ (recommended)[1][3]. You can verify your installation in PowerShell or Windows Terminal by running:
+  ```powershell
+  node --version
+  ```
+* **DeepSeek API Key** (or an OpenRouter key if routing through alternative providers)[1][4].
+
+---
+
+### Step-by-Step Windows CLI Installation
+
+1. **Install DeepSeek Harness Globally**
+   Open **PowerShell** or **Windows Terminal** and run the following command to install the official CLI package globally across your machine[1]:
+   ```powershell
+   npm install -g @deepseek-ai/dsh
+   ```
+
+2. **Launch the Harness (Web UI / Local Server)**
+   Once installed, you can start the harness interface from any directory[1][2]:
+   ```powershell
+   dsh web
+   ```
+   *(Alternatively, if you want to skip global installation and run it on-the-fly without installing, use: `npx @deepseek-ai/dsh web`)*[4][2]
+
+3. **Access the Interface**
+   The CLI will spin up a local service and prompt a browser interface link, typically[1][2]:
+   `http://127.0.0.1:3080`
+
+4. **Configure your API Key**
+   Open the provided URL in your browser, navigate to **Settings → Models**, paste your DeepSeek API key (or configure your preferred provider like OpenRouter), and save[5][1][6].
+
+---
+
+### Useful CLI Commands
+* **Check/Run Profiles / Update:**
+  To update your CLI harness to the latest version later on, run[1]:
+  ```powershell
+  npm install -g @deepseek-ai/dsh@latest
+  ```
+* **View CLI options:**
+  ```powershell
+  dsh --help
+  ```
+
+Sources:
+[1] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHRX1Zv7JIykIqh31bmdOj5JSKyIofMsaTLb3MCyvs7ka49jBHZ6Yhz-0A_kH0JPfB6TZxS06esnZ8YSQAmsp9avbLTQ2eKwUDVgIWJCUn1VRaIGGOx0wq0DNnj8COl977U)
+[2] [orcarouter.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrqVi4wCMKsfSOoTP0N1fcH11gdYPwKU64g9y1zyCt1U2xGkSVTJxHAeEIxx8aMu5ijiLwqGHQm0AZK5hYP9dkJaPTFrdreVjzM3oeYW6oo21n_qERu8PP6nI8vDdnEklhr7CpQTGqxY0F9E3_XrIyvQ==)
+[3] [proflead.dev](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH4mt1n4s0Z0HdntubLWOSwTbIFQ3jGozRMpf1y-ao3Cb2rCKhppll_leFrjzuZk4JCoJkKEwtBxq0uJqgGZS_qog6t2xQUxcr1gy2sh_WX2OoooXiISJdmpXjXpBODqCxKCZgj7k-Ez_0Dfw==)
+[4] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHjk5gWPotmvMLnu_plwvnhIY6fikvQ7gYYqyaYuBd9O_FU3KpWAwyhH_kQdaLWGm1_qDKhhPMgaER_CP-xyCMkhHNjTciQXAr2DregEE1TcOn9Yx_qwdfhqoNCr2p9x5YY)
+[5] [datacamp.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF6dOrZlKMlBRUimqV0DwSeW8pYZE9S_hNT8mtxW50fe5wflNrFr7ojxQWDRbhzxmYN-aR4FPxQbstmIX_Je56RIGiaaVRQodiMh_eSRwHmEXnvCVQn1L__UUZ1acOEcbJxvT6jJYiooA==)
+[6] [github.io](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGTdGo8mVDsAB1Sl4WcOZG6gDYNeFzKuu98t-5ZsYbt-GwfDEMfqntiumOXXn5Tuh9RRj3b0WEf1T0bBZvnLW-jrUaO29mddncI-BhZn0Qyfrhw9hhGTlaFEn-ZuXhBauKxuVc4lTr4X_Bnwy_GFLpPdyBN_OJKwBpJ6xIxFQ==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

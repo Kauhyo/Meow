@@ -1,0 +1,44 @@
+The search for ""deepseek harness" OR "deepseek-harness" install github" returned the following summary:
+The official GitHub repository for **DeepSeek Harness (`dsh`)**—DeepSeek's open-source agent framework built on an "everything-is-a-plugin" architecture—is [deepseek-ai/deepseek-harness](https://github.com/deepseek-ai/deepseek-harness)[1][2].
+
+Depending on how you want to run or install it, you can use one of the following methods:
+
+### Method 1: Run directly via npm (Zero Install)
+If you have **Node.js** (`^22.19.0` or `>=24.0.0`) installed, you can spin up the Web UI immediately without manually cloning the repository[3]:
+```bash
+npx @deepseek-ai/dsh web
+```
+*This command starts the local Web UI server (by default at `http://127.0.0.1:3080`)[2].*
+
+---
+
+### Method 2: Install and Run from Source (GitHub)
+If you want to pull down the source code to inspect, develop on, or build the repository locally, run the following commands[2]:
+
+```bash
+# 1. Clone the repository
+git clone https://github.com/deepseek-ai/deepseek-harness.git
+cd deepseek-harness
+
+# 2. Install dependencies (requires pnpm)
+pnpm install
+
+# 3. Build the repository artifacts
+pnpm run build
+
+# 4. Launch the Web UI using built artifacts
+pnpm dsh web
+```
+
+### Quick Post-Installation Setup
+1. Open the local URL provided in your terminal (typically `http://127.0.0.1:3080`)[2].
+2. Navigate to **Settings → Models** in the Web UI and input your DeepSeek API key (or configure another supported provider)[4].
+3. Select your working workspace directory to start a session[4].
+
+Sources:
+[1] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEvRE0z8obeKGG06kIG9RnqjyAU3DERz8Buep7ukG5xL9P_LhRZUcIQjlv_HfAwDD5zNsbT9aO1bIbOceiNytJ8abwxO7Hv1nZ8TKyc62tcNHmd-TEU7rn8TK912mWeJaztEaxQ)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE26E6dtrm8uH20guFOPzRcr3v7rHxgdzqsxsQeCoO8o3nldNLwcPux_9fr7lY8KP0CZHdvyk5_OSBr-uuqawYgzEYLH4tHsen3Nkt3TmuhwFvIe1HVX0Yk1cQ-YqjOvgqNiUREcA==)
+[3] [deepseekdocs.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGhRHBKsTEZJ0rnxSh9J2KOMPVbJEeLk1Ix3VEdAQ_9QJvOJBro3Elykujs0jgzn5Su_r6N6Fj4noeaV6LUgRrQMQv5BZNJEgXP3otSQUZ_7FAI87KhSIvkvBq7cFtW3svuL2j26JbZ6miz0n1aN4pqnQ==)
+[4] [verdent.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGoO3cXh_wNVqdldo7ALAx1sPPzrN7suEu5F0zOxD2KsP0lBJXIhmsgPb5aKkuiMLlebEGvPuEpz5T_OtVfdvObNvCLlzaAoFkmLlylxHGTd3ta7MNWEe4X42putcx2r4vkzzku2iyzE8c6Vial2SlBVfc8ByLC)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

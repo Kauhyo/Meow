@@ -1,0 +1,27 @@
+Command exited with code 0.
+
+Command output:
+
+FullName                                                        
+--------                                                        
+C:\Users\brazi\.gemini\config\projects                          
+C:\Users\brazi\.gemini\config\rules                             
+C:\Users\brazi\.gemini\config\skills                            
+C:\Users\brazi\.gemini\config\.migrated                         
+C:\Users\brazi\.gemini\config\GEMINI.md                         
+C:\Users\brazi\.gemini\config\mcp_config.json                   
+C:\Users\brazi\.gemini\config\projects\default-cli-project.json 
+C:\Users\brazi\.gemini\config\rules\.gitkeep                    
+C:\Users\brazi\.gemini\config\skills\juce-meow-build            
+C:\Users\brazi\.gemini\config\skills\meow-design-system         
+C:\Users\brazi\.gemini\config\skills\meow-visual-qa             
+C:\Users\brazi\.gemini\config\skills\sync-memory                
+C:\Users\brazi\.gemini\config\skills\.gitkeep                   
+C:\Users\brazi\.gemini\config\skills\juce-meow-build\scripts    
+C:\Users\brazi\.gemini\config\skills\juce-meow-build\SKILL.md   
+C:\Users\brazi\.gemini\config\skills\meow-design-system\SKILL.md
+C:\Users\brazi\.gemini\config\skills\meow-visual-qa\scripts     
+C:\Users\brazi\.gemini\config\skills\meow-visual-qa\SKILL.md    
+C:\Users\brazi\.gemini\config\skills\sync-memory\SKILL.md       
+
+

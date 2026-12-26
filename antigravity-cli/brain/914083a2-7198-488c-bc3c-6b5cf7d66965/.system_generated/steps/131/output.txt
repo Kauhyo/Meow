@@ -1,0 +1,46 @@
+Command exited with code 0.
+
+Command output:
+The `msstore` source requires that you view the following agreements before using.
+Terms of Transaction: https://aka.ms/microsoft-store-terms-of-transaction
+The source requires the current machine's 2-letter geographic region to be sent to the backend service to function properly (ex. "US").
+
+Found Node.js (LTS) [OpenJS.NodeJS.LTS]
+Version: 26.15.1
+Publisher: Node.js Foundation
+Publisher Url: https://openjsf.org/
+Publisher Support Url: https://github.com/nodejs/node/blob/v26.15.1/.github/SUPPORT.md
+Author: OpenJS Foundation
+Moniker: nodejs-lts
+Description: Node.js® is a free, open-source, cross-platform JavaScript runtime environment that lets developers create servers, web apps, command line tools and scripts.
+Homepage: https://nodejs.org/
+License: MIT
+License Url: https://github.com/nodejs/node/blob/v26.15.1/LICENSE
+Privacy Url: https://privacy-policy.openjsf.org/
+Copyright: Copyright Node.js contributors. All rights reserved.
+Copyright Url: https://trademark-policy.openjsf.org/
+Release Notes Url: https://github.com/nodejs/node/releases/tag/v26.15.1
+Documentation:
+  Learn: https://nodejs.org/learn/
+  Documentation: https://nodejs.org/docs/v26.15.1/api/
+  About: https://nodejs.org/about/
+Tags:
+  coding
+  cross-platform
+  develop
+  development
+  environment
+  javascript
+  js
+  lts
+  node
+  npm
+  programming
+  runtime
+  v8
+Installer:
+  Installer Type: wix
+  Installer Url: https://nodejs.org/dist/v26.15.1/node-v26.15.1-x64.msi
+  Installer SHA256: 23756b66f3818ec4a8eeb205eb7088c9559b126444cb1f63351bbe9dce78ff82
+  Release Date: 2026-12-17
+  Offline Distribution Supported: true

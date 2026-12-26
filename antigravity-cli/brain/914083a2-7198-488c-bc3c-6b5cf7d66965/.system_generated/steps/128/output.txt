@@ -1,0 +1,53 @@
+The search for ""@deepseek-ai/dsh" windows OR "deepseek-harness" windows issues OR requirements" returned the following summary:
+Running **DeepSeek Harness (`@deepseek-ai/dsh`)** or the official DSH desktop client on Windows involves specific system requirements, native execution mappings, and a few known platform-specific issues[1][2]. 
+
+---
+
+### **1. Windows Requirements & Installation Routes**
+* **OS Version:** The official DSH desktop app for Windows requires **Windows 11 (64-bit)**[3]. 
+* **WSL Limitation:** **WSL (Windows Subsystem for Linux) is explicitly unsupported** for running the desktop harness/computer-use layers; DSH must be executed directly in the native Windows environment[3].
+* **Node.js Environment (for CLI/Web via npm):** 
+  * Requires **Node.js v22+** (certain pre-releases or newer versions like `v0.2.2-alpha.2+` require `Node >=24.9.0`)[1][4].
+  * Run via terminal: `npx @deepseek-ai/dsh web` or global install `npm install -g @deepseek-ai/dsh`[4][5].
+
+---
+
+### **2. Native Windows Execution Architecture**
+Unlike Linux/macOS environments that rely heavily on POSIX-compliant layers, the Windows native execution path handles things differently:
+* **Shell Layer:** Swaps out the POSIX Bash stack for **PowerShell (`pwsh` / PowerShell execution)**[2]. Shell calls spawn fresh PowerShell sessions rather than a persistent PTY loop[2].
+* **Sandbox & Permissions:** Relies on a Windows restricted-token combined with an NTFS Access Control List (ACL) backend for workspace file management[2]. Note that Windows ACL enforcement is partial (reads and network traffic are generally unconfined compared to Linux `bwrap`/landlock setups)[2].
+
+---
+
+### **3. Common Windows Issues & Troubleshooting**
+
+#### **A. Port 3080 Conflicts (`EADDRINUSE` vs. Windows Reserved Ranges)**
+* **`EADDRINUSE`:** An older DSH process is likely still running in the background. You can check it via PowerShell:
+  ```powershell
+  Get-NetTCPConnection -LocalPort 3080 -State Listen
+  ```
+  Kill the lingering process or spin up DSH on a different port[1]:
+  ```powershell
+  npx @deepseek-ai/dsh web --port 13080
+  ```
+* **`EACCES` / Port Exclusion Ranges:** If Windows throws an `EACCES` error on port 3080 even when no process is using it, Hyper-V, WSL2, or Docker Desktop may have reserved that port block[1]. Check reserved ranges using[1]:
+  ```powershell
+  netsh interface ipv4 show excludedportrange protocol=tcp
+  ```
+  If 3080 falls inside an exclusion range, launch DSH on an alternative port[1].
+
+#### **B. Fail Fast Exit Code `3221226505` (`0xC0000409`)**
+* If npm/Node exits abruptly with code `3221226505` (unsigned decimal for `STATUS_STACK_BUFFER_OVERRUN`), it points to a critical user-mode crash or a strict Node.js engine mismatch[1][2]. Ensure your local `node --version` satisfies the exact engine requirements specified in the package manifest[1].
+
+#### **C. Sub-agent or Tool-Call Crashes**
+* Earlier versions (e.g., `v0.1.0` through initial `v0.2` alpha builds) occasionally reported crashes on Windows when deep tool calls or sub-agents triggered specific PowerShell path evaluations[6]. Ensuring you update to the latest stable release or use the official `.exe` Windows installer mitigates path-resolution conflicts between UNIX-style scripts and Windows backslashes.
+
+Sources:
+[1] [deepseekdsh.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGmRhBOwuJpooWj8m06fWMQGnCF-ZmUTtZ7tU5GitxJodjUN0-Q-OOQ5yoZaTcp5AFE53Q9S62fQB3xh0fXnYmi3LchmGZVFL6H0pObbBdxJ8SYeNs-8xC_w9sMflI=)
+[2] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVM-g_t_5SMMj2za3gGBWgG6k4GpMWmCT9PK9uJBIhekz2yWmGeUvYddGTS0huLrL_vh2Kq3xdOHDPRwJmERfB9NULlP63tnYIvV5gv955heHI_P4giQyOzDa5S-Kpk_h9qXOoUpYIQbolhZ4cooTC5kzQd7aJY2mt7WH3GvBF5T4HgAKB1B8uLYX8Od1UI6enBew8pzN6fSAIVU3OdCBonI9j3S67A0E=)
+[3] [mindstudio.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFPc3t26eA-H2ehNM7N8a050wI6hqBJ0CpXPloD5t8WhYwgcyyJ5m7wkVAaJ0kxNVjFU8hDsLW89V8Jhalt1Rgz6o_9H2w6XKp72g_C0mVabrBs6vqrWr62TlVurPoIntQWw85UuOK-yEiJ5VPimGZ88dwU9Du2Evc=)
+[4] [orcarouter.ai](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHJoeLipp41fUGgttzU4BdhJ6f74ZjZvhmABDyV26md5HYx_Pxq9SW95IjqVGnTREBb_Om33BflFtMPVnsH7Ut5wm5z00RAlPzyn4Q1S6o4BAdChzs-2PG-WcLf3IHm5Q1jkP-bZpby9CWFXeW-5OeJmw==)
+[5] [xumin.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHVZPUeTHaZdWIy4RmNWAgbFDOIXnOk_YZ4Etp8w4MLNTgH14GxOUW8_Fu3wtDr338GqzQV6dLNC3ZxQgIfv7SlB4bz8tYQqFv6d9yU4C1xRr_8lv7oPR1OG8LdRg==)
+[6] [github.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGErA_ArfcNdqCYHAER7CQZf8CHYzcCU4Kizxr5S5Y-1e23p3wYtN1Dat4dr-r3CI33DTa9FysxAeq5FT4V3guVr9Jgqr8vvBKF1LBHSWigh9_JgIKU0h5qdGozOColkDStn4cY6o-m6G4hsaHMMrv1z-zMA8VQ)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.

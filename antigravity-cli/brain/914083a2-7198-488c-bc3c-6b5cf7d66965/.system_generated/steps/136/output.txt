@@ -1,0 +1,11 @@
+Command exited with code 0.
+
+Command output:
+Invoke-RestMethod : {"message":"Not 
+Found","documentation_url":"https://docs.github.com/rest/releases/releases#get-the-latest-release","status":"404"}
+Au caractère Ligne:1 : 127
++ ... ch {}; $r = Invoke-RestMethod "https://api.github.com/repos/deepseek- ...
++                 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : InvalidOperation : (System.Net.HttpWebRequest:HttpWebRequest) [Invoke-RestMethod], WebException
+    + FullyQualifiedErrorId : WebCmdletWebResponseException,Microsoft.PowerShell.Commands.InvokeRestMethodCommand
+No GitHub release

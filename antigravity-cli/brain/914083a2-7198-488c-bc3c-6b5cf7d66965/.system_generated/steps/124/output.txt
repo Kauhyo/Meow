@@ -1,0 +1,12 @@
+Command exited with code 1.
+
+Command output:
+False
+Test-Path : Accès refusé
+Au caractère Ligne:1 : 254
++ ... iles\nodejs\node.exe"; Test-Path "C:\Users\brazi\AppData\Roaming\nvm"
++                            ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : PermissionDenied: (C:\Users\brazi\AppData\Roaming\nvm:String) [Test-Path], UnauthorizedAccessException
+    + FullyQualifiedErrorId : ItemExistsUnauthorizedAccessError,Microsoft.PowerShell.Commands.TestPathCommand
+ 
+False

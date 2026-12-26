@@ -1,0 +1,7 @@
+Duration: 108h49m0s
+Command exited with code -1073741510.
+
+Command output:
+dsh web: http://127.0.0.1:3080/?token=K4_07tXkhxCih5PaKtnq2hvQPtI_yrfhNHk298xB19M
+dsh web: opening the default browser; pass --no-open to disable
+^C

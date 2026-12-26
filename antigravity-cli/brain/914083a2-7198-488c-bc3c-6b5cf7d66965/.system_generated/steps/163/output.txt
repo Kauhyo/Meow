@@ -1,0 +1,17 @@
+The search for "deepseek api key create platform.deepseek.com" returned the following summary:
+To create a DeepSeek API key, follow these steps:
+
+1. **Go to the Platform:** Navigate to the [DeepSeek Platform](https://platform.deepseek.com)[1].
+2. **Sign In or Register:** Log in to your account, or click **Sign Up** if you don't have an account yet[2][3].
+3. **Navigate to API Keys:** Once logged in, go to the **API keys** section (or direct link: [platform.deepseek.com/api_keys](https://platform.deepseek.com/api_keys))[4][1].
+4. **Create a Key:** Click on the **Create new API key** (or similar) button[1]. 
+5. **Save Your Key:** Copy your generated API key and store it securely[2][3]. *Note: For security reasons, platforms typically will not show the key again once you leave the page.*
+6. **Add Balance/Top Up:** If required for your account tier, make sure to add a payment method and top up your balance under the billing/top-up section so your API requests can process successfully[1][3].
+
+Sources:
+[1] [puter.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGO0dXgQtLzSB8WN2QlpEqHyJCkZZrMss3nqF3Vcycpu83Z0cpv93BHnag4sGDl9-wsGtfADTY58pdy2Zbu6Th8e8LxEjIEINUUOn9pOZWKhQGF4OwFrqoXlfJEf67jrWRB2YBGrsYCDda8MCTSL-tUmsu7ruh9Ak0=)
+[2] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGMA7Rsf5opa9G1ffoW2SL-aSnMjmbj9ZvjCZR80B-NlfIGu-3jReir64Ydk7PWPXBa3WnLxy1Y3VRG6VhvSeF77AADG51Bie7RqZZ4bPN938pguYsfZl6fashseQ8K9ld-)
+[3] [youtube.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGKQFL7l-B0kE2AZP7YddBMjDRQ8zT5s8o_ozfvY8esrVfCUEn0DJ4xCNSYyofjpYaNaUWgYaGcK4tnd6qwzkbEfgMafjLJuBH6tE74_7SNP8CHNdrlBmf6AJRZsXuXpQ==)
+[4] [deepseek.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEW3TWB3rxgBK5KlL22b7E0NCV50sEHsjBxO0BpS3ds-GZCAeKRuPuxvLrwM2CUOVctSXDSRQK8-sUSWtetNM1xl4LYjveBX3Sgl5ervjhZHVwAG6fbHH_GwOKBdFOzSOuPbhL1cA==)
+
+Note: Source URLs are HTTP redirects; check where they resolve if you need the direct link.
